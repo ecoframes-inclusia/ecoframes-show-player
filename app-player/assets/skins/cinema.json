@@ -1,0 +1,24 @@
+{
+  "format": "show-player-skin",
+  "version": 1,
+  "id": "cinema",
+  "name": "Cinema",
+  "description": "The default: near-black with deep low-glare blue, for the dark hall.",
+  "brightness": "dark",
+  "colors": {
+    "background": "#090A0C", "panel": "#13161A", "panelHeader": "#1A1E24", "panelRaised": "#1D2128",
+    "border": "#2A2F37", "borderStrong": "#646D7D",
+    "textPrimary": "#E6E4DE", "textSecondary": "#A7ABB3", "textDisabled": "#6F7580",
+    "accent": "#214070", "accentText": "#E2EAF8", "accentBorder": "#3762A8", "accentForeground": "#A9C4EE",
+    "selection": "#213456",
+    "success": "#6CC08A", "warning": "#E8A33D", "danger": "#F07167",
+    "blackout": "#B3261E", "onBlackout": "#FFFFFF",
+    "meterLow": "#4FAE72", "meterMid": "#D9BE45", "meterHigh": "#E5603F", "meterHold": "#E6E4DE", "meterTrack": "#22272F",
+    "timecode": "#FFFFFF", "timecodeBackground": "#000000",
+    "focusRing": "#8DB8FF", "shadow": "#000000", "picture": "#000000"
+  },
+  "type": {"family": "NotoSans", "micro": 11, "caption": 12, "label": 13, "bodySmall": 14, "body": 15, "bodyLarge": 16, "title": 18, "heading": 22, "display": 26, "clock": 30, "countdown": 40, "timecodeCompact": 64, "timecode": 104, "blackout": 24, "tracking": 1.2},
+  "space": {"xxs": 2, "xs": 4, "s": 6, "m": 8, "l": 12, "xl": 16, "xxl": 24},
+  "radius": {"s": 3, "m": 5, "l": 8},
+  "elevation": {"panel": 0, "raised": 2, "overlay": 16}
+}

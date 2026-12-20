@@ -1,0 +1,38 @@
+{
+  "format": "inclusia-projector-profile",
+  "formatVersion": 1,
+  "id": "barco-pjlink",
+  "maker": "Barco",
+  "models": ["Pulse (F80, F90, UDX, UDM) and G60/G62 through PJLink"],
+  "tested": false,
+  "testedNote": "PJLink only: Barco Pulse speaks JSON-RPC 2.0 on TCP 9090, which needs a new engine (a newer Show Player); the G60 is PJLink class 1. NOT TESTED.",
+  "sources": [
+    {"title": "Barco G60 / F80 user guides: PJLink appendix (search extracts)", "url": "https://www.barco.com/manuals/R5906112/zweecd1065fw.html"}
+  ],
+  "match": {"pjlinkInf1": ["^BARCO"], "edidMaker": ["BCO", "BAR"]},
+  "settings": [
+    {"menu": "Settings > Communication > PJLink", "value": "On", "why": "the player controls the projector with PJLink"},
+    {"menu": "Power mode in standby", "value": "Standby (ready), not ECO", "why": "in ECO the network is off"}
+  ],
+  "connections": [
+    {"id": "pjlink", "engine": "pjlink", "port": 4352, "class": 1, "auth": "pjlink-md5"}
+  ],
+  "functions": {
+    "model": {"via": "pjlink"},
+    "power.state": {"via": "pjlink"},
+    "input.state": {"via": "pjlink"},
+    "mute.state": {"via": "pjlink"},
+    "hours.light": {"via": "pjlink"},
+    "errors": {"via": "pjlink"},
+    "status": {"via": "pjlink"},
+    "mute.av.on": {"via": "pjlink"},
+    "mute.av.off": {"via": "pjlink"},
+    "input.select": {"via": "pjlink"},
+    "power.off": {"via": "pjlink"},
+    "power.on": {"via": "pjlink"},
+    "shutter.close": {"unsupported": "the Pulse shutter (optics.shutter.target) needs the JSON-RPC engine"},
+    "shutter.open": {"unsupported": "the Pulse shutter (optics.shutter.target) needs the JSON-RPC engine"},
+    "lens.memory": {"unsupported": "not found"},
+    "temperature": {"unsupported": "the Pulse sensors need the JSON-RPC engine"}
+  }
+}

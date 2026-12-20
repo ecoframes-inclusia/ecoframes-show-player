@@ -1,0 +1,566 @@
+{
+ "about": "tracks.film_name() of media/film-meta 5c3dcbb (rules 1.7 (2026-10-07)) on test_film_meta.py FILM_NAMES and more; made by the player session (P12f), never by hand",
+ "film_names": {
+  "about": "How a file name becomes a title and a year (tracks.py film_name(); the Show Player ports it 1:1). In order: (1) the name without its extension; (2) an ISDCF name (at least 4 '_' fields, the second a content type of isdcf_content_types, case-insensitive, optionally with '-' and more): the title is the first field with its CamelCase split (a space before each capital that follows a lower-case letter or a digit), no year; else (3) every match of strip_patterns removed (bracketed groups, 8-hex hashes); (4) '_' and every '.' between two non-space characters become spaces; (5) the words (split on spaces; '(' ')' around a word ignored for the test) are read left to right: the first word that is a year (year_pattern, not the first word) or a drop token (any list of drop_tokens, case-insensitive, also when followed by '-' and more, e.g. x264-GROUP; but a token of capitals_only_categories or capitals_only_tokens only when written in capitals, so Charlotte's Web and A Special Day keep their words) ends the title; a year there is kept as the year; (6) the title's spaces collapsed, ' -([' trimmed at both ends. A name without such a word is a plain title (how 'plain'), the whole name.",
+  "isdcf_content_types": [
+   "FTR",
+   "TLR",
+   "TSR",
+   "PRO",
+   "TST",
+   "RTG-F",
+   "RTG-T",
+   "SHR",
+   "ADV",
+   "XSN",
+   "PSA",
+   "POL",
+   "CLP",
+   "PRM",
+   "STR",
+   "EPS",
+   "HLT",
+   "EVT"
+  ],
+  "strip_patterns": [
+   "\\[[^\\]]*\\]",
+   "\\{[^}]*\\}",
+   "\\b[0-9A-Fa-f]{8}\\b"
+  ],
+  "year_pattern": "^\\(?(19[0-9]{2}|20[0-9]{2})\\)?$",
+  "capitals_only_categories": [
+   "edition",
+   "language"
+  ],
+  "capitals_only_tokens": [
+   "web",
+   "ts",
+   "cam",
+   "scr",
+   "ma",
+   "dd",
+   "hd",
+   "sd",
+   "dc",
+   "dv",
+   "nf",
+   "hc",
+   "proper",
+   "special",
+   "uhd",
+   "dvd",
+   "remux",
+   "hdr",
+   "sdr",
+   "atmos",
+   "dual",
+   "multi"
+  ],
+  "drop_tokens": {
+   "resolution": [
+    "2160p",
+    "1080p",
+    "1080i",
+    "720p",
+    "576p",
+    "576i",
+    "480p",
+    "4k",
+    "uhd",
+    "8k",
+    "2k",
+    "hd",
+    "fhd",
+    "sd"
+   ],
+   "source": [
+    "bluray",
+    "blu-ray",
+    "bdrip",
+    "brrip",
+    "bdremux",
+    "remux",
+    "web-dl",
+    "webdl",
+    "webrip",
+    "web",
+    "hdtv",
+    "hdrip",
+    "dvdrip",
+    "dvd",
+    "dvd5",
+    "dvd9",
+    "dcp",
+    "amzn",
+    "nf",
+    "dsnp",
+    "hmax",
+    "atvp",
+    "pcok",
+    "itunes",
+    "proper",
+    "repack",
+    "rerip",
+    "screener",
+    "scr",
+    "ts",
+    "cam"
+   ],
+   "codec": [
+    "x264",
+    "x265",
+    "h264",
+    "h.264",
+    "h265",
+    "h.265",
+    "hevc",
+    "avc",
+    "av1",
+    "vp9",
+    "xvid",
+    "divx",
+    "mpeg2",
+    "prores",
+    "10bit",
+    "8bit",
+    "12bit",
+    "hi10p"
+   ],
+   "hdr": [
+    "hdr",
+    "hdr10",
+    "hdr10+",
+    "hdr10plus",
+    "dv",
+    "dovi",
+    "dolby vision",
+    "hlg",
+    "sdr",
+    "wcg"
+   ],
+   "audio": [
+    "dts",
+    "dts-hd",
+    "dts-x",
+    "dtsx",
+    "ma",
+    "truehd",
+    "atmos",
+    "aac",
+    "aac2.0",
+    "ac3",
+    "eac3",
+    "ddp",
+    "ddp5.1",
+    "dd5.1",
+    "dd+",
+    "dd",
+    "flac",
+    "lpcm",
+    "pcm",
+    "opus",
+    "mp3",
+    "5.1",
+    "7.1",
+    "2.0",
+    "6ch",
+    "8ch",
+    "2ch"
+   ],
+   "edition": [
+    "extended",
+    "unrated",
+    "uncut",
+    "remastered",
+    "restored",
+    "imax",
+    "criterion",
+    "theatrical",
+    "directors",
+    "director's",
+    "dc",
+    "special",
+    "edition",
+    "anniversary",
+    "open matte"
+   ],
+   "language": [
+    "multi",
+    "multisubs",
+    "dual",
+    "dual-audio",
+    "vostfr",
+    "vost",
+    "vf",
+    "vff",
+    "truefrench",
+    "subbed",
+    "dubbed",
+    "greek",
+    "gr",
+    "ell",
+    "eng",
+    "en",
+    "english",
+    "nordic",
+    "ita",
+    "ger",
+    "spa",
+    "fre",
+    "por",
+    "rus",
+    "pt-br",
+    "es-la",
+    "latino",
+    "subs",
+    "hc",
+    "hardsub",
+    "softsub"
+   ]
+  }
+ },
+ "cases": [
+  {
+   "name": "The.Forest.2019.1080p.BluRay.x264-GRP.mkv",
+   "title": "The Forest",
+   "year": 2019,
+   "how": "release name",
+   "dropped": [
+    "2019",
+    "1080p",
+    "BluRay",
+    "x264-GRP"
+   ]
+  },
+  {
+   "name": "Το_Δάσος_2026.mkv",
+   "title": "Το Δάσος",
+   "year": 2026,
+   "how": "title_year",
+   "dropped": [
+    "2026"
+   ]
+  },
+  {
+   "name": "TheForest_FTR_F_EN-XX_51_2K_20261007_EF_SMPTE_OV",
+   "title": "The Forest",
+   "year": null,
+   "how": "isdcf",
+   "dropped": [
+    "FTR",
+    "F",
+    "EN-XX",
+    "51",
+    "2K",
+    "20261007",
+    "EF",
+    "SMPTE",
+    "OV"
+   ]
+  },
+  {
+   "name": "LaMerEtLeVent_TLR-2_S_FR-el_GR-K_51_4K_ST_20260101_FAC_IOP_OV",
+   "title": "La Mer Et Le Vent",
+   "year": null,
+   "how": "isdcf",
+   "dropped": [
+    "TLR-2",
+    "S",
+    "FR-el",
+    "GR-K",
+    "51",
+    "4K",
+    "ST",
+    "20260101",
+    "FAC",
+    "IOP",
+    "OV"
+   ]
+  },
+  {
+   "name": "[SubGroup] My Film (2020) [1080p] [ABCD1234].mkv",
+   "title": "My Film",
+   "year": 2020,
+   "how": "release name",
+   "dropped": [
+    "(2020)"
+   ]
+  },
+  {
+   "name": "Spider-Man.Into.the.Spider-Verse.2018.2160p.UHD.HDR.x265-TERMiNAL.mkv",
+   "title": "Spider-Man Into the Spider-Verse",
+   "year": 2018,
+   "how": "release name",
+   "dropped": [
+    "2018",
+    "2160p",
+    "UHD",
+    "HDR",
+    "x265-TERMiNAL"
+   ]
+  },
+  {
+   "name": "2001.A.Space.Odyssey.1968.REMASTERED.1080p.mkv",
+   "title": "2001 A Space Odyssey",
+   "year": 1968,
+   "how": "release name",
+   "dropped": [
+    "1968",
+    "REMASTERED",
+    "1080p"
+   ]
+  },
+  {
+   "name": "1917.2019.1080p.WEB-DL.DDP5.1.H.264.mkv",
+   "title": "1917",
+   "year": 2019,
+   "how": "release name",
+   "dropped": [
+    "2019",
+    "1080p",
+    "WEB-DL",
+    "DDP5",
+    "1",
+    "H",
+    "264"
+   ]
+  },
+  {
+   "name": "Amelie.2001.MULTi.VOSTFR.1080p.BluRay.x264-GROUP.mkv",
+   "title": "Amelie",
+   "year": 2001,
+   "how": "release name",
+   "dropped": [
+    "2001",
+    "MULTi",
+    "VOSTFR",
+    "1080p",
+    "BluRay",
+    "x264-GROUP"
+   ]
+  },
+  {
+   "name": "Film.Title.1080p.WEB-DL-GROUP.mkv",
+   "title": "Film Title",
+   "year": null,
+   "how": "release name",
+   "dropped": [
+    "1080p",
+    "WEB-DL-GROUP"
+   ]
+  },
+  {
+   "name": "Film.Title.REMUX.mkv",
+   "title": "Film Title",
+   "year": null,
+   "how": "release name",
+   "dropped": [
+    "REMUX"
+   ]
+  },
+  {
+   "name": "Film.Title.Remux.mkv",
+   "title": "Film Title Remux",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  },
+  {
+   "name": "Mr. Smith Goes to Washington.mkv",
+   "title": "Mr. Smith Goes to Washington",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  },
+  {
+   "name": "Charlotte's Web.mkv",
+   "title": "Charlotte's Web",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  },
+  {
+   "name": "A Special Day.mov",
+   "title": "A Special Day",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  },
+  {
+   "name": "Voyage En Route.mp4",
+   "title": "Voyage En Route",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  },
+  {
+   "name": "The Forest (2019).mkv",
+   "title": "The Forest",
+   "year": 2019,
+   "how": "release name",
+   "dropped": [
+    "(2019)"
+   ]
+  },
+  {
+   "name": "D:\\films\\Ο_Ήλιος_2025.mp4",
+   "title": "Ο Ήλιος",
+   "year": 2025,
+   "how": "title_year",
+   "dropped": [
+    "2025"
+   ]
+  },
+  {
+   "name": "Ο.Δρόμος.του.Νερού.2024.1080p.WEB-DL.mkv",
+   "title": "Ο Δρόμος του Νερού",
+   "year": 2024,
+   "how": "release name",
+   "dropped": [
+    "2024",
+    "1080p",
+    "WEB-DL"
+   ]
+  },
+  {
+   "name": "the forest (2019) [Director's Cut].mkv",
+   "title": "the forest",
+   "year": 2019,
+   "how": "release name",
+   "dropped": [
+    "(2019)"
+   ]
+  },
+  {
+   "name": "Film_Title_2020.mp4",
+   "title": "Film Title",
+   "year": 2020,
+   "how": "title_year",
+   "dropped": [
+    "2020"
+   ]
+  },
+  {
+   "name": "FILM TITLE.mkv",
+   "title": "FILM TITLE",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  },
+  {
+   "name": "Title.DTS.mkv",
+   "title": "Title",
+   "year": null,
+   "how": "release name",
+   "dropped": [
+    "DTS"
+   ]
+  },
+  {
+   "name": "Title.Atmos.mkv",
+   "title": "Title Atmos",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  },
+  {
+   "name": "Title.ATMOS.TrueHD.mkv",
+   "title": "Title",
+   "year": null,
+   "how": "release name",
+   "dropped": [
+    "ATMOS",
+    "TrueHD"
+   ]
+  },
+  {
+   "name": "Le.Film.FRENCH.1080p.mkv",
+   "title": "Le Film FRENCH",
+   "year": null,
+   "how": "release name",
+   "dropped": [
+    "1080p"
+   ]
+  },
+  {
+   "name": "Le.Film.French.Kiss.mkv",
+   "title": "Le Film French Kiss",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  },
+  {
+   "name": "2019.mkv",
+   "title": "2019",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  },
+  {
+   "name": "[ABCD1234].mkv",
+   "title": "[ABCD1234]",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  },
+  {
+   "name": "Short_SHR_F_EL-EN_GR_20_2K_20261001_EF_SMPTE_OV",
+   "title": "Short",
+   "year": null,
+   "how": "isdcf",
+   "dropped": [
+    "SHR",
+    "F",
+    "EL-EN",
+    "GR",
+    "20",
+    "2K",
+    "20261001",
+    "EF",
+    "SMPTE",
+    "OV"
+   ]
+  },
+  {
+   "name": "Movie.Name.2019.2160p.UHD.BluRay.REMUX.HDR.HEVC.Atmos-GRP.mkv",
+   "title": "Movie Name",
+   "year": 2019,
+   "how": "release name",
+   "dropped": [
+    "2019",
+    "2160p",
+    "UHD",
+    "BluRay",
+    "REMUX",
+    "HDR",
+    "HEVC",
+    "Atmos-GRP"
+   ]
+  },
+  {
+   "name": "Name - 2018 - 720p.mkv",
+   "title": "Name",
+   "year": 2018,
+   "how": "release name",
+   "dropped": [
+    "2018",
+    "-",
+    "720p"
+   ]
+  },
+  {
+   "name": "a.b",
+   "title": "a b",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  },
+  {
+   "name": "Movie(2010).mkv",
+   "title": "Movie(2010)",
+   "year": null,
+   "how": "plain",
+   "dropped": []
+  }
+ ]
+}

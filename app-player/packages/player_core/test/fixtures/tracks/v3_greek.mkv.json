@@ -1,0 +1,6588 @@
+{
+ "about": "made by app-player/tools/make_track_fixtures.py from tools/media/fixtures.py v3_greek.mkv; tracks.py rules 1.4 (2026-10-06)",
+ "film": "v3_greek.mkv",
+ "ffprobe": {
+  "format": {
+   "format_name": "matroska,webm",
+   "duration": "4.000000"
+  },
+  "streams": [
+   {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "tags": {
+     "ENCODER": "Lavc61.28.100 libx264",
+     "DURATION": "00:00:04.000000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 1,
+    "codec_name": "flac",
+    "codec_type": "audio",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "sample_rate": "48000",
+    "tags": {
+     "language": "ell",
+     "title": "Πρωτότυπη εκδοχή",
+     "ENCODER": "Lavc61.28.100 flac",
+     "DURATION": "00:00:04.000000000"
+    },
+    "disposition": {
+     "default": 1,
+     "dub": 0,
+     "original": 1,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 2,
+    "codec_name": "flac",
+    "codec_type": "audio",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "sample_rate": "48000",
+    "tags": {
+     "language": "ell",
+     "title": "Ακουστική περιγραφή",
+     "ENCODER": "Lavc61.28.100 flac",
+     "DURATION": "00:00:04.000000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 1,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 3,
+    "codec_name": "flac",
+    "codec_type": "audio",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "sample_rate": "48000",
+    "tags": {
+     "language": "eng",
+     "title": "English dub",
+     "ENCODER": "Lavc61.28.100 flac",
+     "DURATION": "00:00:04.000000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 1,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   }
+  ]
+ },
+ "subtitle_text": {},
+ "expected": {
+  "file": "v3_greek.mkv",
+  "container": "mkv",
+  "duration": 4.0,
+  "rules": "1.4 (2026-10-06)",
+  "audio": [
+   {
+    "label": "audio 1",
+    "file": "v3_greek.mkv",
+    "input": 0,
+    "stream": 0,
+    "index": 1,
+    "codec": "flac",
+    "tags": {
+     "language": "ell",
+     "title": "Πρωτότυπη εκδοχή"
+    },
+    "flags": [
+     "default",
+     "original"
+    ],
+    "channels": 2,
+    "layout": "stereo",
+    "sample_rate": 48000,
+    "duration": 4.0,
+    "role": "original",
+    "channel": null,
+    "pick": null,
+    "source_channels": 2,
+    "stem": false,
+    "language": "ell",
+    "language_confidence": 0.97,
+    "language_reasons": [
+     "language tag 'ell' (ISO 639-2/T) = Greek",
+     "title 'Πρωτότυπη εκδοχή' is (partly) in Greek letters"
+    ],
+    "confidence": 0.99,
+    "status": "sure",
+    "reasons": [
+     "flag original",
+     "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+    ],
+    "candidates": {
+     "original": 0.99
+    },
+    "conflicts": [],
+    "notes": [],
+    "language_variant": null,
+    "language_variant_reason": null
+   },
+   {
+    "label": "audio 2",
+    "file": "v3_greek.mkv",
+    "input": 0,
+    "stream": 1,
+    "index": 2,
+    "codec": "flac",
+    "tags": {
+     "language": "ell",
+     "title": "Ακουστική περιγραφή"
+    },
+    "flags": [
+     "visual_impaired"
+    ],
+    "channels": 2,
+    "layout": "stereo",
+    "sample_rate": 48000,
+    "duration": 4.0,
+    "role": "ad",
+    "channel": null,
+    "pick": null,
+    "source_channels": 2,
+    "stem": false,
+    "language": "ell",
+    "language_confidence": 0.97,
+    "language_reasons": [
+     "language tag 'ell' (ISO 639-2/T) = Greek",
+     "title 'Ακουστική περιγραφή' is (partly) in Greek letters"
+    ],
+    "confidence": 0.99,
+    "status": "sure",
+    "reasons": [
+     "flag visual_impaired",
+     "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+    ],
+    "candidates": {
+     "ad": 0.99
+    },
+    "conflicts": [],
+    "notes": [],
+    "language_variant": null,
+    "language_variant_reason": null
+   },
+   {
+    "label": "audio 3",
+    "file": "v3_greek.mkv",
+    "input": 0,
+    "stream": 2,
+    "index": 3,
+    "codec": "flac",
+    "tags": {
+     "language": "eng",
+     "title": "English dub"
+    },
+    "flags": [
+     "dub"
+    ],
+    "channels": 2,
+    "layout": "stereo",
+    "sample_rate": 48000,
+    "duration": 4.0,
+    "role": "dub",
+    "channel": null,
+    "pick": null,
+    "source_channels": 2,
+    "stem": false,
+    "language": "eng",
+    "language_confidence": 0.99,
+    "language_reasons": [
+     "language tag 'eng' (ISO 639-2/T) = English",
+     "title 'English dub' names English"
+    ],
+    "confidence": 0.99,
+    "status": "sure",
+    "reasons": [
+     "flag dub",
+     "title 'English dub' contains 'dub'"
+    ],
+    "candidates": {
+     "dub": 0.99
+    },
+    "conflicts": [],
+    "notes": [],
+    "language_variant": null,
+    "language_variant_reason": null
+   }
+  ],
+  "subtitles": [],
+  "video": [
+   "h264"
+  ],
+  "conflicts": [],
+  "notes": [],
+  "inputs": [
+   "v3_greek.mkv"
+  ],
+  "cinema": []
+ },
+ "plans": {
+  "4": {
+   "args": {
+    "channels": 4
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v3_greek.mkv",
+    "master": null,
+    "channels": 4,
+    "layout": "quad",
+    "ok": true,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Πρωτότυπη εκδοχή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Ακουστική περιγραφή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "English dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono4",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v3_greek.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": {
+     "lavfi_complex": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[aid2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-BL:channel_layout=BL[a2];[aid3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-BR:channel_layout=BR[a3];[a0][a1][a2][a3]amerge=inputs=4[ao]",
+     "audio_files": [],
+     "audio_channels": "quad",
+     "usb_layout": "mono4",
+     "gains": false,
+     "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the quad output for the hub (mono4). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+    }
+   },
+   "graphs": {
+    "live": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[aid2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-BL:channel_layout=BL[a2];[aid3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-BR:channel_layout=BR[a3];[a0][a1][a2][a3]amerge=inputs=4[ao]",
+    "master": "[0:a:0]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-BL:channel_layout=BL[a2];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-BR:channel_layout=BR[a3];[a0][a1][a2][a3]amerge=inputs=4,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m0][d0];[m0]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[mv1];[d0]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s1=framelog=verbose,aresample=48000[ms1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m1][d1];[m1]pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,ebur128@v3=peak=true:framelog=verbose,aresample=48000[mv3];[d1]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s3=framelog=verbose,aresample=48000[ms3];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m2][d2];[m2]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v4=peak=true:framelog=verbose,aresample=48000[mv4];[d2]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s4=framelog=verbose,aresample=48000[ms4];[mv1][ms1][mv3][ms3][mv4][ms4]amix=inputs=6:duration=longest:normalize=0[o]"
+   }
+  },
+  "8": {
+   "args": {
+    "channels": 8
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v3_greek.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": true,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Πρωτότυπη εκδοχή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Ακουστική περιγραφή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "English dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "pairs",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v3_greek.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": {
+     "lavfi_complex": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];[i0_0_1]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];[aid2]aformat=channel_layouts=stereo,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];[aid3]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4[ao]",
+     "audio_files": [],
+     "audio_channels": "7.1",
+     "usb_layout": "pairs",
+     "gains": false,
+     "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the 7.1 output for the hub (pairs). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+    }
+   },
+   "graphs": {
+    "live": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];[i0_0_1]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];[aid2]aformat=channel_layouts=stereo,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];[aid3]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4[ao]",
+    "master": "[0:a:0]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];[i0_0_1]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];[0:a:1]aformat=channel_layouts=stereo,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];[0:a:2]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m0][d0];[m0]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[mv1];[d0]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s1=framelog=verbose,aresample=48000[ms1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m1][d1];[m1]pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,ebur128@v3=peak=true:framelog=verbose,aresample=48000[mv3];[d1]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s3=framelog=verbose,aresample=48000[ms3];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m2][d2];[m2]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v4=peak=true:framelog=verbose,aresample=48000[mv4];[d2]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s4=framelog=verbose,aresample=48000[ms4];[mv1][ms1][mv3][ms3][mv4][ms4]amix=inputs=6:duration=longest:normalize=0[o]"
+   }
+  },
+  "mono8": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v3_greek.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": true,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Πρωτότυπη εκδοχή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Ακουστική περιγραφή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "English dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v3_greek.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": {
+     "lavfi_complex": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[aid2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[aid3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+     "audio_files": [],
+     "audio_channels": "7.1",
+     "usb_layout": "mono8",
+     "gains": false,
+     "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the 7.1 output for the hub (mono8). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+    }
+   },
+   "graphs": {
+    "live": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[aid2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[aid3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+    "master": "[0:a:0]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];[a0][a1][a2][a3]amerge=inputs=4,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=c0|c1=c1|c2=c2|c3=c3|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m0][d0];[m0]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[mv1];[d0]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s1=framelog=verbose,aresample=48000[ms1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m1][d1];[m1]pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,ebur128@v3=peak=true:framelog=verbose,aresample=48000[mv3];[d1]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s3=framelog=verbose,aresample=48000[ms3];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m2][d2];[m2]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v4=peak=true:framelog=verbose,aresample=48000[mv4];[d2]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s4=framelog=verbose,aresample=48000[ms4];[mv1][ms1][mv3][ms3][mv4][ms4]amix=inputs=6:duration=longest:normalize=0[o]"
+   }
+  },
+  "mono8_fill": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "fill_missing": true,
+    "accept_proposals": true
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v3_greek.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": true,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Πρωτότυπη εκδοχή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Ακουστική περιγραφή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "English dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v3_greek.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": {
+     "lavfi_complex": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[aid2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[aid3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+     "audio_files": [],
+     "audio_channels": "7.1",
+     "usb_layout": "mono8",
+     "gains": false,
+     "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the 7.1 output for the hub (mono8). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+    }
+   },
+   "graphs": {
+    "live": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[aid2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[aid3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+    "master": "[0:a:0]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];[a0][a1][a2][a3]amerge=inputs=4,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=c0|c1=c1|c2=c2|c3=c3|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m0][d0];[m0]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[mv1];[d0]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s1=framelog=verbose,aresample=48000[ms1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m1][d1];[m1]pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,ebur128@v3=peak=true:framelog=verbose,aresample=48000[mv3];[d1]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s3=framelog=verbose,aresample=48000[ms3];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m2][d2];[m2]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v4=peak=true:framelog=verbose,aresample=48000[mv4];[d2]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s4=framelog=verbose,aresample=48000[ms4];[mv1][ms1][mv3][ms3][mv4][ms4]amix=inputs=6:duration=longest:normalize=0[o]"
+   }
+  },
+  "mono8_eng": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "hall": "eng"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v3_greek.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EN",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (3 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (3 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Πρωτότυπη εκδοχή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Ακουστική περιγραφή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "English dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "eng",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EN",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (3 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (3 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v3_greek.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "[0:a:0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[a0][a1][a2]amerge=inputs=3,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=c0|c1=c1|c2=c2|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m0][d0];[m0]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[mv1];[d0]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s1=framelog=verbose,aresample=48000[ms1];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m1][d1];[m1]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v2=peak=true:framelog=verbose,aresample=48000[mv2];[d1]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s2=framelog=verbose,aresample=48000[ms2];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m2][d2];[m2]pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,ebur128@v3=peak=true:framelog=verbose,aresample=48000[mv3];[d2]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s3=framelog=verbose,aresample=48000[ms3];[mv1][ms1][mv2][ms2][mv3][ms3]amix=inputs=6:duration=longest:normalize=0[o]"
+   }
+  },
+  "pairs_fill_master": {
+   "args": {
+    "channels": 8,
+    "fill_missing": true,
+    "master": "m.mkv"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v3_greek.mkv",
+    "master": "m.mkv",
+    "channels": 8,
+    "layout": "7.1",
+    "ok": true,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Πρωτότυπη εκδοχή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Ακουστική περιγραφή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "English dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "pairs",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v3_greek.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": {
+     "lavfi_complex": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];[i0_0_1]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];[aid2]aformat=channel_layouts=stereo,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];[aid3]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4[ao]",
+     "audio_files": [],
+     "audio_channels": "7.1",
+     "usb_layout": "pairs",
+     "gains": false,
+     "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the 7.1 output for the hub (pairs). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+    }
+   },
+   "graphs": {
+    "live": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];[i0_0_1]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];[aid2]aformat=channel_layouts=stereo,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];[aid3]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4[ao]",
+    "master": "[0:a:0]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];[i0_0_1]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];[0:a:1]aformat=channel_layouts=stereo,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];[0:a:2]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m0][d0];[m0]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[mv1];[d0]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s1=framelog=verbose,aresample=48000[ms1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m1][d1];[m1]pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,ebur128@v3=peak=true:framelog=verbose,aresample=48000[mv3];[d1]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s3=framelog=verbose,aresample=48000[ms3];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m2][d2];[m2]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v4=peak=true:framelog=verbose,aresample=48000[mv4];[d2]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s4=framelog=verbose,aresample=48000[ms4];[mv1][ms1][mv3][ms3][mv4][ms4]amix=inputs=6:duration=longest:normalize=0[o]"
+   }
+  },
+  "mono8_venue": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "fill_missing": true,
+    "venue": "Σινεμά Αιγαίου",
+    "festival": "eng"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v3_greek.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": true,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Greek · original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Greek · original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Greek · audio description"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "English · dubbed"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Πρωτότυπη εκδοχή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Ακουστική περιγραφή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "English dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Greek · original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Greek · original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Greek · audio description"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "English · dubbed"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v3_greek.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [
+     "the venue 'Σινεμά Αιγαίου' is written 'Sinema Aigaiou' in the Broadcast Names (Latin letters only)"
+    ],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Sinema Aigaiou",
+     "venue_given": "Σινεμά Αιγαίου",
+     "festival_language": "eng",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": {
+     "lavfi_complex": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[aid2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[aid3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+     "audio_files": [],
+     "audio_channels": "7.1",
+     "usb_layout": "mono8",
+     "gains": false,
+     "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the 7.1 output for the hub (mono8). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+    }
+   },
+   "graphs": {
+    "live": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[aid2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[aid3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+    "master": "[0:a:0]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];[a0][a1][a2][a3]amerge=inputs=4,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=c0|c1=c1|c2=c2|c3=c3|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m0][d0];[m0]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[mv1];[d0]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s1=framelog=verbose,aresample=48000[ms1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m1][d1];[m1]pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,ebur128@v3=peak=true:framelog=verbose,aresample=48000[mv3];[d1]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s3=framelog=verbose,aresample=48000[ms3];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m2][d2];[m2]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v4=peak=true:framelog=verbose,aresample=48000[mv4];[d2]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s4=framelog=verbose,aresample=48000[ms4];[mv1][ms1][mv3][ms3][mv4][ms4]amix=inputs=6:duration=longest:normalize=0[o]"
+   }
+  },
+  "mono8_long_venue": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "venue": "International Film Festival of the Aegean Islands",
+    "festival": "spa"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v3_greek.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": true,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "International Film Festival EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · versión original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "International Film Festival EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · versión original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "International Film EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · audiodescripción"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "International Film Festival EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "English · doblaje"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Πρωτότυπη εκδοχή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Ακουστική περιγραφή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "English dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "International Film Festival EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · versión original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "International Film Festival EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · versión original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "International Film EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · audiodescripción"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "International Film Festival EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "English · doblaje"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v3_greek.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "International Film Festival of the Aegean Islands",
+     "venue_given": "International Film Festival of the Aegean Islands",
+     "festival_language": "spa",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": {
+     "lavfi_complex": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[aid2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[aid3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+     "audio_files": [],
+     "audio_channels": "7.1",
+     "usb_layout": "mono8",
+     "gains": false,
+     "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the 7.1 output for the hub (mono8). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+    }
+   },
+   "graphs": {
+    "live": "[aid1]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[aid2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[aid3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+    "master": "[0:a:0]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];[a0][a1][a2][a3]amerge=inputs=4,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=c0|c1=c1|c2=c2|c3=c3|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m0][d0];[m0]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[mv1];[d0]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s1=framelog=verbose,aresample=48000[ms1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m1][d1];[m1]pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,ebur128@v3=peak=true:framelog=verbose,aresample=48000[mv3];[d1]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s3=framelog=verbose,aresample=48000[ms3];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m2][d2];[m2]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v4=peak=true:framelog=verbose,aresample=48000[mv4];[d2]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s4=framelog=verbose,aresample=48000[ms4];[mv1][ms1][mv3][ms3][mv4][ms4]amix=inputs=6:duration=longest:normalize=0[o]"
+   }
+  },
+  "mono16": {
+   "args": {
+    "channels": 16
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v3_greek.mkv",
+    "master": null,
+    "channels": 16,
+    "layout": "FL+FR+FC+LFE+BL+BR+FLC+FRC+BC+SL+SR+TC+TFL+TFC+TFR+TBL",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 5,
+      "slot": "V5",
+      "usb": [
+       5
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V5 (no more versions in the film for this broadcast (4 placed)): give -Set V5 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 6,
+      "slot": "V6",
+      "usb": [
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V6 (no more versions in the film for this broadcast (4 placed)): give -Set V6 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 6,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 7,
+      "slot": "V7",
+      "usb": [
+       7
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V7 (no more versions in the film for this broadcast (4 placed)): give -Set V7 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 8,
+      "slot": "V8",
+      "usb": [
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V8 (no more versions in the film for this broadcast (4 placed)): give -Set V8 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 8,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Πρωτότυπη εκδοχή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "Ακουστική περιγραφή",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "v3_greek.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "sure",
+      "title": "English dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono16",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag original",
+       "title 'Πρωτότυπη εκδοχή' contains 'πρωτότυπ'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Πρωτότυπη εκδοχή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EL 2",
+       "program_info": "Πρωτότυπη εκδοχή",
+       "el": "Πρωτότυπη εκδοχή (Ελληνικά)",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Greek version",
+       "code": "EL",
+       "role_code": "",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 2",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "Ακουστική περιγραφή",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "title 'Ακουστική περιγραφή' contains 'ακουστική περιγραφή'"
+      ],
+      "broadcast": {
+       "name": "Cinema EL AD",
+       "program_info": "Ακουστική περιγραφή",
+       "el": "Ακουστική περιγραφή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Audio description",
+       "code": "EL",
+       "role_code": "AD",
+       "language": "ell",
+       "language_tag": "el",
+       "endonym": "Ελληνικά",
+       "script": "grek",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Ελληνικά · ακουστική περιγραφή"
+      },
+      "use": {
+       "input": 0,
+       "stream": 1,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 3",
+       "file": "v3_greek.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "sure",
+       "title": "English dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'English dub' contains 'dub'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English dub",
+       "el": "Μεταγλώττιση (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · μεταγλώττιση"
+      },
+      "use": {
+       "input": 0,
+       "stream": 2,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 5,
+      "slot": "V5",
+      "usb": [
+       5
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V5 (no more versions in the film for this broadcast (4 placed)): give -Set V5 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 6,
+      "slot": "V6",
+      "usb": [
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V6 (no more versions in the film for this broadcast (4 placed)): give -Set V6 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 6,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 7,
+      "slot": "V7",
+      "usb": [
+       7
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V7 (no more versions in the film for this broadcast (4 placed)): give -Set V7 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 8,
+      "slot": "V8",
+      "usb": [
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V8 (no more versions in the film for this broadcast (4 placed)): give -Set V8 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 8,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v3_greek.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "[0:a:0]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];[a0][a1][a2][a3]amerge=inputs=4,pan=FL+FR+FC+LFE+BL+BR+FLC+FRC+BC+SL+SR+TC+TFL+TFC+TFR+TBL|c0=c0|c1=c1|c2=c2|c3=c3|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0|c8=0*c0|c9=0*c0|c10=0*c0|c11=0*c0|c12=0*c0|c13=0*c0|c14=0*c0|c15=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m0][d0];[m0]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[mv1];[d0]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s1=framelog=verbose,aresample=48000[ms1];[0:a:1]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m1][d1];[m1]pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,ebur128@v3=peak=true:framelog=verbose,aresample=48000[mv3];[d1]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s3=framelog=verbose,aresample=48000[ms3];[0:a:2]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m2][d2];[m2]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v4=peak=true:framelog=verbose,aresample=48000[mv4];[d2]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s4=framelog=verbose,aresample=48000[ms4];[mv1][ms1][mv3][ms3][mv4][ms4]amix=inputs=6:duration=longest:normalize=0[o]"
+   }
+  }
+ },
+ "reports": {
+  "el": {
+   "exit": 0,
+   "lines": [
+    "EcoFrames Inclusia: έλεγχος αρχείου ταινίας",
+    "Προδιαγραφές παράδοσης ταινίας v1.2",
+    "v3_greek.mkv",
+    "",
+    "1. ΑΡΧΕΙΟ",
+    "  v Matroska (.mkv): η προτιμώμενη μορφή",
+    "    μέγεθος 780 kB (εικόνα 144 kB, ήχος 3 κομμάτια 633 kB)",
+    "  ! Όνομα αρχείου: προτείνεται Τίτλος_Έτος.mkv",
+    "",
+    "2. ΚΟΜΜΑΤΙΑ ΗΧΟΥ (ΕΝΟΤΗΤΕΣ 3-5)",
+    "  v audio 1: Πρωτότυπη εκδοχή, γλώσσα ell, 2 ch, 48000 Hz, \"Πρωτότυπη εκδοχή\" [default,original]",
+    "        μέγεθος 211 kB (flac, 422 kbit/s)",
+    "      > θα παίζει στο Cinema EL (Auracast και κινητά)",
+    "  v audio 2: Ακουστική περιγραφή, γλώσσα ell, 2 ch, 48000 Hz, \"Ακουστική περιγραφή\" [visual_impaired]",
+    "        μέγεθος 214 kB (flac, 429 kbit/s)",
+    "      > θα παίζει στο Cinema EL AD (Auracast και κινητά)",
+    "  v audio 3: Μεταγλώττιση, γλώσσα eng, 2 ch, 48000 Hz, \"English dub\" [dub]",
+    "        μέγεθος 208 kB (flac, 415 kbit/s)",
+    "      > θα παίζει στο Cinema EN (Auracast και κινητά)",
+    "",
+    "3. ΤΙ ΘΑ ΚΑΝΟΥΜΕ ΜΕ ΤΟΝ ΗΧΟ",
+    "  v 1. Cinema EL, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1)",
+    "        όνομα «Cinema EL», πληροφορίες «Πρωτότυπη εκδοχή» (ο τίτλος του κομματιού)",
+    "  v 2. Cinema EL 2, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1) (η πρωτότυπη ξανά)",
+    "        όνομα «Cinema EL 2», πληροφορίες «Πρωτότυπη εκδοχή» (ο τίτλος του κομματιού)",
+    "  v 3. Cinema EL AD, Auracast και κινητά: Ακουστική περιγραφή (audio 2)",
+    "        όνομα «Cinema EL AD», πληροφορίες «Ακουστική περιγραφή» (ο τίτλος του κομματιού)",
+    "  v 4. Cinema EN, Auracast και κινητά: Μεταγλώττιση (audio 3)",
+    "        όνομα «Cinema EN», πληροφορίες «English dub» (ο τίτλος του κομματιού)",
+    "  > το αρχείο παίζει όπως είναι: κάθε εκδοχή στο δικό της κομμάτι και κωδικοποίηση· αν χρειαστεί διόρθωση (σημάνσεις, σειρά, ονόματα), επανασυσκευασία χωρίς επανακωδικοποίηση (ίδιο μέγεθος)",
+    "    δεν παραδόθηκε: Για βαρήκοους (καθαρός διάλογος) (προαιρετικό, ενότητα 3)",
+    "    δεν παραδόθηκε: Παιδική εκδοχή (προαιρετικό, ενότητα 3)",
+    "    δεν παραδόθηκε: Εύληπτη εκδοχή (προαιρετικό, ενότητα 3)",
+    "",
+    "4. ΥΠΟΤΙΤΛΟΙ (ΕΝΟΤΗΤΑ 6)",
+    "  ! Δεν υπάρχουν υπότιτλοι (ούτε ενσωματωμένοι ούτε δίπλα στο αρχείο, π.χ. v3_greek.ell.srt)",
+    "",
+    "ΑΠΟΤΕΛΕΣΜΑ",
+    "  v ΕΤΟΙΜΟ για αποστολή (!: 2)",
+    "v = εντάξει, ? = μάλλον (επιβεβαιώστε), ! = παρατήρηση, X = διορθώστε, > = τι θα κάνουμε",
+    "Ερωτήσεις: info@ecoframes.gr"
+   ]
+  },
+  "en": {
+   "exit": 0,
+   "lines": [
+    "EcoFrames Inclusia: film file check",
+    "Film delivery specification v1.2",
+    "v3_greek.mkv",
+    "",
+    "1. FILE",
+    "  v Matroska (.mkv): the preferred container",
+    "    size 780 kB (video 144 kB, audio 3 tracks 633 kB)",
+    "  ! File name: Title_Year.mkv is recommended",
+    "",
+    "2. AUDIO TRACKS (SECTIONS 3-5)",
+    "  v audio 1: Original version, language ell, 2 ch, 48000 Hz, \"Πρωτότυπη εκδοχή\" [default,original]",
+    "        size 211 kB (flac, 422 kbit/s)",
+    "      > will play on Cinema EL (Auracast and phones)",
+    "  v audio 2: Audio description, language ell, 2 ch, 48000 Hz, \"Ακουστική περιγραφή\" [visual_impaired]",
+    "        size 214 kB (flac, 429 kbit/s)",
+    "      > will play on Cinema EL AD (Auracast and phones)",
+    "  v audio 3: Dub, language eng, 2 ch, 48000 Hz, \"English dub\" [dub]",
+    "        size 208 kB (flac, 415 kbit/s)",
+    "      > will play on Cinema EN (Auracast and phones)",
+    "",
+    "3. WHAT WE WILL DO WITH THE SOUND",
+    "  v 1. Cinema EL, Auracast and phones: Original version (audio 1)",
+    "        name \"Cinema EL\", program info \"Πρωτότυπη εκδοχή\" (the track's own title)",
+    "  v 2. Cinema EL 2, Auracast and phones: Original version (audio 1) (the original again)",
+    "        name \"Cinema EL 2\", program info \"Πρωτότυπη εκδοχή\" (the track's own title)",
+    "  v 3. Cinema EL AD, Auracast and phones: Audio description (audio 2)",
+    "        name \"Cinema EL AD\", program info \"Ακουστική περιγραφή\" (the track's own title)",
+    "  v 4. Cinema EN, Auracast and phones: Dub (audio 3)",
+    "        name \"Cinema EN\", program info \"English dub\" (the track's own title)",
+    "  > the file plays as it is: every version in its own track and codec; if it needs fixing (flags, order, names), a remux by stream copy, nothing coded again (the same size)",
+    "    not delivered: Hard of hearing (clear dialogue) (optional, section 3)",
+    "    not delivered: Kids version (optional, section 3)",
+    "    not delivered: Easy to understand (optional, section 3)",
+    "",
+    "4. SUBTITLES (SECTION 6)",
+    "  ! No subtitles (neither in the file nor next to it, e.g. v3_greek.ell.srt)",
+    "",
+    "RESULT",
+    "  v READY to send (!: 2)",
+    "v = fine, ? = probably (please confirm), ! = remark, X = please fix, > = what we will do",
+    "Questions: info@ecoframes.gr"
+   ]
+  },
+  "both": {
+   "exit": 0,
+   "lines": [
+    "EcoFrames Inclusia: έλεγχος αρχείου ταινίας / EcoFrames Inclusia: film file check",
+    "Προδιαγραφές παράδοσης ταινίας v1.2 / Film delivery specification v1.2",
+    "v3_greek.mkv",
+    "",
+    "1. ΑΡΧΕΙΟ / 1. FILE",
+    "  v Matroska (.mkv): η προτιμώμενη μορφή / Matroska (.mkv): the preferred container",
+    "    μέγεθος 780 kB (εικόνα 144 kB, ήχος 3 κομμάτια 633 kB) / size 780 kB (video 144 kB, audio 3 tracks 633 kB)",
+    "  ! Όνομα αρχείου: προτείνεται Τίτλος_Έτος.mkv / File name: Title_Year.mkv is recommended",
+    "",
+    "2. ΚΟΜΜΑΤΙΑ ΗΧΟΥ (ΕΝΟΤΗΤΕΣ 3-5) / 2. AUDIO TRACKS (SECTIONS 3-5)",
+    "  v audio 1: Πρωτότυπη εκδοχή / Original version, γλώσσα / language ell, 2 ch, 48000 Hz, \"Πρωτότυπη εκδοχή\" [default,original]",
+    "        μέγεθος 211 kB (flac, 422 kbit/s) / size 211 kB (flac, 422 kbit/s)",
+    "      > θα παίζει στο Cinema EL (Auracast και κινητά) / will play on Cinema EL (Auracast and phones)",
+    "  v audio 2: Ακουστική περιγραφή / Audio description, γλώσσα / language ell, 2 ch, 48000 Hz, \"Ακουστική περιγραφή\" [visual_impaired]",
+    "        μέγεθος 214 kB (flac, 429 kbit/s) / size 214 kB (flac, 429 kbit/s)",
+    "      > θα παίζει στο Cinema EL AD (Auracast και κινητά) / will play on Cinema EL AD (Auracast and phones)",
+    "  v audio 3: Μεταγλώττιση / Dub, γλώσσα / language eng, 2 ch, 48000 Hz, \"English dub\" [dub]",
+    "        μέγεθος 208 kB (flac, 415 kbit/s) / size 208 kB (flac, 415 kbit/s)",
+    "      > θα παίζει στο Cinema EN (Auracast και κινητά) / will play on Cinema EN (Auracast and phones)",
+    "",
+    "3. ΤΙ ΘΑ ΚΑΝΟΥΜΕ ΜΕ ΤΟΝ ΗΧΟ / 3. WHAT WE WILL DO WITH THE SOUND",
+    "  v 1. Cinema EL, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1) / 1. Cinema EL, Auracast and phones: Original version (audio 1)",
+    "        όνομα «Cinema EL», πληροφορίες «Πρωτότυπη εκδοχή» (ο τίτλος του κομματιού) / name \"Cinema EL\", program info \"Πρωτότυπη εκδοχή\" (the track's own title)",
+    "  v 2. Cinema EL 2, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1) (η πρωτότυπη ξανά) / 2. Cinema EL 2, Auracast and phones: Original version (audio 1) (the original again)",
+    "        όνομα «Cinema EL 2», πληροφορίες «Πρωτότυπη εκδοχή» (ο τίτλος του κομματιού) / name \"Cinema EL 2\", program info \"Πρωτότυπη εκδοχή\" (the track's own title)",
+    "  v 3. Cinema EL AD, Auracast και κινητά: Ακουστική περιγραφή (audio 2) / 3. Cinema EL AD, Auracast and phones: Audio description (audio 2)",
+    "        όνομα «Cinema EL AD», πληροφορίες «Ακουστική περιγραφή» (ο τίτλος του κομματιού) / name \"Cinema EL AD\", program info \"Ακουστική περιγραφή\" (the track's own title)",
+    "  v 4. Cinema EN, Auracast και κινητά: Μεταγλώττιση (audio 3) / 4. Cinema EN, Auracast and phones: Dub (audio 3)",
+    "        όνομα «Cinema EN», πληροφορίες «English dub» (ο τίτλος του κομματιού) / name \"Cinema EN\", program info \"English dub\" (the track's own title)",
+    "  > το αρχείο παίζει όπως είναι: κάθε εκδοχή στο δικό της κομμάτι και κωδικοποίηση· αν χρειαστεί διόρθωση (σημάνσεις, σειρά, ονόματα), επανασυσκευασία χωρίς επανακωδικοποίηση (ίδιο μέγεθος) / the file plays as it is: every version in its own track and codec; if it needs fixing (flags, order, names), a remux by stream copy, nothing coded again (the same size)",
+    "    δεν παραδόθηκε: Για βαρήκοους (καθαρός διάλογος) (προαιρετικό, ενότητα 3) / not delivered: Hard of hearing (clear dialogue) (optional, section 3)",
+    "    δεν παραδόθηκε: Παιδική εκδοχή (προαιρετικό, ενότητα 3) / not delivered: Kids version (optional, section 3)",
+    "    δεν παραδόθηκε: Εύληπτη εκδοχή (προαιρετικό, ενότητα 3) / not delivered: Easy to understand (optional, section 3)",
+    "",
+    "4. ΥΠΟΤΙΤΛΟΙ (ΕΝΟΤΗΤΑ 6) / 4. SUBTITLES (SECTION 6)",
+    "  ! Δεν υπάρχουν υπότιτλοι (ούτε ενσωματωμένοι ούτε δίπλα στο αρχείο, π.χ. v3_greek.ell.srt) / No subtitles (neither in the file nor next to it, e.g. v3_greek.ell.srt)",
+    "",
+    "ΑΠΟΤΕΛΕΣΜΑ / RESULT",
+    "  v ΕΤΟΙΜΟ για αποστολή (!: 2) / READY to send (!: 2)",
+    "v = εντάξει, ? = μάλλον (επιβεβαιώστε), ! = παρατήρηση, X = διορθώστε, > = τι θα κάνουμε / v = fine, ? = probably (please confirm), ! = remark, X = please fix, > = what we will do",
+    "Ερωτήσεις: info@ecoframes.gr / Questions: info@ecoframes.gr"
+   ]
+  }
+ },
+ "sizes": {
+  "bytes": 779613,
+  "duration": 4.0,
+  "streams": [
+   {
+    "index": 0,
+    "type": "video",
+    "codec": "h264",
+    "channels": null,
+    "bytes": 143732,
+    "how": "packets"
+   },
+   {
+    "index": 1,
+    "type": "audio",
+    "codec": "flac",
+    "channels": 2,
+    "bytes": 211122,
+    "how": "packets"
+   },
+   {
+    "index": 2,
+    "type": "audio",
+    "codec": "flac",
+    "channels": 2,
+    "bytes": 214270,
+    "how": "packets"
+   },
+   {
+    "index": 3,
+    "type": "audio",
+    "codec": "flac",
+    "channels": 2,
+    "bytes": 207610,
+    "how": "packets"
+   }
+  ]
+ }
+}

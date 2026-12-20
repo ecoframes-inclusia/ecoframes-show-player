@@ -1,0 +1,35 @@
+{
+  "format": "ecoframes-inclusia-card",
+  "version": 1,
+  "about": "The Inclusia panel's presentation card when no Inclusia hub is used (Show Player 0.49.0, spec item 32). A copy named inclusia-card.json in the player's state folder replaces this one (no build needed); picture: a PNG or JPG file next to that copy (its name), else the drawn box.",
+  "learn_more": "https://ecoframes.gr",
+  "picture": null,
+  "en": {
+    "title": "Inclusia",
+    "line": "Every version of the film in its own language, to the guests' headphones, phones and Auracast speakers, in sync with the picture.",
+    "benefits": [
+      {"icon": "translate", "text": "A language for every guest"},
+      {"icon": "hearing", "text": "Audio description and clear dialogue"},
+      {"icon": "qr", "text": "No app account: scan and listen"},
+      {"icon": "headphones", "text": "Works with Auracast headphones and speakers"}
+    ],
+    "learn": "Learn more",
+    "connect": "Connect an Inclusia hub",
+    "one_line": "Inclusia: every guest hears the film in their own language.",
+    "not_here": "Without Inclusia the film plays on this laptop's sound or a multichannel sound card only: no phones, no Auracast."
+  },
+  "el": {
+    "title": "Inclusia",
+    "line": "Κάθε εκδοχή της ταινίας στη δική της γλώσσα, στα ακουστικά, στα κινητά και στα ηχεία Auracast των θεατών, συγχρονισμένη με την εικόνα.",
+    "benefits": [
+      {"icon": "translate", "text": "Μια γλώσσα για κάθε θεατή"},
+      {"icon": "hearing", "text": "Ακουστική περιγραφή και καθαρός διάλογος"},
+      {"icon": "qr", "text": "Χωρίς λογαριασμό: σκανάρετε και ακούτε"},
+      {"icon": "headphones", "text": "Με ακουστικά και ηχεία Auracast"}
+    ],
+    "learn": "Μάθετε περισσότερα",
+    "connect": "Σύνδεση ενός Inclusia",
+    "one_line": "Inclusia: κάθε θεατής ακούει την ταινία στη γλώσσα του.",
+    "not_here": "Χωρίς Inclusia η ταινία παίζει μόνο από τον ήχο του φορητού ή μια πολυκάναλη κάρτα ήχου: χωρίς κινητά, χωρίς Auracast."
+  }
+}

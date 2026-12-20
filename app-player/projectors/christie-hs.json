@@ -1,0 +1,42 @@
+{
+  "format": "inclusia-projector-profile",
+  "formatVersion": 1,
+  "id": "christie-hs",
+  "maker": "Christie",
+  "models": ["HS series (2K, 4K), TruLife+ (Griffyn, M RGB)"],
+  "tested": false,
+  "testedNote": "The serial API's form and port 3002 from Christie references (search extracts); NOT TESTED. The GS series may differ.",
+  "sources": [
+    {"title": "Christie HS Series API 020-102247-02 (PDF, not read)", "url": "https://www.christiedigital.com/"}
+  ],
+  "match": {"pjlinkInf1": ["^CHRISTIE"], "edidMaker": ["CHR"]},
+  "settings": [
+    {"menu": "Configuration > Communications > Standby (HS 2K)", "value": "Communication mode", "why": "the network answers in standby"},
+    {"menu": "Communications > PJLink", "value": "On", "why": "the player finds the projector with PJLink"}
+  ],
+  "connections": [
+    {"id": "pjlink", "engine": "pjlink", "port": 4352, "class": 1, "auth": "pjlink-md5"},
+    {"id": "christie", "engine": "text", "port": 3002, "auth": "none",
+     "send": {"lineEnd": ""}, "reply": {"end": ")", "error": "^\\(?ERR"}}
+  ],
+  "functions": {
+    "model": {"via": "pjlink"},
+    "serial": {"via": "christie", "send": "(PIF+SNUM?)", "expect": "\\(PIF\\+SNUM!\"?([^\"]+)\"?", "confirmed": false},
+    "power.state": {"via": "christie", "send": "(PWR?)", "expect": "\\(PWR!(\\d{3})", "confirmed": false,
+      "map": {"000": "standby", "001": "on", "010": "cooling", "011": "warming"}},
+    "shutter.state": {"via": "christie", "send": "(SHU?)", "expect": "\\(SHU!(\\d)", "confirmed": false, "map": {"0": "open", "1": "closed"}},
+    "input.state": {"via": "christie", "send": "(SIN?)", "expect": "\\(SIN!(\\d+)", "confirmed": false},
+    "hours.light": {"via": "pjlink"},
+    "errors": {"via": "pjlink"},
+    "status": {"via": "christie", "send": "(SST?)", "confirmed": false},
+    "shutter.close": {"via": "christie", "send": "(SHU 1)", "confirmed": false},
+    "shutter.open": {"via": "christie", "send": "(SHU 0)", "confirmed": false},
+    "mute.av.on": {"via": "pjlink"},
+    "mute.av.off": {"via": "pjlink"},
+    "power.off": {"via": "christie", "send": "(PWR 0)", "confirmed": false},
+    "power.on": {"via": "christie", "send": "(PWR 1)", "confirmed": false},
+    "mute.sound.on": {"unsupported": "most models have no audio"},
+    "lens.memory": {"unsupported": "not found in the references read"},
+    "temperature": {"unsupported": "not found in the references read"}
+  }
+}

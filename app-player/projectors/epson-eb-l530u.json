@@ -1,0 +1,62 @@
+{
+  "format": "inclusia-projector-profile",
+  "formatVersion": 1,
+  "id": "epson-eb-l530u",
+  "maker": "Epson",
+  "models": ["EB-L530U"],
+  "tested": false,
+  "testedNote": "Our projector. PJLink power, AV mute 31/30 and INNM worked in the screening test of 2026-10-28 (0.48.0); run Test each function on it, then set tested to true. The ESC/VP21 commands come from Epson's HTML guides and third-party code: not tested.",
+  "sources": [
+    {"title": "EB-L520U/L530U/L630U/L730U User's Guide (PDF, not read)", "url": "https://files.support.epson.com/docid/cpd6/cpd61218.pdf"},
+    {"title": "Epson ESC/VP21 Command List (HTML)", "url": "https://files.support.epson.com/docid/cpd6/cpd65395/EN/Monitoring/Reference/esc_vp21_command_list.html"},
+    {"title": "Epson FAQ KA-01646: ESC/VP.net on TCP 3629", "url": "https://www.epson.eu/en_EU/faq/KA-01646/contents"},
+    {"title": "Epson PJLink support, EB-L890E family (AVMT 11/21 not supported)", "url": "https://files.support.epson.com/docid/cpd6/cpd65465/EN/Monitoring/Concepts/pjlink.html"}
+  ],
+  "match": {
+    "pjlinkInf1": "^EPSON$",
+    "pjlinkInf2": ["^(EPSON )?(EB-)?L530U$"],
+    "edidMaker": ["SEC"],
+    "edidName": ["^EPSON PJ"]
+  },
+  "settings": [
+    {"menu": "Network > Network Settings > Projector Control > PJLink", "value": "On", "why": "the player finds and controls the projector with PJLink"},
+    {"menu": "Management > Operation > Standby Mode", "value": "Communication On", "why": "otherwise PJLink is silent in standby (the screening test of 2026-10-28)"},
+    {"menu": "Network > Network Settings > Projector Control > PJLink Password", "value": "the show's projector.pjlink.password, or none", "why": "the password stays in the show file"},
+    {"menu": "Network > Others > Command Communication", "value": "Compatible, with a Monitor Password", "why": "only ESC/VP.net 1.0 is known (the ESC/VP21 functions)"}
+  ],
+  "connections": [
+    {"id": "pjlink", "engine": "pjlink", "port": 4352, "class": 2, "auth": "pjlink-md5"},
+    {"id": "escvp", "engine": "text", "port": 3629, "auth": "escvpnet-header",
+     "send": {"lineEnd": "\r"}, "reply": {"end": ":", "error": "^ERR$"}, "minGapMs": 100, "timeoutMs": 5000}
+  ],
+  "functions": {
+    "model": {"via": "pjlink"},
+    "serial": {"via": "pjlink"},
+    "power.state": {"via": "escvp", "send": "PWR?", "expect": "^PWR=(\\d\\d)$", "confirmed": false,
+      "map": {"00": "standby", "01": "on", "02": "warming", "03": "cooling", "04": "standby", "05": "error", "09": "standby"}},
+    "input.state": {"via": "pjlink"},
+    "mute.state": {"via": "pjlink"},
+    "hours.light": {"via": "escvp", "send": "LAMP?", "expect": "^LAMP=(\\d+)$", "confirmed": false},
+    "errors": {"via": "escvp", "send": "ERR?", "expect": "^ERR=([0-9A-F]{2})$", "confirmed": false,
+      "map": {"00": "none", "01": "fan", "04": "high internal temperature", "0E": "power supply", "0F": "shutter", "15": "obstacle detected"}},
+    "status": {"via": "pjlink"},
+    "mute.av.on": {"via": "pjlink"},
+    "mute.av.off": {"via": "pjlink"},
+    "mute.picture.on": {"unsupported": "Epson supports only the combined AV mute (PJLink AVMT 11 not supported): use mute.av"},
+    "mute.picture.off": {"unsupported": "Epson supports only the combined AV mute (PJLink AVMT 10 not supported): use mute.av"},
+    "mute.sound.on": {"unsupported": "Epson supports only the combined AV mute (PJLink AVMT 21 not supported): use mute.av"},
+    "mute.sound.off": {"unsupported": "Epson supports only the combined AV mute (PJLink AVMT 20 not supported): use mute.av"},
+    "input.select": {"via": "pjlink", "inputs": [
+      {"name": "HDMI1", "code": "32"},
+      {"name": "HDMI2", "code": "33", "confirmed": false},
+      {"name": "HDBaseT", "code": "56", "confirmed": false},
+      {"name": "LAN", "code": "52", "confirmed": false}
+    ]},
+    "power.off": {"via": "pjlink"},
+    "power.on": {"via": "pjlink"},
+    "shutter.close": {"unsupported": "no shutter command in Epson's public documents (AV mute is the nearest)"},
+    "shutter.open": {"unsupported": "no shutter command in Epson's public documents (AV mute is the nearest)"},
+    "lens.memory": {"via": "escvp", "send": "POPLP {n}", "expect": "^$", "confirmed": false, "memories": 10},
+    "temperature": {"unsupported": "no temperature query known (ESC/VP21 or PJLink)"}
+  }
+}

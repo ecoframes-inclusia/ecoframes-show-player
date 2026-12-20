@@ -1,0 +1,206 @@
+{
+ "schema": "inclusia.dcp-info/1",
+ "folder": "D:\\dcp\\interop",
+ "standard": "Interop",
+ "package_standard": "Interop",
+ "volindex": true,
+ "pkls": 1,
+ "cpls": [
+  {
+   "id": "fc2a1036-4d31-549c-b6d7-cb3e39978bb7",
+   "title": "Tiny_FTR_F_EN-EL_51-HI-VI_2K_DI_20261007_EF_IOP_OV",
+   "kind": "feature"
+  }
+ ],
+ "cpl": {
+  "id": "fc2a1036-4d31-549c-b6d7-cb3e39978bb7",
+  "title": "Tiny_FTR_F_EN-EL_51-HI-VI_2K_DI_20261007_EF_IOP_OV",
+  "kind": "feature",
+  "annotation": "Tiny_FTR_F_EN-EL_51-HI-VI_2K_DI_20261007_EF_IOP_OV",
+  "issuer": "EcoFrames",
+  "creator": "DCP-o-matic 2.16.61",
+  "issue_date": "2026-10-07T12:00:00+03:00",
+  "isdcf": {
+   "name": "Tiny",
+   "content_type": "FTR",
+   "aspect": "flat",
+   "audio_language": "EN",
+   "subtitle_language": "EL",
+   "ccap": false,
+   "audio_type": "51-HI-VI",
+   "hi": true,
+   "vi": true,
+   "resolution": "2K",
+   "date": "20261007",
+   "standard": "IOP",
+   "package": "OV"
+  },
+  "full_title": null
+ },
+ "edit_rate": "24",
+ "fps": 24.0,
+ "frames": 54,
+ "seconds": 2.25,
+ "picture": {
+  "width": 400,
+  "height": 216,
+  "pix_fmt": "xyz12le",
+  "profile": "JPEG 2000 digital cinema 2K",
+  "codec": "jpeg2000",
+  "stored": [
+   400,
+   216
+  ],
+  "active": null,
+  "aspect": "1.85",
+  "container": "flat",
+  "stereoscopic": false
+ },
+ "sound": {
+  "file": "D:\\dcp\\interop\\sound_1.mxf",
+  "entry": 6,
+  "duration": 24,
+  "edit_rate": "24",
+  "channels": 8,
+  "sample_rate": 48000,
+  "codec": "pcm_s24le",
+  "bits": "24",
+  "labels": [
+   "L",
+   "R",
+   "C",
+   "LFE",
+   "Ls",
+   "Rs",
+   "HI",
+   "VI-N"
+  ],
+  "labels_how": "isdcf",
+  "groups": []
+ },
+ "audio_language": {
+  "language": "eng",
+  "variant": null,
+  "how": "the ISDCF name's audio language (EN)"
+ },
+ "subtitles": [
+  {
+   "kind": "subtitle",
+   "language": "ell",
+   "variant": null,
+   "format": "Interop CineCanvas XML",
+   "reels": 2,
+   "images": 1,
+   "xml_language": "Greek",
+   "cue_count": 0
+  }
+ ],
+ "reels": [
+  {
+   "n": 1,
+   "id": "c34f0d83-3b16-537c-a3fd-7380e46a6d3b",
+   "frames": 24,
+   "picture": {
+    "file": "D:\\dcp\\interop\\picture_1.mxf",
+    "entry": 6,
+    "duration": 24,
+    "intrinsic": 36,
+    "edit_rate": "24"
+   },
+   "sound": {
+    "file": "D:\\dcp\\interop\\sound_1.mxf",
+    "entry": 6,
+    "duration": 24,
+    "edit_rate": "24",
+    "channels": 8,
+    "sample_rate": 48000,
+    "codec": "pcm_s24le",
+    "bits": "24",
+    "labels": [
+     "L",
+     "R",
+     "C",
+     "LFE",
+     "Ls",
+     "Rs",
+     "HI",
+     "VI-N"
+    ],
+    "labels_how": "isdcf",
+    "groups": []
+   },
+   "subtitle": {
+    "file": "D:\\dcp\\interop\\subtitle_1.xml",
+    "entry": 6,
+    "duration": 24,
+    "language": null
+   },
+   "captions": []
+  },
+  {
+   "n": 2,
+   "id": "1c202787-c405-54a7-91c8-2219ad427597",
+   "frames": 30,
+   "picture": {
+    "file": "D:\\dcp\\interop\\picture_2.mxf",
+    "entry": 0,
+    "duration": 30,
+    "intrinsic": 30,
+    "edit_rate": "24"
+   },
+   "sound": {
+    "file": "D:\\dcp\\interop\\sound_2.mxf",
+    "entry": 0,
+    "duration": 30,
+    "edit_rate": "24",
+    "channels": 8,
+    "sample_rate": 48000,
+    "codec": "pcm_s24le",
+    "bits": "24",
+    "labels": [
+     "L",
+     "R",
+     "C",
+     "LFE",
+     "Ls",
+     "Rs",
+     "HI",
+     "VI-N"
+    ],
+    "labels_how": "isdcf",
+    "groups": []
+   },
+   "subtitle": {
+    "file": "D:\\dcp\\interop\\subtitle_2.xml",
+    "entry": 0,
+    "duration": 30,
+    "language": null
+   },
+   "captions": []
+  }
+ ],
+ "encrypted": false,
+ "version_file": false,
+ "ov_folders": [],
+ "missing": [],
+ "missing_message": null,
+ "white": "d65",
+ "white_why": "made with DCP-o-matic 2.16.61, EcoFrames, which keeps a Rec.709 master's D65 white: no adaptation (--white dci adapts from the DCI white)",
+ "problems": [],
+ "estimate": {
+  "fps": 13.7,
+  "encoder": "libx265",
+  "bytes": 13842000,
+  "seconds": 4,
+  "hash_seconds": 0,
+  "film_seconds": 2.25,
+  "what": "HEVC 40 Mbit/s + PCM 8 ch",
+  "alternative": {
+   "codec": "h264",
+   "encoder": "h264_nvenc",
+   "fps": 19.24,
+   "option": "--codec h264",
+   "seconds": 3
+  }
+ }
+}

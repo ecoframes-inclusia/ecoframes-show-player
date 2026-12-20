@@ -1,0 +1,14 @@
+EcoFrames Show Player
+Copyright 2026 EcoFrames non-profit organisation and contributors
+
+The app is under the MIT licence (file LICENSE).
+
+The Inclusia Hub's show profile is copied from the Inclusia Hub firmware
+(https://github.com/ecoframes-inclusia/inclusia-hub-firmware), because the Show Player writes profiles
+in this format and its tests check them against the hub's own parser:
+    docs/show-profile.md                  CC BY-SA 4.0 (LICENSES/CC-BY-SA-4.0.txt)
+    common/components/show_profile/       Apache-2.0 (LICENSES/Apache-2.0.txt)
+    tools/ui_sim/profiles/                Apache-2.0
+Based on Inclusia Hub by EcoFrames non-profit organisation, https://github.com/ecoframes-inclusia
+
+mpv is not in this repository; see THIRD_PARTY.md.

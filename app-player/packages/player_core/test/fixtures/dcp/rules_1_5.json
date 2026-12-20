@@ -1,0 +1,643 @@
+{
+ "schema": "inclusia.track-rules/1",
+ "version": "1.5 (2026-10-07)",
+ "about": [
+  "The rules of tools/media/tracks.py: how a film's audio and subtitle tracks are recognised (role, kind, language).",
+  "Read by tracks.py (prepare_film -Auto, check_film.py) and meant to be read by the Show Player too: one file, one set of rules.",
+  "Text matching folds case, accents and the final sigma, so 'Παιδικό', 'ΠΑΙΔΙΚΟ' and 'paidiko' are different only in the last case.",
+  "A keyword matches at the start of a word (so stems such as παιδικ match παιδικό and παιδική); a 'tokens' entry only as a whole word (short codes such as AD, SDH, VO), and case-sensitively.",
+  "Delivery specification v1.2 (EcoFrames, October 2026) sections 3, 4 and 6 are the source of the required labels.",
+  "1.1 (2026-10-05): our real QuickTime samples (D:\\test-films\\downloads\\ffmpeg-samples-mov): weak_language_tags (MOV eng), generic_handler_words, subtitle_kinds_rules.codecs (closed captions = SDH).",
+  "1.2 (2026-10-05, ADR-0019): version_priority (up to eight versions, the first four on Auracast; 'slots' stays for readers of 1.1), cinema_layout (HI on channel 7, VI-N on channel 8), stem_mix (the describer's voice over the original), loudness.",
+  "1.3 (2026-10-05, our commercial MKV, rebuilt as the synthetic fixture c1_commercial.mkv): default_flag (a default track in another language than an explicitly flagged original is a dub), language_variants (Latin American = Spanish es-419, Canadian = fr-CA, PT-BR = pt-BR, Taiwan / Hong Kong / Traditional = zh-Hant ...; never the Latin language), the Latin language only from a title that names it alone (only_alone, whole_word), text_languages.words_against_tag (common words never contradict a clear tag in a language without a word list) and a Turkish word list.",
+  "1.4 (2026-10-06, ADR-0022 / U20): names from each film's languages: the language table (endonym, display code, script, pack, individual ISO 639-3 codes; 18 more languages), naming (Broadcast Name {venue} {CODE}[ {ROLE}], Program Info in the version's own language), role_words (packs: Greek, English, Spanish, French, German, Italian, Portuguese), language_regions (pt-BR, es-419 = ES-LA, fr-CA, zh-Hant ...), Portuguese title keywords, British and American English variants.",
+  "1.5 (2026-10-07, ADR-0027 point 4): cinema_layout.title_prefix: a sound track whose title starts with 'DCP channels ' (the copy tools/media/dcp.py makes of a DCP: PCM in Matroska keeps no channel layout) lists its channels in their ISDCF positions ('DCP channels L,R,C,LFE,Ls,Rs,HI,VI-N'); HI on 7 or VI-N on 8 there reads as channel labels (label_weight), and the title is never a name (no role keywords, no language words)."
+ ],
+ "audio_roles": ["original", "dub", "ad", "hoh", "kids", "easy", "commentary", "unknown"],
+ "subtitle_kinds": ["full", "sdh", "forced"],
+ "confidence": {
+  "sure": 0.8,
+  "likely": 0.5,
+  "about": "noisy-or of the evidence weights; >= sure: used without asking; >= likely: proposed, prepare_film -Auto asks (-AcceptProposals); below: a guess, never used without the operator; any conflict: never used without the operator"
+ },
+ "evidence_weights": {
+  "flag": 0.95,
+  "flag_weak": 0.5,
+  "title": 0.9,
+  "file_name": 0.85,
+  "only_track": 0.9,
+  "first_track": 0.2,
+  "language_differs": 0.55,
+  "language_named_differs": 0.8,
+  "order": 0.35,
+  "sound": 0.85,
+  "sound_weak": 0.5,
+  "language_tag": 0.95,
+  "language_tag_weak": 0.45,
+  "language_title": 0.85,
+  "language_script": 0.35,
+  "language_text": 0.9,
+  "language_text_weak": 0.6,
+  "language_speech": 0.6,
+  "default_dub": 0.85
+ },
+ "audio_flags": {
+  "visual_impaired": "ad",
+  "descriptions": "ad",
+  "hearing_impaired": "hoh",
+  "comment": "commentary",
+  "original": "original",
+  "dub": "dub",
+  "about": "ffprobe dispositions. In Matroska: FlagVisualImpaired, FlagTextDescriptions, FlagHearingImpaired, FlagCommentary, FlagOriginal = 1 (original) or 0 (ffmpeg reports dub). 'default' alone is weak evidence for the original (flag_weak)."
+ },
+ "default_flag": {
+  "dub_when_original_flag_elsewhere": true,
+  "about": "1.3: the default flag alone is weak evidence for the original (flag_weak). When another track of the same file carries the original flag (FlagOriginal = 1) and this track does not, the default flag says nothing about the original; when its firm language also differs from the flagged original's, the default track is a dub (evidence weight default_dub, source 'file'): a release that starts with its local dub (a Brazilian release's PT-BR track) with the English original flagged."
+ },
+ "role_priority": ["ad", "hoh", "kids", "easy", "commentary", "dub", "original"],
+ "compatible_roles": [["dub", "ad"], ["dub", "hoh"], ["dub", "kids"], ["dub", "easy"], ["original", "ad"], ["original", "hoh"], ["original", "commentary"], ["dub", "commentary"]],
+ "about_compatible": "original/dub say how a track's language relates to the film; an accessibility role on top of them is no conflict (a Greek AD of an English film is flagged dub + visual_impaired). Any other pair of roles on one track is a conflict.",
+ "unique_roles": ["original", "ad", "hoh", "kids", "easy"],
+ "recommended_order": ["original", "dub", "ad", "kids", "hoh", "easy"],
+ "about_order": "the delivery specification's recommended order (section 3, '#1..#6'). Used only as a weak hint, and only when at least two tracks with sure roles already sit at their recommended places and none sits elsewhere.",
+ "keywords": {
+  "ad": {
+   "eng": ["audio description", "audio-description", "audio described", "described video", "descriptive audio", "descriptive video", "visually impaired", "for the blind", "narrated description"],
+   "ell": ["ακουστική περιγραφή", "ακουστικη περιγραφη", "ηχητική περιγραφή", "ακουστική απόδοση", "για τυφλούς", "για άτομα με προβλήματα όρασης", "akoustiki perigrafi"],
+   "fra": ["audiodescription", "audio-description", "description audio", "malvoyants", "non-voyants"],
+   "deu": ["audiodeskription", "hörfilm", "bildbeschreibung", "sehbehindert", "blinde"],
+   "spa": ["audiodescripción", "audio descripción", "audiodescrito", "ciegos", "discapacidad visual"],
+   "ita": ["audiodescrizione", "audio descrizione", "audiodescritto", "non vedenti", "ipovedenti"],
+   "por": ["audiodescrição", "audio descrição", "deficientes visuais"],
+   "tokens": ["AD", "VI-N"]
+  },
+  "hoh": {
+   "eng": ["hard of hearing", "hard-of-hearing", "hearing impaired", "clear dialogue", "clear dialog", "clean audio", "dialogue enhanced", "dialog enhanced", "enhanced dialogue", "enhanced audio intelligibility", "for the deaf"],
+   "ell": ["βαρήκο", "καθαρός διάλογος", "καθαροί διάλογοι", "καθαρός ήχος", "ενισχυμένοι διάλογοι", "για κωφούς", "variko"],
+   "fra": ["malentendant", "dialogues clairs", "dialogue clair", "son clair"],
+   "deu": ["hörgeschädigt", "schwerhörig", "klare sprache", "dialoganhebung", "sprachverständlichkeit"],
+   "spa": ["discapacidad auditiva", "diálogos claros", "hipoacús"],
+   "ita": ["non udenti", "ipoudenti", "dialoghi chiari"],
+   "por": ["diálogos claros", "deficientes auditivos", "deficiência auditiva"],
+   "tokens": ["HoH", "HOH", "HI"]
+  },
+  "kids": {
+   "eng": ["kids", "children", "childrens", "for kids", "junior"],
+   "ell": ["παιδικ", "για παιδιά", "paidiko"],
+   "fra": ["enfants", "jeunesse", "jeune public"],
+   "deu": ["kinder"],
+   "spa": ["niños", "infantil"],
+   "ita": ["bambini", "ragazzi"],
+   "por": ["infantil", "crianças", "para crianças"],
+   "tokens": []
+  },
+  "easy": {
+   "eng": ["easy to understand", "easy-to-understand", "easy to read", "easy-to-read", "easy language", "plain language", "simple language", "easy"],
+   "ell": ["εύληπτ", "ευληπτ", "απλή γλώσσα", "eulipti", "evlipti"],
+   "fra": ["facile à comprendre", "falc"],
+   "deu": ["leichte sprache", "einfache sprache"],
+   "spa": ["lectura fácil", "fácil de entender", "lenguaje sencillo"],
+   "ita": ["facile da capire", "linguaggio semplice", "facile"],
+   "por": ["fácil de compreender", "fácil de entender", "linguagem simples"],
+   "tokens": []
+  },
+  "commentary": {
+   "eng": ["commentary", "director's commentary", "directors commentary", "comments"],
+   "ell": ["σχολιασμ", "σχόλια"],
+   "fra": ["commentaire"],
+   "deu": ["kommentar"],
+   "spa": ["comentario"],
+   "ita": ["commento"],
+   "por": ["comentário"],
+   "tokens": []
+  },
+  "dub": {
+   "eng": ["dubbed", "dubbing", "dub", "dubbed version"],
+   "ell": ["μεταγλώττιση", "μεταγλωττισμ", "metaglottisi"],
+   "fra": ["doublage", "doublé", "version française"],
+   "deu": ["synchronfassung", "synchronisiert", "deutsche fassung"],
+   "spa": ["doblaje", "doblado", "doblada"],
+   "ita": ["doppiaggio", "doppiato"],
+   "por": ["dublagem", "dublado", "dublada", "dobragem", "dobrado", "dobrada"],
+   "tokens": ["VF", "VFF", "VFQ"]
+  },
+  "original": {
+   "eng": ["original version", "original language", "original soundtrack", "original audio", "original"],
+   "ell": ["πρωτότυπ", "πρωτότυπη εκδοχή", "αυθεντική"],
+   "fra": ["version originale"],
+   "deu": ["originalfassung", "originalton", "originalversion"],
+   "spa": ["versión original"],
+   "ita": ["versione originale", "originale"],
+   "por": ["versão original"],
+   "tokens": ["OV", "VO", "VOST", "OmU"]
+  }
+ },
+ "generic_titles": ["soundhandler", "subtitlehandler", "videohandler", "track", "audio", "sound", "stereo", "mono", "surround", "main", "default", "und", "undetermined", "pcm", "aac", "ac3", "eac3", "e-ac-3", "dts", "flac", "opus", "lpcm", "dolby", "digital", "subtitles", "subtitle", "text", "2.0", "5.1", "7.1", "1.0", "ch", "channels", "kbps", "khz", "bit"],
+ "about_generic": "a title made only of these words (and numbers) carries no information: 'Track 3', 'Stereo', 'Surround 5.1', 'SoundHandler'.",
+ "generic_handler_words": ["handler", "gestion", "gestionnaire", "mediensteuerung", "medienbearbeitung", "manejador", "gestore"],
+ "about_generic_handler_words": "a handler name (MP4/MOV) containing one of these words anywhere (case and accents folded) is QuickTime's or a muxer's own name in some language and says nothing: 'Apple Sound Media Handler', 'Module de gestion sonore', 'Apple Ton Mediensteuerung', 'Gestionnaire code temporel'. Titles are not affected.",
+ "weak_language_tags": {
+  "mov": {"eng": "in a MOV file QuickTime writes eng for no language too (a guess)"},
+  "about": "container -> {language tag (T code) -> why}: such a tag alone is only a guess (evidence weight language_tag_weak, below 'likely'): QuickTime stores 'no language' as code 0, which ffprobe reads as eng, also in French and German Final Cut Pro exports. It never outvotes other evidence (a title or the text naming another language wins without a conflict) and is never evidence about the other tracks (the dub and default-track rules ignore it). MKV and MP4 keep eng as a sure tag."
+ },
+ "subtitle_kinds_rules": {
+  "flags": {"hearing_impaired": "sdh", "captions": "sdh", "forced": "forced"},
+  "codecs": {"eia_608": "sdh", "cea_608": "sdh", "c608": "sdh", "eia_708": "sdh", "cea_708": "sdh"},
+  "about_codecs": "closed captions (CEA-608/708, QuickTime's 'Apple Closed Caption Media Handler') are written for deaf and hard-of-hearing viewers: SDH by their codec (evidence weight flag), never full subtitles",
+  "keywords": {
+   "sdh": {
+    "eng": ["sdh", "hard of hearing", "hearing impaired", "for the deaf", "deaf and hard of hearing", "closed captions", "captions"],
+    "ell": ["κωφ", "βαρήκο", "για κωφούς και βαρήκοους"],
+    "fra": ["sourds et malentendants", "malentendants", "ssme"],
+    "deu": ["hörgeschädigte", "für hörgeschädigte", "gehörlose", "untertitel für hörgeschädigte"],
+    "spa": ["para sordos", "sordos", "subtítulos para sordos"],
+    "ita": ["per non udenti", "non udenti", "sottotitoli per non udenti"],
+    "tokens": ["SDH", "CC", "HI", "HoH"]
+   },
+   "forced": {
+    "eng": ["forced", "foreign parts", "foreign dialogue", "signs only", "signs & songs", "signs and songs", "narrative"],
+    "ell": ["αναγκαστικ", "μόνο ξενόγλωσσ", "ξενόγλωσσα μέρη", "μόνο πινακίδες"],
+    "fra": ["forcés", "forcé", "sous-titres forcés"],
+    "deu": ["erzwungen", "nur fremdsprachige", "forced"],
+    "spa": ["forzados", "forzado"],
+    "ita": ["forzati", "forzato"],
+    "tokens": []
+   }
+  },
+  "file_tags": {"sdh": ["sdh", "hi", "cc", "hoh", "deaf"], "forced": ["forced", "foreign"], "default": ["default"]},
+  "about_file_tags": "sidecar names as players read them: Title_Year.<language>[.<tag>].<ext>, e.g. film.ell.srt, film.ell.sdh.srt, film.eng.forced.srt (delivery spec section 6)",
+  "text_sdh": {"min_cues": 20, "min_share": 0.1, "about": "a subtitle file without flags is SDH when at least 10 % of at least 20 cues carry sound tags ([MUSIC], (door closes), a music note) or SPEAKER: labels; fewer cues tell nothing"},
+  "sidecar_extensions": [".srt", ".ass", ".ssa", ".vtt", ".sub", ".sup"]
+ },
+ "subtitle_codecs": {
+  "copy_to_mkv": ["subrip", "srt", "ass", "ssa", "webvtt", "hdmv_pgs_subtitle", "dvd_subtitle", "dvb_subtitle"],
+  "convert_to_srt": ["mov_text", "text", "tx3g", "eia_608"],
+  "image": ["hdmv_pgs_subtitle", "dvd_subtitle", "dvb_subtitle"],
+  "about": "prepare_film keeps every subtitle track in the master (Matroska): text and image tracks Matroska can hold are copied; MP4/MOV text (mov_text) becomes SRT. Image subtitles cannot be restyled (spec section 6)."
+ },
+ "slots": {
+  "INT": {"roles": ["original"], "about": "the original version, whatever its language"},
+  "EL": {"roles": ["dub", "original"], "language": "ell", "about": "the Greek main version: a Greek dub, or the original when the film is Greek"},
+  "AD": {"roles": ["ad"], "prefer_language": "ell", "about": "audio description, the Greek one when there are several"},
+  "KIDS": {"roles": ["kids", "hoh", "easy"], "prefer_language": "ell", "about": "the kids version; when the film has none, the hard-of-hearing (clear dialogue) or the easy version, with a WARNING (name the broadcast after it)"}
+ },
+ "broadcast_names": {
+  "original": {"name": "Cinema INT", "program_info": "Original version", "el": "Πρωτότυπη εκδοχή"},
+  "dub": {"name": "Cinema {LANG}", "program_info": "{Language} version", "el": "Μεταγλώττιση ({language_el})"},
+  "ad": {"name": "Cinema AD", "program_info": "Audio description", "el": "Ακουστική περιγραφή"},
+  "hoh": {"name": "Cinema CLEAR", "program_info": "Clear dialogue", "el": "Καθαρός διάλογος (βαρήκοοι)"},
+  "kids": {"name": "Cinema KIDS", "program_info": "Kids version", "el": "Παιδική εκδοχή"},
+  "easy": {"name": "Cinema EASY", "program_info": "Easy to understand", "el": "Εύληπτη εκδοχή"},
+  "commentary": {"name": "Cinema COMM", "program_info": "Commentary", "el": "Σχολιασμός"},
+  "about": "proposals for the show profile ([broadcast.n] name / program_info, docs/show-profile.md) and the phones; Latin letters in 'name' (small receiver screens). {LANG} = the 2-letter code in capitals (EL), {Language} = the English name, {language_el} = the Greek name."
+ },
+ "version_priority": {
+  "hall_language": "ell",
+  "auracast": 4,
+  "max_versions": 8,
+  "auracast_by_layout": {"mono16": 8},
+  "about_mono16": "1.3 (ADR-0020): the 16-channel card's layout mono16 has 16 positions, the first 8 on Auracast (8 named broadcasts), 9-16 phone-only. A playback layout: the live mapping makes it while the film plays and a remux carries the versions as tracks; no 16-channel file is made (FLAC holds at most 8 channels; our small files rule).",
+  "order": [
+   {"id": "original", "roles": ["original"], "slot": "INT", "about": "the original version, whatever its language"},
+   {"id": "hall", "roles": ["dub", "original"], "language": "hall", "repeat_original": true, "slot": "{LANG}", "about": "the hall's main version: a dub in the hall's language, else the original again when the film is in it"},
+   {"id": "ad", "roles": ["ad"], "prefer_language": "hall", "slot": "AD", "about": "one audio description, the hall's language first"},
+   {"id": "access", "roles": ["kids", "hoh", "easy"], "prefer_language": "hall", "max": 3, "one_per_role": true, "slot": "KIDS", "role_slots": {"kids": "KIDS", "hoh": "CLEAR", "easy": "EASY"}, "about": "one kids, one hard-of-hearing (clear dialogue) and one easy version, in that order (the old KIDS order), the hall's language first; the first is named KIDS as before"},
+   {"id": "other", "roles": ["dub", "ad", "kids", "hoh", "easy"], "max": 8, "role_slots": {"dub": "{LANG}", "ad": "AD-{LANG}", "kids": "KIDS-{LANG}", "hoh": "CLEAR-{LANG}", "easy": "EASY-{LANG}"}, "about": "every other version (other languages)"},
+   {"id": "commentary", "roles": ["commentary"], "max": 8, "slot": "COMM", "about": "commentary tracks"}
+  ],
+  "position_slots": ["INT", "EL", "AD", "KIDS", "V5", "V6", "V7", "V8"],
+  "compress_roles": ["ad", "kids", "hoh", "easy"],
+  "about": "ADR-0019 point 1: the versions in this order; the first 'auracast' are the Auracast broadcasts ([broadcast.1..4]), the next ones phone-only streams ([phone.1..4]) when the layout has room (mono8). 'hall' = the hall's language (tracks.py --hall, prepare_film -HallLanguage; default hall_language). Each entry takes up to 'max' tracks (default 1) not yet placed, of its roles in this order, the preferred language first; a tie between two equally good tracks for a one-track entry is a conflict. position_slots: the names of positions pinned by the operator or left empty (INT/EL/AD/KIDS = -Int/-El/-Ad/-Kids). compress_roles: versions that get the gentle compressor. The old 'slots' table is kept for readers of rules 1.1."
+ },
+ "cinema_layout": {
+  "hi_channel": 7,
+  "vin_channel": 8,
+  "main_channels": 6,
+  "label_words": ["HI", "VI-N", "VIN", "VI"],
+  "title_prefix": "DCP channels ",
+  "layout_weight": 0.7,
+  "label_weight": 0.9,
+  "about": "ISDCF channel map (SMPTE ST 428-12): channels 1-6 the 5.1 mix (L R C LFE Ls Rs), 7 HI (hearing impaired, a dialogue-heavy mix), 8 VI-N (visually impaired narration, the describer's voice alone); the 16-channel DCP layout keeps them on 7 and 8. A track is read so when its channel layout names HI or VI-N (label_weight), when it has 12 or more channels or 8 channels with a layout other than 7.1 (layout_weight), or when it has 8 channels and its channel 8 sounds like a voice-only stem (evidence 'sound'). A silent channel 7 or 8 is left out."
+ },
+ "stem_mix": {
+  "threshold": 0.0126,
+  "ratio": 2,
+  "attack_ms": 50,
+  "release_ms": 800,
+  "about": "the describer's voice alone (VI-N, an AD stem) over the original: the original through a sidechain compressor keyed by the voice (-38 dBFS, 2:1, 50 ms, 0.8 s: about 8 dB under the describer of Elephants Dream, 0 dB between descriptions), plus the voice. prepare_film and the live mapping use these numbers."
+ },
+ "loudness": {
+  "target_lufs": -23.0,
+  "true_peak_dbtp": -2.0,
+  "reference_role": "original",
+  "about": "EBU R128 integrated loudness and true peak of every version's mono as the listener hears it (after its pick, stem mix and compressor). gain_to_target: to target_lufs (a master); gain_to_film: to the original version's loudness (the live mapping: no version louder than the film). The delivery specification asks for -23 LUFS."
+ },
+ "languages": [
+  {"t": "ell", "b": "gre", "1": "el", "en": "Greek", "el": "Ελληνικά", "words": ["greek", "ελληνικ", "griechisch", "grec", "grecque", "griego", "greco", "elliniko", "ellinika"], "endonym": "Ελληνικά", "code": "EL", "script": "grek", "pack": "ell"},
+  {"t": "eng", "1": "en", "en": "English", "el": "Αγγλικά", "words": ["english", "αγγλικ", "englisch", "anglais", "inglés", "ingles", "inglese"], "endonym": "English", "code": "EN", "script": "latn", "pack": "eng"},
+  {"t": "fra", "b": "fre", "1": "fr", "en": "French", "el": "Γαλλικά", "words": ["french", "français", "francais", "γαλλικ", "französisch", "francés", "francese"], "endonym": "Français", "code": "FR", "script": "latn", "pack": "fra"},
+  {"t": "deu", "b": "ger", "1": "de", "en": "German", "el": "Γερμανικά", "words": ["german", "deutsch", "γερμανικ", "allemand", "alemán", "tedesco"], "endonym": "Deutsch", "code": "DE", "script": "latn", "pack": "deu"},
+  {"t": "spa", "1": "es", "en": "Spanish", "el": "Ισπανικά", "words": ["spanish", "español", "espanol", "castellano", "ισπανικ", "spanisch", "espagnol", "spagnolo"], "endonym": "Español", "code": "ES", "script": "latn", "pack": "spa"},
+  {"t": "ita", "1": "it", "en": "Italian", "el": "Ιταλικά", "words": ["italian", "italiano", "ιταλικ", "italienisch", "italien"], "endonym": "Italiano", "code": "IT", "script": "latn", "pack": "ita"},
+  {"t": "por", "1": "pt", "en": "Portuguese", "el": "Πορτογαλικά", "words": ["portuguese", "português", "portugues", "πορτογαλικ"], "endonym": "Português", "code": "PT", "script": "latn", "pack": "por"},
+  {"t": "nld", "b": "dut", "1": "nl", "en": "Dutch", "el": "Ολλανδικά", "words": ["dutch", "nederlands", "ολλανδικ"], "endonym": "Nederlands", "code": "NL", "script": "latn", "pack": "eng"},
+  {"t": "tur", "1": "tr", "en": "Turkish", "el": "Τουρκικά", "words": ["turkish", "türkçe", "turkce", "τουρκικ"], "endonym": "Türkçe", "code": "TR", "script": "latn", "pack": "eng"},
+  {"t": "bul", "1": "bg", "en": "Bulgarian", "el": "Βουλγαρικά", "words": ["bulgarian", "български", "βουλγαρικ"], "endonym": "Български", "code": "BG", "script": "cyrl", "pack": "eng"},
+  {"t": "ron", "b": "rum", "1": "ro", "en": "Romanian", "el": "Ρουμανικά", "words": ["romanian", "română", "romana", "ρουμανικ"], "endonym": "Română", "code": "RO", "script": "latn", "pack": "eng"},
+  {"t": "sqi", "b": "alb", "1": "sq", "en": "Albanian", "el": "Αλβανικά", "words": ["albanian", "shqip", "αλβανικ"], "endonym": "Shqip", "code": "SQ", "script": "latn", "pack": "eng", "individual": ["als"]},
+  {"t": "mkd", "b": "mac", "1": "mk", "en": "Macedonian", "el": "Σλαβομακεδονικά", "words": ["macedonian", "македонски"], "endonym": "Македонски", "code": "MK", "script": "cyrl", "pack": "eng"},
+  {"t": "srp", "1": "sr", "en": "Serbian", "el": "Σερβικά", "words": ["serbian", "srpski", "српски", "σερβικ"], "endonym": "Српски", "code": "SR", "script": "cyrl", "pack": "eng"},
+  {"t": "hrv", "1": "hr", "en": "Croatian", "el": "Κροατικά", "words": ["croatian", "hrvatski", "κροατικ"], "endonym": "Hrvatski", "code": "HR", "script": "latn", "pack": "eng"},
+  {"t": "rus", "1": "ru", "en": "Russian", "el": "Ρωσικά", "words": ["russian", "русский", "ρωσικ"], "endonym": "Русский", "code": "RU", "script": "cyrl", "pack": "eng"},
+  {"t": "ukr", "1": "uk", "en": "Ukrainian", "el": "Ουκρανικά", "words": ["ukrainian", "українська", "ουκρανικ"], "endonym": "Українська", "code": "UK", "script": "cyrl", "pack": "eng"},
+  {"t": "pol", "1": "pl", "en": "Polish", "el": "Πολωνικά", "words": ["polish", "polski", "πολωνικ"], "endonym": "Polski", "code": "PL", "script": "latn", "pack": "eng"},
+  {"t": "ces", "b": "cze", "1": "cs", "en": "Czech", "el": "Τσεχικά", "words": ["czech", "čeština", "cestina", "τσεχικ"], "endonym": "Čeština", "code": "CS", "script": "latn", "pack": "eng"},
+  {"t": "slk", "b": "slo", "1": "sk", "en": "Slovak", "el": "Σλοβακικά", "words": ["slovak", "slovenčina", "σλοβακικ"], "endonym": "Slovenčina", "code": "SK", "script": "latn", "pack": "eng"},
+  {"t": "slv", "1": "sl", "en": "Slovenian", "el": "Σλοβενικά", "words": ["slovenian", "slovenščina", "σλοβενικ"], "endonym": "Slovenščina", "code": "SL", "script": "latn", "pack": "eng"},
+  {"t": "hun", "1": "hu", "en": "Hungarian", "el": "Ουγγρικά", "words": ["hungarian", "magyar", "ουγγρικ"], "endonym": "Magyar", "code": "HU", "script": "latn", "pack": "eng"},
+  {"t": "fin", "1": "fi", "en": "Finnish", "el": "Φινλανδικά", "words": ["finnish", "suomi", "φινλανδικ"], "endonym": "Suomi", "code": "FI", "script": "latn", "pack": "eng"},
+  {"t": "swe", "1": "sv", "en": "Swedish", "el": "Σουηδικά", "words": ["swedish", "svenska", "σουηδικ"], "endonym": "Svenska", "code": "SV", "script": "latn", "pack": "eng"},
+  {"t": "nor", "1": "no", "en": "Norwegian", "el": "Νορβηγικά", "words": ["norwegian", "norsk", "νορβηγικ"], "endonym": "Norsk", "code": "NO", "script": "latn", "pack": "eng"},
+  {"t": "nob", "1": "nb", "en": "Norwegian Bokmål", "el": "Νορβηγικά", "words": [], "endonym": "Norsk bokmål", "code": "NB", "script": "latn", "pack": "eng"},
+  {"t": "dan", "1": "da", "en": "Danish", "el": "Δανικά", "words": ["danish", "dansk", "δανικ"], "endonym": "Dansk", "code": "DA", "script": "latn", "pack": "eng"},
+  {"t": "isl", "b": "ice", "1": "is", "en": "Icelandic", "el": "Ισλανδικά", "words": ["icelandic", "íslenska", "ισλανδικ"], "endonym": "Íslenska", "code": "IS", "script": "latn", "pack": "eng"},
+  {"t": "cat", "1": "ca", "en": "Catalan", "el": "Καταλανικά", "words": ["catalan", "català", "καταλανικ"], "endonym": "Català", "code": "CA", "script": "latn", "pack": "eng"},
+  {"t": "eus", "b": "baq", "1": "eu", "en": "Basque", "el": "Βασκικά", "words": ["basque", "euskara", "βασκικ"], "endonym": "Euskara", "code": "EU", "script": "latn", "pack": "eng"},
+  {"t": "glg", "1": "gl", "en": "Galician", "el": "Γαλικιανά", "words": ["galician", "galego"], "endonym": "Galego", "code": "GL", "script": "latn", "pack": "eng"},
+  {"t": "cym", "b": "wel", "1": "cy", "en": "Welsh", "el": "Ουαλικά", "words": ["welsh", "cymraeg"], "endonym": "Cymraeg", "code": "CY", "script": "latn", "pack": "eng"},
+  {"t": "gle", "1": "ga", "en": "Irish", "el": "Ιρλανδικά", "words": ["irish", "gaeilge"], "endonym": "Gaeilge", "code": "GA", "script": "latn", "pack": "eng"},
+  {"t": "lit", "1": "lt", "en": "Lithuanian", "el": "Λιθουανικά", "words": ["lithuanian", "lietuvių"], "endonym": "Lietuvių", "code": "LT", "script": "latn", "pack": "eng"},
+  {"t": "lav", "1": "lv", "en": "Latvian", "el": "Λετονικά", "words": ["latvian", "latviešu"], "endonym": "Latviešu", "code": "LV", "script": "latn", "pack": "eng", "individual": ["lvs"]},
+  {"t": "est", "1": "et", "en": "Estonian", "el": "Εσθονικά", "words": ["estonian", "eesti"], "endonym": "Eesti", "code": "ET", "script": "latn", "pack": "eng", "individual": ["ekk"]},
+  {"t": "hye", "b": "arm", "1": "hy", "en": "Armenian", "el": "Αρμενικά", "words": ["armenian", "հայերեն", "αρμενικ"], "endonym": "Հայերեն", "code": "HY", "script": "armn", "pack": "eng"},
+  {"t": "kat", "b": "geo", "1": "ka", "en": "Georgian", "el": "Γεωργιανά", "words": ["georgian", "ქართული", "γεωργιανικ"], "endonym": "ქართული", "code": "KA", "script": "geor", "pack": "eng"},
+  {"t": "heb", "1": "he", "en": "Hebrew", "el": "Εβραϊκά", "words": ["hebrew", "עברית", "εβραϊκ"], "endonym": "עברית", "code": "HE", "script": "hebr", "pack": "eng"},
+  {"t": "ara", "1": "ar", "en": "Arabic", "el": "Αραβικά", "words": ["arabic", "العربية", "αραβικ"], "endonym": "العربية", "code": "AR", "script": "arab", "pack": "eng", "individual": ["arb"]},
+  {"t": "fas", "b": "per", "1": "fa", "en": "Persian", "el": "Περσικά", "words": ["persian", "farsi", "فارسی", "περσικ"], "endonym": "فارسی", "code": "FA", "script": "arab", "pack": "eng", "individual": ["pes"]},
+  {"t": "hin", "1": "hi", "en": "Hindi", "el": "Χίντι", "words": ["hindi", "हिन्दी"], "endonym": "हिन्दी", "code": "HIN", "script": "deva", "pack": "eng"},
+  {"t": "zho", "b": "chi", "1": "zh", "en": "Chinese", "el": "Κινεζικά", "words": ["chinese", "mandarin", "cantonese", "中文", "κινεζικ"], "endonym": "中文", "code": "ZH", "script": "hani", "pack": "eng", "individual": ["cmn"]},
+  {"t": "jpn", "1": "ja", "en": "Japanese", "el": "Ιαπωνικά", "words": ["japanese", "日本語", "ιαπωνικ"], "endonym": "日本語", "code": "JA", "script": "jpan", "pack": "eng"},
+  {"t": "kor", "1": "ko", "en": "Korean", "el": "Κορεατικά", "words": ["korean", "한국어", "κορεατικ"], "endonym": "한국어", "code": "KO", "script": "kore", "pack": "eng"},
+  {"t": "vie", "1": "vi", "en": "Vietnamese", "el": "Βιετναμέζικα", "words": ["vietnamese", "tiếng việt"], "endonym": "Tiếng Việt", "code": "VI", "script": "latn", "pack": "eng"},
+  {"t": "tha", "1": "th", "en": "Thai", "el": "Ταϊλανδικά", "words": ["thai"], "endonym": "ไทย", "code": "TH", "script": "thai", "pack": "eng"},
+  {"t": "ind", "1": "id", "en": "Indonesian", "el": "Ινδονησιακά", "words": ["indonesian", "bahasa indonesia"], "endonym": "Bahasa Indonesia", "code": "ID", "script": "latn", "pack": "eng"},
+  {"t": "msa", "b": "may", "1": "ms", "en": "Malay", "el": "Μαλαισιανά", "words": ["malay", "bahasa melayu"], "endonym": "Bahasa Melayu", "code": "MS", "script": "latn", "pack": "eng", "individual": ["zsm"]},
+  {"t": "mya", "b": "bur", "1": "my", "en": "Burmese", "el": "Βιρμανικά", "words": ["burmese"], "endonym": "မြန်မာဘာသာ", "code": "MY", "script": "mymr", "pack": "eng"},
+  {"t": "bod", "b": "tib", "1": "bo", "en": "Tibetan", "el": "Θιβετιανά", "words": ["tibetan"], "endonym": "བོད་སྐད་", "code": "BO", "script": "tibt", "pack": "eng"},
+  {"t": "mri", "b": "mao", "1": "mi", "en": "Maori", "el": "Μαορί", "words": ["maori"], "endonym": "Māori", "code": "MI", "script": "latn", "pack": "eng"},
+  {"t": "sgn", "en": "Sign language", "el": "Νοηματική", "words": ["sign language", "νοηματική"], "code": "SGN", "pack": "eng"},
+  {"t": "lat", "1": "la", "en": "Latin", "el": "Λατινικά", "words": ["latin", "latina"], "whole_word": true, "only_alone": true, "endonym": "Latina", "code": "LA", "script": "latn", "pack": "eng"},
+  {"t": "bos", "1": "bs", "en": "Bosnian", "el": "Βοσνιακά", "words": [], "endonym": "Bosanski", "code": "BS", "script": "latn", "pack": "eng"},
+  {"t": "kur", "1": "ku", "en": "Kurdish", "el": "Κουρδικά", "words": [], "endonym": "Kurdî", "code": "KU", "script": "latn", "individual": ["kmr", "ckb"], "pack": "eng"},
+  {"t": "ben", "1": "bn", "en": "Bengali", "el": "Βεγγαλικά", "words": [], "endonym": "বাংলা", "code": "BN", "script": "beng", "pack": "eng"},
+  {"t": "urd", "1": "ur", "en": "Urdu", "el": "Ούρντου", "words": [], "endonym": "اردو", "code": "UR", "script": "arab", "pack": "eng"},
+  {"t": "tam", "1": "ta", "en": "Tamil", "el": "Ταμιλικά", "words": [], "endonym": "தமிழ்", "code": "TA", "script": "taml", "pack": "eng"},
+  {"t": "pan", "1": "pa", "en": "Punjabi", "el": "Παντζάμπι", "words": [], "endonym": "ਪੰਜਾਬੀ", "code": "PA", "script": "guru", "pack": "eng"},
+  {"t": "fil", "en": "Filipino", "el": "Φιλιππινέζικα", "words": [], "endonym": "Filipino", "code": "FIL", "script": "latn", "pack": "eng"},
+  {"t": "tgl", "1": "tl", "en": "Tagalog", "el": "Ταγκαλόγκ", "words": [], "endonym": "Tagalog", "code": "TL", "script": "latn", "pack": "eng"},
+  {"t": "swa", "1": "sw", "en": "Swahili", "el": "Σουαχίλι", "words": [], "endonym": "Kiswahili", "code": "SW", "script": "latn", "individual": ["swh"], "pack": "eng"},
+  {"t": "amh", "1": "am", "en": "Amharic", "el": "Αμχαρικά", "words": [], "endonym": "አማርኛ", "code": "AM", "script": "ethi", "pack": "eng"},
+  {"t": "yue", "en": "Cantonese", "el": "Καντονέζικα", "words": [], "endonym": "粵語", "code": "YUE", "script": "hani", "pack": "eng"},
+  {"t": "bel", "1": "be", "en": "Belarusian", "el": "Λευκορωσικά", "words": [], "endonym": "Беларуская", "code": "BE", "script": "cyrl", "pack": "eng"},
+  {"t": "kaz", "1": "kk", "en": "Kazakh", "el": "Καζακικά", "words": [], "endonym": "Қазақ тілі", "code": "KK", "script": "cyrl", "pack": "eng"},
+  {"t": "aze", "1": "az", "en": "Azerbaijani", "el": "Αζερικά", "words": [], "endonym": "Azərbaycan dili", "code": "AZ", "script": "latn", "individual": ["azj"], "pack": "eng"},
+  {"t": "mlt", "1": "mt", "en": "Maltese", "el": "Μαλτεζικά", "words": [], "endonym": "Malti", "code": "MT", "script": "latn", "pack": "eng"},
+  {"t": "afr", "1": "af", "en": "Afrikaans", "el": "Αφρικάανς", "words": [], "endonym": "Afrikaans", "code": "AF", "script": "latn", "pack": "eng"},
+  {"t": "nno", "1": "nn", "en": "Norwegian Nynorsk", "el": "Νορβηγικά (νινόρσκ)", "words": [], "endonym": "Norsk nynorsk", "code": "NN", "script": "latn", "pack": "eng"},
+  {"t": "rom", "en": "Romani", "el": "Ρομανί", "words": [], "endonym": "Romani čhib", "code": "ROM", "script": "latn", "pack": "eng"}
+ ],
+ "about_language_flags": "1.3: whole_word = the language's words match only as whole words (latin, not latinoamericano); only_alone = a title names this language only when it names no other language and no language_variants word (the Latin language: 'Latin' or 'Latina' alone, never 'Latin American' or 'Latin Spanish').",
+ "language_variants": [
+  {"words": ["latin american", "latin america", "latin-american", "latinoameric", "latino americ", "latam", "lat am", "latin spanish", "espanol latino", "español latino", "es-419"], "names": "spa", "variants": {"spa": "es-419"}, "en": "Latin American Spanish", "el": "Ισπανικά Λατινικής Αμερικής"},
+  {"words": ["mexican", "mexico", "méxico", "es-mx"], "names": "spa", "variants": {"spa": "es-MX"}, "en": "Mexican Spanish", "el": "Ισπανικά Μεξικού"},
+  {"words": ["castilian", "european spanish", "españa", "espana", "spain", "es-es"], "names": "spa", "variants": {"spa": "es-ES"}, "en": "Spanish (Spain)", "el": "Ισπανικά Ισπανίας"},
+  {"words": ["latino"], "variants": {"spa": "es-419"}, "en": "Latin American Spanish", "el": "Ισπανικά Λατινικής Αμερικής"},
+  {"words": ["brazilian", "brasileiro", "brasileira", "brasil", "brazil", "pt-br", "ptbr"], "names": "por", "variants": {"por": "pt-BR"}, "en": "Brazilian Portuguese", "el": "Πορτογαλικά Βραζιλίας"},
+  {"words": ["european portuguese", "portugal", "pt-pt"], "names": "por", "variants": {"por": "pt-PT"}, "en": "European Portuguese", "el": "Πορτογαλικά Πορτογαλίας"},
+  {"words": ["québécois", "quebecois", "québec", "quebec", "fr-ca"], "names": "fra", "variants": {"fra": "fr-CA"}, "en": "Canadian French", "el": "Γαλλικά Καναδά"},
+  {"words": ["canadian", "canada"], "variants": {"fra": "fr-CA", "eng": "en-CA"}, "en": "Canadian", "el": "Καναδά"},
+  {"words": ["taiwan", "taiwanese", "zh-tw", "台灣", "臺灣"], "names": "zho", "variants": {"zho": "zh-Hant-TW"}, "en": "Chinese (Taiwan, Traditional)", "el": "Κινεζικά Ταϊβάν (παραδοσιακά)"},
+  {"words": ["hong kong", "hongkong", "zh-hk", "香港"], "names": "zho", "variants": {"zho": "zh-Hant-HK"}, "en": "Chinese (Hong Kong, Traditional)", "el": "Κινεζικά Χονγκ Κονγκ (παραδοσιακά)"},
+  {"words": ["zh-hant", "繁體", "繁体"], "names": "zho", "variants": {"zho": "zh-Hant"}, "en": "Traditional Chinese", "el": "Παραδοσιακά κινεζικά"},
+  {"words": ["traditional"], "variants": {"zho": "zh-Hant"}, "en": "Traditional Chinese", "el": "Παραδοσιακά κινεζικά"},
+  {"words": ["zh-hans", "简体", "簡體"], "names": "zho", "variants": {"zho": "zh-Hans"}, "en": "Simplified Chinese", "el": "Απλοποιημένα κινεζικά"},
+  {"words": ["simplified"], "variants": {"zho": "zh-Hans"}, "en": "Simplified Chinese", "el": "Απλοποιημένα κινεζικά"},
+  {"words": ["british english", "english (uk)", "uk english", "en-gb"], "names": "eng", "variants": {"eng": "en-GB"}, "en": "British English", "el": "Αγγλικά Ηνωμένου Βασιλείου"},
+  {"words": ["british"], "variants": {"eng": "en-GB"}, "en": "British English", "el": "Αγγλικά Ηνωμένου Βασιλείου"},
+  {"words": ["american english", "english (us)", "us english", "en-us"], "names": "eng", "variants": {"eng": "en-US"}, "en": "American English", "el": "Αγγλικά ΗΠΑ"}
+ ],
+ "about_language_variants": "1.3: regional variants named in a title (matched like the language words: folded, at the start of a word; their words are taken out of the title before the language words are looked for, so 'Latin American' never names Latin). 'names': the title names that language (evidence language_title); without it the word only refines a language the track already has (Canadian: fr-CA on a French track, en-CA on an English one; Traditional: zh-Hant on a Chinese one). The variant is reported as language_variant (BCP 47); a BCP 47 language tag with a region or script (es-419 in LanguageIETF) is a variant too. Variants never change the language or the plan.",
+ "about_language_table": "1.4: languages[] is the language table: t = ISO 639-2/T (also the ISO 639-3 code; a macrolanguage lists its individual ISO 639-3 languages in 'individual', which read as it), b = ISO 639-2/B, 1 = ISO 639-1, code = the display code in Broadcast Names, endonym = the name in the language itself (none for sign language), script = ISO 15924 of the endonym (the touchscreen draws latn, grek and cyrl today; ADR-0022 point 5), pack = the role words its program info uses (naming). The entries from bos on are new in 1.4 and carry codes only (no title words).",
+ "naming": {
+  "template": "{venue} {CODE}[ {ROLE}]",
+  "venue": "Cinema",
+  "festival_language": "ell",
+  "max_name_bytes": 32,
+  "min_name_bytes": 4,
+  "max_program_info_bytes": 63,
+  "separator": " · ",
+  "role_codes": {
+   "original": "",
+   "dub": "",
+   "ad": "AD",
+   "hoh": "HI",
+   "kids": "KIDS",
+   "easy": "EASY",
+   "commentary": "COMM"
+  },
+  "no_language_codes": {
+   "original": "INT",
+   "dub": "DUB"
+  },
+  "packs": [
+   "ell",
+   "eng",
+   "spa",
+   "fra",
+   "deu",
+   "ita",
+   "por"
+  ],
+  "fallback_pack": "eng",
+  "name_chars": "A-Za-z0-9 &'.+-",
+  "transliterate": {
+   "α": "a",
+   "β": "v",
+   "γ": "g",
+   "δ": "d",
+   "ε": "e",
+   "ζ": "z",
+   "η": "i",
+   "θ": "th",
+   "ι": "i",
+   "κ": "k",
+   "λ": "l",
+   "μ": "m",
+   "ν": "n",
+   "ξ": "x",
+   "ο": "o",
+   "π": "p",
+   "ρ": "r",
+   "σ": "s",
+   "ς": "s",
+   "τ": "t",
+   "υ": "y",
+   "φ": "f",
+   "χ": "ch",
+   "ψ": "ps",
+   "ω": "o",
+   "ου": "ou",
+   "αυ": "av",
+   "ευ": "ev",
+   "μπ": "b",
+   "ντ": "nt",
+   "а": "a",
+   "б": "b",
+   "в": "v",
+   "г": "g",
+   "д": "d",
+   "е": "e",
+   "ё": "e",
+   "ж": "zh",
+   "з": "z",
+   "и": "i",
+   "й": "y",
+   "к": "k",
+   "л": "l",
+   "м": "m",
+   "н": "n",
+   "о": "o",
+   "п": "p",
+   "р": "r",
+   "с": "s",
+   "т": "t",
+   "у": "u",
+   "ф": "f",
+   "х": "kh",
+   "ц": "ts",
+   "ч": "ch",
+   "ш": "sh",
+   "щ": "shch",
+   "ъ": "",
+   "ы": "y",
+   "ь": "",
+   "э": "e",
+   "ю": "yu",
+   "я": "ya",
+   "і": "i",
+   "ї": "yi",
+   "є": "ye",
+   "ґ": "g",
+   "ј": "j",
+   "љ": "lj",
+   "њ": "nj",
+   "ћ": "c",
+   "ђ": "dj",
+   "џ": "dz",
+   "ѓ": "gj",
+   "ќ": "kj",
+   "ѕ": "dz"
+  },
+  "about": [
+   "1.4 (ADR-0022, U20): the Broadcast Name of every version is '{venue} {CODE}' plus ' {ROLE}' for the accessible versions (role_codes: AD, HI, KIDS, EASY; COMM for a commentary; none for the original and a dub), e.g. 'Cinema PT-BR', 'Cinema EL AD'. CODE = the language's display code (languages[].code: the ISO 639-1 code in capitals, the T code where there is none; Hindi HIN, never HI, which is the hard-of-hearing role) with the region or script the file names (language_regions, else '<CODE>-<SCRIPT or REGION>'); a version without a language: the role code alone, or no_language_codes (Cinema INT).",
+   "Latin letters only (name_chars after transliterate and dropping accents; an empty venue becomes 'Cinema'), 4..max_name_bytes bytes: a long venue is cut at a word, never the code or the role. Unique within the film: a second version with the same name gets ' 2', ' 3' ... (a Greek film's original repeated for the hall: 'Cinema EL', 'Cinema EL 2'). A broadcast that carries the original because the film has no version for it (-FillMissing) is named after the language it plays, so it gets a number ('Cinema EN 2'), and its program info says '(no own version)'; never the name of a version it does not carry (1.3's 'Cinema KIDS').",
+   "Program Info (at most max_program_info_bytes bytes, cut at a character): the film's own track title when it says something (P11o's rule: not empty, not generic, not a handler name, not only language names, codes and regional words such as 'PT-BR 5.1' or 'Ingles 5.1'), else '{endonym}{separator}{role word}' in the version's own language when that language has a pack ('Português (Brasil) · dublagem', 'Ελληνικά · ακουστική περιγραφή', 'English · original'), else the language's name and the role word in the festival's language (its pack; a festival language without a pack uses fallback_pack, English): 'Ιαπωνικά · μεταγλώττιση' in a Greek festival. A version without a language: the role word alone in the festival's language. A -FillMissing broadcast: the original's program info and '(no own version)' in the same words.",
+   "Inputs: the venue (tracks.py --venue, prepare_film -Venue; default venue) and the festival's language (--festival-language / -FestivalLanguage; default festival_language, Greek): both from the festival's settings in the Show Player. languages[].pack: the language whose role words its program info uses: itself for the shipped packs (Greek, English, Spanish, French, German, Italian, Portuguese), 'eng' (the English fallback) for every other language."
+  ]
+ },
+ "role_words": {
+  "eng": {
+   "original": "original",
+   "dub": "dubbed",
+   "ad": "audio description",
+   "hoh": "clear dialogue",
+   "kids": "kids",
+   "easy": "easy to understand",
+   "commentary": "commentary",
+   "no_own_version": "no own version"
+  },
+  "ell": {
+   "original": "πρωτότυπο",
+   "dub": "μεταγλώττιση",
+   "ad": "ακουστική περιγραφή",
+   "hoh": "καθαρός διάλογος",
+   "kids": "παιδική εκδοχή",
+   "easy": "εύληπτη εκδοχή",
+   "commentary": "σχολιασμός",
+   "no_own_version": "χωρίς δική της"
+  },
+  "spa": {
+   "original": "versión original",
+   "dub": "doblaje",
+   "ad": "audiodescripción",
+   "hoh": "diálogos claros",
+   "kids": "infantil",
+   "easy": "lectura fácil",
+   "commentary": "comentarios",
+   "no_own_version": "sin versión propia"
+  },
+  "fra": {
+   "original": "version originale",
+   "dub": "doublage",
+   "ad": "audiodescription",
+   "hoh": "dialogues clairs",
+   "kids": "enfants",
+   "easy": "facile à comprendre",
+   "commentary": "commentaires",
+   "no_own_version": "sans version propre"
+  },
+  "deu": {
+   "original": "Originalfassung",
+   "dub": "Synchronfassung",
+   "ad": "Audiodeskription",
+   "hoh": "klare Sprache",
+   "kids": "Kinderfassung",
+   "easy": "Leichte Sprache",
+   "commentary": "Kommentar",
+   "no_own_version": "keine eigene Fassung"
+  },
+  "ita": {
+   "original": "versione originale",
+   "dub": "doppiaggio",
+   "ad": "audiodescrizione",
+   "hoh": "dialoghi chiari",
+   "kids": "per bambini",
+   "easy": "facile da capire",
+   "commentary": "commento",
+   "no_own_version": "senza versione propria"
+  },
+  "por": {
+   "original": "versão original",
+   "dub": "dobragem",
+   "ad": "audiodescrição",
+   "hoh": "diálogos claros",
+   "kids": "infantil",
+   "easy": "fácil de compreender",
+   "commentary": "comentários",
+   "no_own_version": "sem versão própria"
+  },
+  "about": "1.4 (ADR-0022): the role words of the program info, per pack language (languages[].pack); every word is one the recogniser reads back (keywords) so a remux titled with it keeps its role. Portuguese is European Portuguese; language_regions pt-BR overrides its words ('dublagem'). More packs are added here as files grow: a language gets its own pack by its words here and pack = its T code."
+ },
+ "language_regions": {
+  "pt-BR": {
+   "code": "PT-BR",
+   "endonym": "Português (Brasil)",
+   "en": "Portuguese (Brazil)",
+   "el": "Πορτογαλικά (Βραζιλίας)",
+   "role_words": {
+    "dub": "dublagem",
+    "easy": "fácil de entender"
+   }
+  },
+  "pt-PT": {
+   "code": "PT-PT",
+   "endonym": "Português (Portugal)",
+   "en": "Portuguese (Portugal)",
+   "el": "Πορτογαλικά (Πορτογαλίας)"
+  },
+  "es-419": {
+   "code": "ES-LA",
+   "endonym": "Español (Latinoamérica)",
+   "en": "Spanish (Latin America)",
+   "el": "Ισπανικά (Λατινικής Αμερικής)"
+  },
+  "es-MX": {
+   "code": "ES-MX",
+   "endonym": "Español (México)",
+   "en": "Spanish (Mexico)",
+   "el": "Ισπανικά (Μεξικού)"
+  },
+  "es-ES": {
+   "code": "ES-ES",
+   "endonym": "Español (España)",
+   "en": "Spanish (Spain)",
+   "el": "Ισπανικά (Ισπανίας)"
+  },
+  "fr-CA": {
+   "code": "FR-CA",
+   "endonym": "Français (Canada)",
+   "en": "French (Canada)",
+   "el": "Γαλλικά (Καναδά)"
+  },
+  "en-GB": {
+   "code": "EN-GB",
+   "endonym": "English (UK)",
+   "en": "English (UK)",
+   "el": "Αγγλικά (Ηνωμένου Βασιλείου)"
+  },
+  "en-US": {
+   "code": "EN-US",
+   "endonym": "English (US)",
+   "en": "English (US)",
+   "el": "Αγγλικά (ΗΠΑ)"
+  },
+  "en-CA": {
+   "code": "EN-CA",
+   "endonym": "English (Canada)",
+   "en": "English (Canada)",
+   "el": "Αγγλικά (Καναδά)"
+  },
+  "zh-Hant": {
+   "code": "ZH-HANT",
+   "endonym": "中文（繁體）",
+   "en": "Chinese (Traditional)",
+   "el": "Κινεζικά (παραδοσιακά)"
+  },
+  "zh-Hans": {
+   "code": "ZH-HANS",
+   "endonym": "中文（简体）",
+   "en": "Chinese (Simplified)",
+   "el": "Κινεζικά (απλοποιημένα)"
+  },
+  "zh-Hant-TW": {
+   "code": "ZH-HANT",
+   "endonym": "中文（台灣）",
+   "en": "Chinese (Taiwan)",
+   "el": "Κινεζικά (Ταϊβάν)"
+  },
+  "zh-Hant-HK": {
+   "code": "ZH-HK",
+   "endonym": "中文（香港）",
+   "en": "Chinese (Hong Kong)",
+   "el": "Κινεζικά (Χονγκ Κονγκ)"
+  },
+  "zh-TW": {
+   "code": "ZH-HANT",
+   "endonym": "中文（台灣）",
+   "en": "Chinese (Taiwan)",
+   "el": "Κινεζικά (Ταϊβάν)"
+  },
+  "zh-HK": {
+   "code": "ZH-HK",
+   "endonym": "中文（香港）",
+   "en": "Chinese (Hong Kong)",
+   "el": "Κινεζικά (Χονγκ Κονγκ)"
+  },
+  "zh-CN": {
+   "code": "ZH-HANS",
+   "endonym": "中文（简体）",
+   "en": "Chinese (Simplified)",
+   "el": "Κινεζικά (απλοποιημένα)"
+  },
+  "about": "1.4 (ADR-0022): BCP 47 variants a file names (a LanguageIETF tag, or language_variants' words in a title) -> the display code, the endonym, the English and Greek names and role words that differ from the language's pack. Looked up without regard to case, then without the last subtag (zh-Hant-MO -> zh-Hant); a variant not listed gets '<CODE>-<SCRIPT or REGION>' (DE-AT) and the language's own endonym. No region is ever assumed: en-GB / en-US only when the file says so."
+ },
+ "no_language": ["und", "mis", "mul", "zxx", "qaa", ""],
+ "about_no_language": "und = undetermined, mis = uncoded, mul = several, zxx = no linguistic content (music, effects), qaa = local use: none of them names a language",
+ "text_languages": {
+  "about": "subtitle text without a language tag: the script decides for Greek (and other non-Latin scripts); common short words for Latin-script languages (at least 5 hits and twice the next language)",
+  "scripts": {"ell": "greek", "rus": "cyrillic", "heb": "hebrew", "ara": "arabic", "jpn": "kana", "kor": "hangul", "zho": "han"},
+  "stopwords": {
+   "eng": ["the", "and", "you", "is", "are", "what", "this", "that", "to", "of", "it", "in", "we", "i'm", "don't", "where"],
+   "fra": ["le", "la", "les", "et", "vous", "est", "je", "pas", "que", "une", "des", "c'est", "dans", "nous"],
+   "deu": ["der", "die", "das", "und", "ich", "nicht", "sie", "ist", "ein", "eine", "wir", "mit", "auf", "was"],
+   "spa": ["el", "los", "las", "que", "y", "es", "no", "una", "por", "para", "está", "pero", "qué", "señor"],
+   "ita": ["il", "che", "di", "e", "non", "una", "sono", "per", "gli", "della", "questo", "cosa", "anche", "sei"],
+   "por": ["o", "os", "que", "não", "uma", "você", "está", "isso", "com", "para", "mas", "muito"],
+   "tur": ["bir", "ve", "bu", "için", "çok", "değil", "yok", "gibi", "şey", "evet", "hayır", "nasıl", "neden", "sen", "seni", "beni", "benim", "şimdi", "burada", "var"]
+  },
+  "words_against_tag": {
+   "needs_list": true,
+   "about": "1.3: common words are weak evidence: they name a language other than a clear language tag (weight language_tag, not a weak one) only when the tagged language has a word list here (or a script); otherwise the tag stands and the words are a note (a Turkish track's 'o' and 'para' are also Portuguese words). The script (Greek letters) still counts against any tag."
+  }
+ }
+}

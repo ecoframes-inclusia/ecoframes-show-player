@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Festival office//Programme//EL
+BEGIN:VTIMEZONE
+TZID:Europe/Athens
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S1@example.org
+DTSTART;TZID=Europe/Athens:20261007T210000
+DTEND;TZID=Europe/Athens:20261007T223500
+SUMMARY:Το ποτάμι θυμάται
+LOCATION:Cine Aegli\, Κεντρική
+DESCRIPTION:Σκηνοθέτης: Μ. Παππά\nΕκδοχές ήχου: EL\; EN\; AD\nQ&A: Μ. Παππά\nPre-show: standard\nΑρχείο: films/
+ river.mkv
+END:VEVENT
+BEGIN:VEVENT
+UID:S2@example.org
+DTSTART:20261007T163000Z
+SUMMARY:Ελιές
+LOCATION:Cine Aegli - Κεντρική
+END:VEVENT
+END:VCALENDAR

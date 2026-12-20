@@ -1,0 +1,5532 @@
+{
+ "about": "made by app-player/tools/make_track_fixtures.py from tools/media/fixtures.py f6_conflicting.mkv; tracks.py rules 1.4 (2026-10-06)",
+ "film": "f6_conflicting.mkv",
+ "ffprobe": {
+  "format": {
+   "format_name": "matroska,webm",
+   "duration": "4.000000"
+  },
+  "streams": [
+   {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "tags": {
+     "ENCODER": "Lavc61.28.100 libx264",
+     "DURATION": "00:00:04.000000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 1,
+    "codec_name": "flac",
+    "codec_type": "audio",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "sample_rate": "48000",
+    "tags": {
+     "language": "ell",
+     "title": "English original",
+     "ENCODER": "Lavc61.28.100 flac",
+     "DURATION": "00:00:04.000000000"
+    },
+    "disposition": {
+     "default": 1,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 2,
+    "codec_name": "flac",
+    "codec_type": "audio",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "sample_rate": "48000",
+    "tags": {
+     "language": "eng",
+     "title": "Greek dub",
+     "ENCODER": "Lavc61.28.100 flac",
+     "DURATION": "00:00:04.000000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 1,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 3,
+    "codec_name": "flac",
+    "codec_type": "audio",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "sample_rate": "48000",
+    "tags": {
+     "language": "ell",
+     "title": "Track 3",
+     "ENCODER": "Lavc61.28.100 flac",
+     "DURATION": "00:00:04.000000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 1,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 4,
+    "codec_name": "flac",
+    "codec_type": "audio",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "sample_rate": "48000",
+    "tags": {
+     "language": "ell",
+     "title": "Audio description",
+     "ENCODER": "Lavc61.28.100 flac",
+     "DURATION": "00:00:04.000000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   }
+  ]
+ },
+ "subtitle_text": {},
+ "expected": {
+  "file": "f6_conflicting.mkv",
+  "container": "mkv",
+  "duration": 4.0,
+  "rules": "1.4 (2026-10-06)",
+  "audio": [
+   {
+    "label": "audio 1",
+    "file": "f6_conflicting.mkv",
+    "input": 0,
+    "stream": 0,
+    "index": 1,
+    "codec": "flac",
+    "tags": {
+     "language": "ell",
+     "title": "English original"
+    },
+    "flags": [
+     "default"
+    ],
+    "channels": 2,
+    "layout": "stereo",
+    "sample_rate": 48000,
+    "duration": 4.0,
+    "role": "original",
+    "channel": null,
+    "pick": null,
+    "source_channels": 2,
+    "stem": false,
+    "language": "ell",
+    "language_confidence": 0.1,
+    "language_reasons": [
+     "language tag 'ell' (ISO 639-2/T) = Greek"
+    ],
+    "confidence": 0.95,
+    "status": "conflict",
+    "reasons": [
+     "flag default (the track players start with)",
+     "title 'English original' contains 'original'"
+    ],
+    "candidates": {
+     "original": 0.95
+    },
+    "conflicts": [
+     "languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)"
+    ],
+    "notes": [],
+    "language_variant": null,
+    "language_variant_reason": null
+   },
+   {
+    "label": "audio 2",
+    "file": "f6_conflicting.mkv",
+    "input": 0,
+    "stream": 1,
+    "index": 2,
+    "codec": "flac",
+    "tags": {
+     "language": "eng",
+     "title": "Greek dub"
+    },
+    "flags": [
+     "dub"
+    ],
+    "channels": 2,
+    "layout": "stereo",
+    "sample_rate": 48000,
+    "duration": 4.0,
+    "role": "dub",
+    "channel": null,
+    "pick": null,
+    "source_channels": 2,
+    "stem": false,
+    "language": "eng",
+    "language_confidence": 0.1,
+    "language_reasons": [
+     "language tag 'eng' (ISO 639-2/T) = English"
+    ],
+    "confidence": 0.99,
+    "status": "conflict",
+    "reasons": [
+     "flag dub",
+     "title 'Greek dub' contains 'dub'"
+    ],
+    "candidates": {
+     "dub": 0.99
+    },
+    "conflicts": [
+     "languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)"
+    ],
+    "notes": [],
+    "language_variant": null,
+    "language_variant_reason": null
+   },
+   {
+    "label": "audio 3",
+    "file": "f6_conflicting.mkv",
+    "input": 0,
+    "stream": 2,
+    "index": 3,
+    "codec": "flac",
+    "tags": {
+     "language": "ell",
+     "title": "Track 3"
+    },
+    "flags": [
+     "visual_impaired"
+    ],
+    "channels": 2,
+    "layout": "stereo",
+    "sample_rate": 48000,
+    "duration": 4.0,
+    "role": "ad",
+    "channel": null,
+    "pick": null,
+    "source_channels": 2,
+    "stem": false,
+    "language": "ell",
+    "language_confidence": 0.95,
+    "language_reasons": [
+     "language tag 'ell' (ISO 639-2/T) = Greek"
+    ],
+    "confidence": 0.95,
+    "status": "conflict",
+    "reasons": [
+     "flag visual_impaired"
+    ],
+    "candidates": {
+     "ad": 0.95
+    },
+    "conflicts": [
+     "another track looks like ad too"
+    ],
+    "notes": [
+     "title 'Track 3' says nothing (a generic name)"
+    ],
+    "language_variant": null,
+    "language_variant_reason": null
+   },
+   {
+    "label": "audio 4",
+    "file": "f6_conflicting.mkv",
+    "input": 0,
+    "stream": 3,
+    "index": 4,
+    "codec": "flac",
+    "tags": {
+     "language": "ell",
+     "title": "Audio description"
+    },
+    "flags": [],
+    "channels": 2,
+    "layout": "stereo",
+    "sample_rate": 48000,
+    "duration": 4.0,
+    "role": "ad",
+    "channel": null,
+    "pick": null,
+    "source_channels": 2,
+    "stem": false,
+    "language": "ell",
+    "language_confidence": 0.95,
+    "language_reasons": [
+     "language tag 'ell' (ISO 639-2/T) = Greek"
+    ],
+    "confidence": 0.9,
+    "status": "conflict",
+    "reasons": [
+     "title 'Audio description' contains 'audio description'"
+    ],
+    "candidates": {
+     "ad": 0.9
+    },
+    "conflicts": [
+     "another track looks like ad too"
+    ],
+    "notes": [],
+    "language_variant": null,
+    "language_variant_reason": null
+   }
+  ],
+  "subtitles": [],
+  "video": [
+   "h264"
+  ],
+  "conflicts": [
+   "2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')"
+  ],
+  "notes": [],
+  "inputs": [
+   "f6_conflicting.mkv"
+  ],
+  "cinema": []
+ },
+ "plans": {
+  "4": {
+   "args": {
+    "channels": 4
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f6_conflicting.mkv",
+    "master": null,
+    "channels": 4,
+    "layout": "quad",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 4",
+      "role": "ad",
+      "language": "ell",
+      "reason": "a conflict with another track for the same broadcast"
+     }
+    ],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [
+     "2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')"
+    ],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "English original",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "conflict",
+      "title": "Greek dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "Track 3",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 4",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 3,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.9,
+      "status": "conflict",
+      "title": "Audio description",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono4",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f6_conflicting.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+BL+BR|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "8": {
+   "args": {
+    "channels": 8
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f6_conflicting.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 4",
+      "role": "ad",
+      "language": "ell",
+      "reason": "a conflict with another track for the same broadcast"
+     }
+    ],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [
+     "2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')"
+    ],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "English original",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "conflict",
+      "title": "Greek dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "Track 3",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 4",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 3,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.9,
+      "status": "conflict",
+      "title": "Audio description",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "pairs",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f6_conflicting.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "anullsrc=r=48000:cl=stereo,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];anullsrc=r=48000:cl=stereo,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];anullsrc=r=48000:cl=stereo,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];anullsrc=r=48000:cl=stereo,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "mono8": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f6_conflicting.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 4",
+      "role": "ad",
+      "language": "ell",
+      "reason": "a conflict with another track for the same broadcast"
+     }
+    ],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [
+     "2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')"
+    ],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "English original",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "conflict",
+      "title": "Greek dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "Track 3",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 4",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 3,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.9,
+      "status": "conflict",
+      "title": "Audio description",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f6_conflicting.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "mono8_fill": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "fill_missing": true,
+    "accept_proposals": true
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f6_conflicting.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 4",
+      "role": "ad",
+      "language": "ell",
+      "reason": "a conflict with another track for the same broadcast"
+     }
+    ],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [
+     "2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')"
+    ],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "English original",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "conflict",
+      "title": "Greek dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "Track 3",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 4",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 3,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.9,
+      "status": "conflict",
+      "title": "Audio description",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f6_conflicting.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "mono8_eng": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "hall": "eng"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f6_conflicting.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EN",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (3 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (3 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 4",
+      "role": "ad",
+      "language": "ell",
+      "reason": "a conflict with another track for the same broadcast"
+     }
+    ],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [
+     "2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')"
+    ],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "English original",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "conflict",
+      "title": "Greek dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "Track 3",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 4",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 3,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.9,
+      "status": "conflict",
+      "title": "Audio description",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "eng",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EN",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (3 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (3 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f6_conflicting.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "pairs_fill_master": {
+   "args": {
+    "channels": 8,
+    "fill_missing": true,
+    "master": "m.mkv"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f6_conflicting.mkv",
+    "master": "m.mkv",
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 4",
+      "role": "ad",
+      "language": "ell",
+      "reason": "a conflict with another track for the same broadcast"
+     }
+    ],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [
+     "2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')"
+    ],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "English original",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "conflict",
+      "title": "Greek dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "Track 3",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 4",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 3,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.9,
+      "status": "conflict",
+      "title": "Audio description",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "pairs",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f6_conflicting.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "anullsrc=r=48000:cl=stereo,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];anullsrc=r=48000:cl=stereo,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];anullsrc=r=48000:cl=stereo,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];anullsrc=r=48000:cl=stereo,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "mono8_venue": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "fill_missing": true,
+    "venue": "Σινεμά Αιγαίου",
+    "festival": "eng"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f6_conflicting.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 4",
+      "role": "ad",
+      "language": "ell",
+      "reason": "a conflict with another track for the same broadcast"
+     }
+    ],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [
+     "2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')"
+    ],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "English original",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "conflict",
+      "title": "Greek dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "Track 3",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 4",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 3,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.9,
+      "status": "conflict",
+      "title": "Audio description",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f6_conflicting.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [
+     "the venue 'Σινεμά Αιγαίου' is written 'Sinema Aigaiou' in the Broadcast Names (Latin letters only)"
+    ],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Sinema Aigaiou",
+     "venue_given": "Σινεμά Αιγαίου",
+     "festival_language": "eng",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "mono8_long_venue": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "venue": "International Film Festival of the Aegean Islands",
+    "festival": "spa"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f6_conflicting.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 4",
+      "role": "ad",
+      "language": "ell",
+      "reason": "a conflict with another track for the same broadcast"
+     }
+    ],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [
+     "2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')"
+    ],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "English original",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "conflict",
+      "title": "Greek dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "Track 3",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 4",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 3,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.9,
+      "status": "conflict",
+      "title": "Audio description",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f6_conflicting.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "International Film Festival of the Aegean Islands",
+     "venue_given": "International Film Festival of the Aegean Islands",
+     "festival_language": "spa",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "mono16": {
+   "args": {
+    "channels": 16
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f6_conflicting.mkv",
+    "master": null,
+    "channels": 16,
+    "layout": "FL+FR+FC+LFE+BL+BR+FLC+FRC+BC+SL+SR+TC+TFL+TFC+TFR+TBL",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 5,
+      "slot": "V5",
+      "usb": [
+       5
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V5 (no more versions in the film for this broadcast (4 placed)): give -Set V5 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 6,
+      "slot": "V6",
+      "usb": [
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V6 (no more versions in the film for this broadcast (4 placed)): give -Set V6 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 6,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 7,
+      "slot": "V7",
+      "usb": [
+       7
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V7 (no more versions in the film for this broadcast (4 placed)): give -Set V7 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 8,
+      "slot": "V8",
+      "usb": [
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V8 (no more versions in the film for this broadcast (4 placed)): give -Set V8 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 8,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 4",
+      "role": "ad",
+      "language": "ell",
+      "reason": "a conflict with another track for the same broadcast"
+     }
+    ],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [
+     "2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')"
+    ],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "English original",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 1,
+      "role": "dub",
+      "language": "eng",
+      "confidence": 0.99,
+      "status": "conflict",
+      "title": "Greek dub",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 2,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.95,
+      "status": "conflict",
+      "title": "Track 3",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 4",
+      "file": "f6_conflicting.mkv",
+      "input": 0,
+      "stream": 3,
+      "role": "ad",
+      "language": "ell",
+      "confidence": 0.9,
+      "status": "conflict",
+      "title": "Audio description",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono16",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'English original' contains 'original'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for INT (flag default (the track players start with); title 'English original' contains 'original'; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -Int <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 1",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "English original",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in Greek: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EL (the film is in Greek: the original again, for the hall's language; languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)): give -El <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 3",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 2,
+       "role": "ad",
+       "language": "ell",
+       "confidence": 0.95,
+       "status": "conflict",
+       "title": "Track 3",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag visual_impaired",
+       "also possible: audio 4"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for AD (flag visual_impaired; also possible: audio 4; another track looks like ad too): give -Ad <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "ad",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 2,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 3
+      },
+      "bed": null,
+      "compress": true,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "EN",
+      "usb": [
+       4
+      ],
+      "status": "conflict",
+      "track": {
+       "label": "audio 2",
+       "file": "f6_conflicting.mkv",
+       "input": 0,
+       "stream": 1,
+       "role": "dub",
+       "language": "eng",
+       "confidence": 0.99,
+       "status": "conflict",
+       "title": "Greek dub",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag dub",
+       "title 'Greek dub' contains 'dub'"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "conflict for EN (flag dub; title 'Greek dub' contains 'dub'; languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)): give -Kids <stream>",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "other",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 1,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 2
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 5,
+      "slot": "V5",
+      "usb": [
+       5
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V5 (no more versions in the film for this broadcast (4 placed)): give -Set V5 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 6,
+      "slot": "V6",
+      "usb": [
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V6 (no more versions in the film for this broadcast (4 placed)): give -Set V6 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 6,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 7,
+      "slot": "V7",
+      "usb": [
+       7
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V7 (no more versions in the film for this broadcast (4 placed)): give -Set V7 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 8,
+      "slot": "V8",
+      "usb": [
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (4 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V8 (no more versions in the film for this broadcast (4 placed)): give -Set V8 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 8,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f6_conflicting.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+FC+LFE+BL+BR+FLC+FRC+BC+SL+SR+TC+TFL+TFC+TFR+TBL|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0|c8=0*c0|c9=0*c0|c10=0*c0|c11=0*c0|c12=0*c0|c13=0*c0|c14=0*c0|c15=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  }
+ },
+ "reports": {
+  "el": {
+   "exit": 1,
+   "lines": [
+    "EcoFrames Inclusia: έλεγχος αρχείου ταινίας",
+    "Προδιαγραφές παράδοσης ταινίας v1.2",
+    "f6_conflicting.mkv",
+    "",
+    "1. ΑΡΧΕΙΟ",
+    "  v Matroska (.mkv): η προτιμώμενη μορφή",
+    "    μέγεθος 359 kB (εικόνα 144 kB, ήχος 4 κομμάτια 212 kB)",
+    "  ! Όνομα αρχείου: προτείνεται Τίτλος_Έτος.mkv",
+    "",
+    "2. ΚΟΜΜΑΤΙΑ ΗΧΟΥ (ΕΝΟΤΗΤΕΣ 3-5)",
+    "  X audio 1: Πρωτότυπη εκδοχή, γλώσσα ell, 2 ch, 48000 Hz, \"English original\" [default]",
+    "        μέγεθος 53 kB (flac, 107 kbit/s)",
+    "      > θα παίζει στο ORIG (Auracast και κινητά)",
+    "      X αντίφαση: languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)",
+    "      ! λείπει η σήμανση original",
+    "  X audio 2: Μεταγλώττιση, γλώσσα eng, 2 ch, 48000 Hz, \"Greek dub\" [dub]",
+    "        μέγεθος 53 kB (flac, 107 kbit/s)",
+    "      > θα παίζει στο EN (Auracast και κινητά)",
+    "      X αντίφαση: languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)",
+    "  X audio 3: Ακουστική περιγραφή, γλώσσα ell, 2 ch, 48000 Hz, \"Track 3\" [visual_impaired]",
+    "        μέγεθος 51 kB (flac, 101 kbit/s)",
+    "      > θα παίζει στο AD (Auracast και κινητά)",
+    "      X αντίφαση: another track looks like ad too",
+    "  X audio 4: Ακουστική περιγραφή, γλώσσα ell, 2 ch, 48000 Hz, \"Audio description\" [-]",
+    "        μέγεθος 54 kB (flac, 109 kbit/s)",
+    "      > δεν μπαίνει στις εκδοχές του Inclusia Hub (a conflict with another track for the same broadcast)",
+    "      X αντίφαση: another track looks like ad too",
+    "      X λείπει η σήμανση visual_impaired",
+    "  X αντίφαση στο αρχείο: 2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')",
+    "",
+    "3. ΤΙ ΘΑ ΚΑΝΟΥΜΕ ΜΕ ΤΟΝ ΗΧΟ",
+    "  X 1. ORIG, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1)",
+    "  X 2. EL, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1) (η πρωτότυπη ξανά)",
+    "  X 3. AD, Auracast και κινητά: Ακουστική περιγραφή (audio 3)",
+    "  X 4. EN, Auracast και κινητά: Μεταγλώττιση (audio 2)",
+    "  > το αρχείο παίζει όπως είναι: κάθε εκδοχή στο δικό της κομμάτι και κωδικοποίηση· αν χρειαστεί διόρθωση (σημάνσεις, σειρά, ονόματα), επανασυσκευασία χωρίς επανακωδικοποίηση (ίδιο μέγεθος)",
+    "    δεν παραδόθηκε: Για βαρήκοους (καθαρός διάλογος) (προαιρετικό, ενότητα 3)",
+    "    δεν παραδόθηκε: Παιδική εκδοχή (προαιρετικό, ενότητα 3)",
+    "    δεν παραδόθηκε: Εύληπτη εκδοχή (προαιρετικό, ενότητα 3)",
+    "",
+    "4. ΥΠΟΤΙΤΛΟΙ (ΕΝΟΤΗΤΑ 6)",
+    "  ! Δεν υπάρχουν υπότιτλοι (ούτε ενσωματωμένοι ούτε δίπλα στο αρχείο, π.χ. f6_conflicting.ell.srt)",
+    "",
+    "ΑΠΟΤΕΛΕΣΜΑ",
+    "  X ΧΡΕΙΑΖΕΤΑΙ ΔΙΟΡΘΩΣΗ (X: 14, !: 3)",
+    "v = εντάξει, ? = μάλλον (επιβεβαιώστε), ! = παρατήρηση, X = διορθώστε, > = τι θα κάνουμε",
+    "Ερωτήσεις: info@ecoframes.gr"
+   ]
+  },
+  "en": {
+   "exit": 1,
+   "lines": [
+    "EcoFrames Inclusia: film file check",
+    "Film delivery specification v1.2",
+    "f6_conflicting.mkv",
+    "",
+    "1. FILE",
+    "  v Matroska (.mkv): the preferred container",
+    "    size 359 kB (video 144 kB, audio 4 tracks 212 kB)",
+    "  ! File name: Title_Year.mkv is recommended",
+    "",
+    "2. AUDIO TRACKS (SECTIONS 3-5)",
+    "  X audio 1: Original version, language ell, 2 ch, 48000 Hz, \"English original\" [default]",
+    "        size 53 kB (flac, 107 kbit/s)",
+    "      > will play on ORIG (Auracast and phones)",
+    "      X conflict: languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)",
+    "      ! flag original missing",
+    "  X audio 2: Dub, language eng, 2 ch, 48000 Hz, \"Greek dub\" [dub]",
+    "        size 53 kB (flac, 107 kbit/s)",
+    "      > will play on EN (Auracast and phones)",
+    "      X conflict: languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)",
+    "  X audio 3: Audio description, language ell, 2 ch, 48000 Hz, \"Track 3\" [visual_impaired]",
+    "        size 51 kB (flac, 101 kbit/s)",
+    "      > will play on AD (Auracast and phones)",
+    "      X conflict: another track looks like ad too",
+    "  X audio 4: Audio description, language ell, 2 ch, 48000 Hz, \"Audio description\" [-]",
+    "        size 54 kB (flac, 109 kbit/s)",
+    "      > not one of the Inclusia Hub's versions (a conflict with another track for the same broadcast)",
+    "      X conflict: another track looks like ad too",
+    "      X flag visual_impaired missing",
+    "  X conflict in the file: 2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')",
+    "",
+    "3. WHAT WE WILL DO WITH THE SOUND",
+    "  X 1. ORIG, Auracast and phones: Original version (audio 1)",
+    "  X 2. EL, Auracast and phones: Original version (audio 1) (the original again)",
+    "  X 3. AD, Auracast and phones: Audio description (audio 3)",
+    "  X 4. EN, Auracast and phones: Dub (audio 2)",
+    "  > the file plays as it is: every version in its own track and codec; if it needs fixing (flags, order, names), a remux by stream copy, nothing coded again (the same size)",
+    "    not delivered: Hard of hearing (clear dialogue) (optional, section 3)",
+    "    not delivered: Kids version (optional, section 3)",
+    "    not delivered: Easy to understand (optional, section 3)",
+    "",
+    "4. SUBTITLES (SECTION 6)",
+    "  ! No subtitles (neither in the file nor next to it, e.g. f6_conflicting.ell.srt)",
+    "",
+    "RESULT",
+    "  X NEEDS FIXING (X: 14, !: 3)",
+    "v = fine, ? = probably (please confirm), ! = remark, X = please fix, > = what we will do",
+    "Questions: info@ecoframes.gr"
+   ]
+  },
+  "both": {
+   "exit": 1,
+   "lines": [
+    "EcoFrames Inclusia: έλεγχος αρχείου ταινίας / EcoFrames Inclusia: film file check",
+    "Προδιαγραφές παράδοσης ταινίας v1.2 / Film delivery specification v1.2",
+    "f6_conflicting.mkv",
+    "",
+    "1. ΑΡΧΕΙΟ / 1. FILE",
+    "  v Matroska (.mkv): η προτιμώμενη μορφή / Matroska (.mkv): the preferred container",
+    "    μέγεθος 359 kB (εικόνα 144 kB, ήχος 4 κομμάτια 212 kB) / size 359 kB (video 144 kB, audio 4 tracks 212 kB)",
+    "  ! Όνομα αρχείου: προτείνεται Τίτλος_Έτος.mkv / File name: Title_Year.mkv is recommended",
+    "",
+    "2. ΚΟΜΜΑΤΙΑ ΗΧΟΥ (ΕΝΟΤΗΤΕΣ 3-5) / 2. AUDIO TRACKS (SECTIONS 3-5)",
+    "  X audio 1: Πρωτότυπη εκδοχή / Original version, γλώσσα / language ell, 2 ch, 48000 Hz, \"English original\" [default]",
+    "        μέγεθος 53 kB (flac, 107 kbit/s) / size 53 kB (flac, 107 kbit/s)",
+    "      > θα παίζει στο ORIG (Auracast και κινητά) / will play on ORIG (Auracast and phones)",
+    "      X αντίφαση: languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English) / conflict: languages disagree: ell (language tag 'ell' (ISO 639-2/T) = Greek), eng (title 'English original' names English)",
+    "      ! λείπει η σήμανση original / flag original missing",
+    "  X audio 2: Μεταγλώττιση / Dub, γλώσσα / language eng, 2 ch, 48000 Hz, \"Greek dub\" [dub]",
+    "        μέγεθος 53 kB (flac, 107 kbit/s) / size 53 kB (flac, 107 kbit/s)",
+    "      > θα παίζει στο EN (Auracast και κινητά) / will play on EN (Auracast and phones)",
+    "      X αντίφαση: languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek) / conflict: languages disagree: eng (language tag 'eng' (ISO 639-2/T) = English), ell (title 'Greek dub' names Greek)",
+    "  X audio 3: Ακουστική περιγραφή / Audio description, γλώσσα / language ell, 2 ch, 48000 Hz, \"Track 3\" [visual_impaired]",
+    "        μέγεθος 51 kB (flac, 101 kbit/s) / size 51 kB (flac, 101 kbit/s)",
+    "      > θα παίζει στο AD (Auracast και κινητά) / will play on AD (Auracast and phones)",
+    "      X αντίφαση: another track looks like ad too / conflict: another track looks like ad too",
+    "  X audio 4: Ακουστική περιγραφή / Audio description, γλώσσα / language ell, 2 ch, 48000 Hz, \"Audio description\" [-]",
+    "        μέγεθος 54 kB (flac, 109 kbit/s) / size 54 kB (flac, 109 kbit/s)",
+    "      > δεν μπαίνει στις εκδοχές του Inclusia Hub (a conflict with another track for the same broadcast) / not one of the Inclusia Hub's versions (a conflict with another track for the same broadcast)",
+    "      X αντίφαση: another track looks like ad too / conflict: another track looks like ad too",
+    "      X λείπει η σήμανση visual_impaired / flag visual_impaired missing",
+    "  X αντίφαση στο αρχείο: 2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description') / conflict in the file: 2 tracks look like ad in ell: audio 3 (flag visual_impaired); audio 4 (title 'Audio description' contains 'audio description')",
+    "",
+    "3. ΤΙ ΘΑ ΚΑΝΟΥΜΕ ΜΕ ΤΟΝ ΗΧΟ / 3. WHAT WE WILL DO WITH THE SOUND",
+    "  X 1. ORIG, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1) / 1. ORIG, Auracast and phones: Original version (audio 1)",
+    "  X 2. EL, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1) (η πρωτότυπη ξανά) / 2. EL, Auracast and phones: Original version (audio 1) (the original again)",
+    "  X 3. AD, Auracast και κινητά: Ακουστική περιγραφή (audio 3) / 3. AD, Auracast and phones: Audio description (audio 3)",
+    "  X 4. EN, Auracast και κινητά: Μεταγλώττιση (audio 2) / 4. EN, Auracast and phones: Dub (audio 2)",
+    "  > το αρχείο παίζει όπως είναι: κάθε εκδοχή στο δικό της κομμάτι και κωδικοποίηση· αν χρειαστεί διόρθωση (σημάνσεις, σειρά, ονόματα), επανασυσκευασία χωρίς επανακωδικοποίηση (ίδιο μέγεθος) / the file plays as it is: every version in its own track and codec; if it needs fixing (flags, order, names), a remux by stream copy, nothing coded again (the same size)",
+    "    δεν παραδόθηκε: Για βαρήκοους (καθαρός διάλογος) (προαιρετικό, ενότητα 3) / not delivered: Hard of hearing (clear dialogue) (optional, section 3)",
+    "    δεν παραδόθηκε: Παιδική εκδοχή (προαιρετικό, ενότητα 3) / not delivered: Kids version (optional, section 3)",
+    "    δεν παραδόθηκε: Εύληπτη εκδοχή (προαιρετικό, ενότητα 3) / not delivered: Easy to understand (optional, section 3)",
+    "",
+    "4. ΥΠΟΤΙΤΛΟΙ (ΕΝΟΤΗΤΑ 6) / 4. SUBTITLES (SECTION 6)",
+    "  ! Δεν υπάρχουν υπότιτλοι (ούτε ενσωματωμένοι ούτε δίπλα στο αρχείο, π.χ. f6_conflicting.ell.srt) / No subtitles (neither in the file nor next to it, e.g. f6_conflicting.ell.srt)",
+    "",
+    "ΑΠΟΤΕΛΕΣΜΑ / RESULT",
+    "  X ΧΡΕΙΑΖΕΤΑΙ ΔΙΟΡΘΩΣΗ (X: 14, !: 3) / NEEDS FIXING (X: 14, !: 3)",
+    "v = εντάξει, ? = μάλλον (επιβεβαιώστε), ! = παρατήρηση, X = διορθώστε, > = τι θα κάνουμε / v = fine, ? = probably (please confirm), ! = remark, X = please fix, > = what we will do",
+    "Ερωτήσεις: info@ecoframes.gr / Questions: info@ecoframes.gr"
+   ]
+  }
+ },
+ "sizes": {
+  "bytes": 358767,
+  "duration": 4.0,
+  "streams": [
+   {
+    "index": 0,
+    "type": "video",
+    "codec": "h264",
+    "channels": null,
+    "bytes": 143732,
+    "how": "packets"
+   },
+   {
+    "index": 1,
+    "type": "audio",
+    "codec": "flac",
+    "channels": 2,
+    "bytes": 53270,
+    "how": "packets"
+   },
+   {
+    "index": 2,
+    "type": "audio",
+    "codec": "flac",
+    "channels": 2,
+    "bytes": 53437,
+    "how": "packets"
+   },
+   {
+    "index": 3,
+    "type": "audio",
+    "codec": "flac",
+    "channels": 2,
+    "bytes": 50600,
+    "how": "packets"
+   },
+   {
+    "index": 4,
+    "type": "audio",
+    "codec": "flac",
+    "channels": 2,
+    "bytes": 54384,
+    "how": "packets"
+   }
+  ]
+ }
+}

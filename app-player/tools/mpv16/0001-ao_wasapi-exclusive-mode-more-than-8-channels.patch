@@ -1,0 +1,96 @@
+Subject: [PATCH] ao_wasapi: allow more than 8 channels in exclusive mode
+
+set_waveformat() replaces every layout of more than 8 channels with 7.1
+before IAudioClient is asked, and search_channels() only tries layouts of
+up to 8 channels, so a device offering e.g. 16 channels (mask 0x0000FFFF,
+a multichannel USB Audio Class 2 card) can never be opened, not even in
+exclusive mode with the exact layout requested.
+
+In exclusive mode, keep a layout of more than 8 channels when its speaker
+positions fit the WAVEFORMATEXTENSIBLE mask exactly (known, distinct
+positions FL..TBR), and try such a requested layout first in the exclusive
+search, so its sample formats (e.g. 32-bit container with 24 valid bits)
+and rates are searched as well. Shared mode and layouts that do not fit
+the mask behave as before.
+
+Tested with mpv 0.40.0 (app-player/tools/mpv16 of auracast-cinema).
+---
+--- a/audio/out/ao_wasapi_utils.c	2026-10-05 22:07:03.481115200 +0300
++++ b/audio/out/ao_wasapi_utils.c	2026-10-05 22:07:03.510165000 +0300
+@@ -187,9 +187,25 @@
+     wf->nAvgBytesPerSec = wf->nSamplesPerSec * wf->nBlockAlign;
+ }
+ 
++// Whether dwChannelMask describes this channel map exactly: known, distinct
++// speaker positions, each one a WAVEFORMATEXTENSIBLE speaker bit (FL..TBR).
++// Multichannel USB and pro audio devices offer such maps with more than 8
++// channels in exclusive mode (e.g. 16 channels with the mask 0x0000FFFF).
++static bool chmap_is_exact_waveext(const struct mp_chmap *channels)
++{
++    if (!mp_chmap_is_waveext(channels) || mp_chmap_is_unknown(channels))
++        return false;
++    for (int n = 0; n < channels->num; n++) {
++        if (channels->speaker[n] > MP_SPEAKER_ID_TBR)
++            return false;
++    }
++    return true;
++}
++
+ static void set_waveformat(WAVEFORMATEXTENSIBLE *wformat,
+                            struct wasapi_sample_fmt *format,
+-                           DWORD samplerate, struct mp_chmap *channels)
++                           DWORD samplerate, struct mp_chmap *channels,
++                           bool exclusive)
+ {
+     wformat->Format.wFormatTag     = WAVE_FORMAT_EXTENSIBLE;
+     wformat->Format.nChannels      = channels->num;
+@@ -203,7 +219,12 @@
+     uint64_t chans = mp_chmap_to_waveext(channels);
+     wformat->dwChannelMask = chans;
+ 
+-    if (wformat->Format.nChannels > 8 || wformat->dwChannelMask != chans) {
++    // In exclusive mode, a map with more than 8 channels is kept when its
++    // speaker positions fit the mask exactly; the device decides.
++    bool wide_ok = exclusive && chmap_is_exact_waveext(channels);
++    if ((wformat->Format.nChannels > 8 && !wide_ok) ||
++        wformat->dwChannelMask != chans)
++    {
+         // IAudioClient::IsFormatSupported tend to fallback to stereo for closest
+         // format match when there are more channels. Remix to standard layout.
+         // Also if input channel mask has channels outside 32-bits override it
+@@ -387,7 +408,7 @@
+     struct wasapi_sample_fmt alt_formats[MP_ARRAY_SIZE(wasapi_formats)];
+     wasapi_get_best_sample_formats(ao->format, alt_formats);
+     for (int n = 0; alt_formats[n].mp_format; n++) {
+-        set_waveformat(wformat, &alt_formats[n], samplerate, channels);
++        set_waveformat(wformat, &alt_formats[n], samplerate, channels, true);
+         if (try_format_exclusive(ao, wformat))
+             return true;
+     }
+@@ -446,6 +467,16 @@
+          "7.1(wide)", "7.1(wide-side)", "7.1(rear)", "octagonal", NULL};
+ 
+     wformat->Format.nSamplesPerSec = 0;
++
++    // None of the layouts above has more than 8 channels: try such a request
++    // first, as it is, so its sample formats and rates are searched too.
++    struct mp_chmap requested = ao->channels;
++    mp_chmap_reorder_to_waveext(&requested);
++    if (requested.num > 8 && chmap_is_exact_waveext(&requested)) {
++        if (search_samplerates(ao, wformat, &requested))
++            mp_chmap_sel_add_map(&chmap_sel, &requested);
++    }
++
+     for (int j = 0; channel_layouts[j]; j++) {
+         mp_chmap_from_str(&entry, bstr0(channel_layouts[j]));
+         if (!wformat->Format.nSamplesPerSec) {
+@@ -574,7 +605,8 @@
+ 
+     AUDCLNT_SHAREMODE share_mode;
+     WAVEFORMATEXTENSIBLE wformat;
+-    set_waveformat(&wformat, &wasapi_format, ao->samplerate, &channels);
++    set_waveformat(&wformat, &wasapi_format, ao->samplerate, &channels,
++                   state->opt_exclusive);
+ 
+     if (state->opt_exclusive || af_fmt_is_spdif(ao->format)) {
+         share_mode = AUDCLNT_SHAREMODE_EXCLUSIVE;

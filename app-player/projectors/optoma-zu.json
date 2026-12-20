@@ -1,0 +1,44 @@
+{
+  "format": "inclusia-projector-profile",
+  "formatVersion": 1,
+  "id": "optoma-zu",
+  "maker": "Optoma",
+  "models": ["ZU, ZK and ZH laser series"],
+  "tested": false,
+  "testedNote": "Telnet on TCP 23 and the framing from Optoma's manuals; the codes beyond power are UNCONFIRMED: NOT TESTED.",
+  "sources": [
+    {"title": "Optoma RS232 Protocol Function List (per model, PDF, not read)", "url": "https://www.optoma.com/"}
+  ],
+  "match": {"pjlinkInf1": ["^OPTOMA"], "edidMaker": ["OTM", "OPT"]},
+  "settings": [
+    {"menu": "Network > Control > Telnet", "value": "On", "why": "the Optoma commands on TCP 23"},
+    {"menu": "Power Settings > Standby Power Mode", "value": "Active (not Eco)", "why": "the network stays on in standby"}
+  ],
+  "connections": [
+    {"id": "pjlink", "engine": "pjlink", "port": 4352, "class": 1, "auth": "pjlink-md5"},
+    {"id": "telnet", "engine": "text", "port": 23, "auth": "none",
+     "send": {"lineEnd": "\r"}, "reply": {"end": "\r", "error": "^F$"}, "minGapMs": 200}
+  ],
+  "functions": {
+    "model": {"via": "pjlink"},
+    "power.state": {"via": "telnet", "send": "~00124 1", "expect": "^Ok(\\d)$", "confirmed": false, "map": {"0": "standby", "1": "on"}},
+    "input.state": {"via": "telnet", "send": "~00121 1", "expect": "^Ok(\\d+)$", "confirmed": false},
+    "mute.state": {"via": "pjlink"},
+    "hours.light": {"via": "telnet", "send": "~00108 1", "expect": "^Ok(\\d+)$", "confirmed": false},
+    "errors": {"via": "pjlink"},
+    "status": {"via": "pjlink"},
+    "mute.av.on": {"via": "telnet", "send": "~0002 1", "expect": "^P$", "confirmed": false},
+    "mute.av.off": {"via": "telnet", "send": "~0002 0", "expect": "^P$", "confirmed": false},
+    "mute.sound.on": {"via": "telnet", "send": "~0003 1", "expect": "^P$", "confirmed": false},
+    "mute.sound.off": {"via": "telnet", "send": "~0003 0", "expect": "^P$", "confirmed": false},
+    "input.select": {"via": "telnet", "send": "~0012 {code}", "expect": "^P$", "confirmed": false, "inputs": [
+      {"name": "HDMI1", "code": "1", "confirmed": false},
+      {"name": "HDMI2", "code": "15", "confirmed": false}
+    ]},
+    "power.off": {"via": "telnet", "send": "~0000 0", "expect": "^P$", "confirmed": false},
+    "power.on": {"via": "telnet", "send": "~0000 1", "expect": "^P$", "confirmed": false},
+    "shutter.close": {"unsupported": "per model; not read"},
+    "lens.memory": {"unsupported": "per model; not read"},
+    "temperature": {"unsupported": "per model; not read"}
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "format": "ecoframes-show",
+  "version": 1,
+  "title": "Example: rehearsal with the test media",
+  "projector": { "screen": 1, "fullscreen": true },
+  "audio": { "output": "hub", "device": null, "channels": 4 },
+  "kit": { "url": "http://127.0.0.1:8810" },
+  "sync": { "presentation_ms": 500, "projector_lag_ms": 0 },
+  "schedule": { "date": null, "time_zone": "Europe/Athens", "arm_min": 15 },
+  "holding_picture": "holding.png",
+  "blackout_keeps_sound": true,
+  "cue_targets": { "lights": { "address": "127.0.0.1", "port": 9000 } },
+  "items": [
+    {
+      "id": "sync",
+      "title": "Sync test (flash and beep every 2 s)",
+      "film": "sync_4ch.mkv",
+      "subtitles": [],
+      "in_s": null,
+      "out_s": 20,
+      "end_action": "cue_next",
+      "start_at": "21:00",
+      "start_mode": "go",
+      "cues": [
+        { "at": "start-2:00", "prompt": "Doors close" },
+        { "at": "start", "osc": { "target": "lights", "path": "/house/down", "args": [1] } },
+        { "at": "end-5", "prompt": "House lights up in 5 s" },
+        { "at": "end", "osc": { "target": "lights", "path": "/house/up", "args": [1] } }
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "Voice ident: each version names itself",
+      "film": "voice_4ch.flac",
+      "subtitles": [],
+      "in_s": null,
+      "out_s": null,
+      "end_action": "holding",
+      "start_at": null
+    }
+  ]
+}

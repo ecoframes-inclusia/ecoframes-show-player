@@ -1,0 +1,46 @@
+{
+  "format": "inclusia-projector-profile",
+  "formatVersion": 1,
+  "id": "panasonic-ntcontrol",
+  "maker": "Panasonic",
+  "models": ["PT-RZ, RQ, MZ, REZ, VMZ series"],
+  "tested": false,
+  "testedNote": "NTCONTROL commands from Panasonic document snippets and a community library: NOT TESTED; the per-model Control Command List PDFs were not read. The Web API of new models needs an HTTP engine (a newer Show Player).",
+  "sources": [
+    {"title": "Panasonic projector control command lists (per model, PDF, not read)", "url": "https://docs.connect.panasonic.com/projector/download/command/"}
+  ],
+  "match": {"pjlinkInf1": ["^PANASONIC"], "edidMaker": ["MEI", "PNS"]},
+  "settings": [
+    {"menu": "Network > Network Control > Command Control", "value": "On", "why": "NTCONTROL on TCP 1024"},
+    {"menu": "Network > PJLink", "value": "On (the password is the web administrator's)", "why": "the player finds the projector with PJLink"},
+    {"menu": "Projector Setup > ECO Management > Standby Mode", "value": "Normal (not Eco)", "why": "the network stays on in standby"}
+  ],
+  "connections": [
+    {"id": "pjlink", "engine": "pjlink", "port": 4352, "class": 1, "auth": "pjlink-md5"},
+    {"id": "nt", "engine": "text", "port": 1024, "auth": "ntcontrol-md5", "user": "admin1",
+     "send": {"lineEnd": "\r"}, "reply": {"end": "\r", "error": "^(00)?ERR[1-5A]$"}, "minGapMs": 500}
+  ],
+  "functions": {
+    "model": {"via": "nt", "send": "00QID", "expect": "^00(.+)$", "confirmed": false},
+    "power.state": {"via": "nt", "send": "00QPW", "expect": "^00(\\d{3})$", "confirmed": false, "map": {"000": "standby", "001": "on"}},
+    "input.state": {"via": "pjlink"},
+    "mute.state": {"via": "pjlink"},
+    "shutter.state": {"via": "nt", "send": "00QSH", "expect": "^00(\\d)$", "confirmed": false, "map": {"0": "open", "1": "closed"}},
+    "hours.light": {"via": "pjlink"},
+    "errors": {"via": "pjlink"},
+    "status": {"via": "pjlink"},
+    "mute.av.on": {"via": "pjlink"},
+    "mute.av.off": {"via": "pjlink"},
+    "shutter.close": {"via": "nt", "send": "00OSH:1", "expect": "^00OSH(:1)?$", "confirmed": false},
+    "shutter.open": {"via": "nt", "send": "00OSH:0", "expect": "^00OSH(:0)?$", "confirmed": false},
+    "input.select": {"via": "nt", "send": "00IIS:{code}", "expect": "^00IIS", "confirmed": false, "inputs": [
+      {"name": "HDMI", "code": "HD1"},
+      {"name": "SDI", "code": "SD1", "confirmed": false},
+      {"name": "DIGITAL LINK", "code": "DL1", "confirmed": false}
+    ]},
+    "power.off": {"via": "nt", "send": "00POF", "expect": "^00POF$", "confirmed": false},
+    "power.on": {"via": "nt", "send": "00PON", "expect": "^00PON$", "confirmed": false},
+    "lens.memory": {"unsupported": "the lens memory command was not read in the Control Command List"},
+    "temperature": {"unsupported": "the temperature query was not read in the Control Command List"}
+  }
+}

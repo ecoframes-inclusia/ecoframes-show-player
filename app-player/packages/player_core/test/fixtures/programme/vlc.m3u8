@@ -1,0 +1,8 @@
+#EXTM3U
+#EXTINF:95,The River Remembers
+#EXTVLCOPT:start-time=12.5
+#EXTVLCOPT:stop-time=5700
+films/river.mkv
+#EXTINF:-1,Αλάτι
+file:///D:/festival/films/salt%20short.mkv
+http://example.org/stream.m3u8

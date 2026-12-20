@@ -1,0 +1,47 @@
+{
+  "format": "inclusia-projector-profile",
+  "formatVersion": 1,
+  "id": "benq-lu-lk",
+  "maker": "BenQ",
+  "models": ["LU, LK and LH series"],
+  "tested": false,
+  "testedNote": "Port 8000 and the framing from BenQ's RS232 control guides; most command words from other models' guides: NOT TESTED.",
+  "sources": [
+    {"title": "BenQ RS232 control guides (PDF, not read; port 8000 and the framing from excerpts)", "url": "https://esupportdownload.benq.com/"}
+  ],
+  "match": {"pjlinkInf1": ["^BENQ"], "edidMaker": ["BNQ"]},
+  "settings": [
+    {"menu": "Settings > Network > Projector control over LAN (RS232 over LAN, port 8000)", "value": "On", "why": "the BenQ commands on TCP 8000"},
+    {"menu": "Settings > Standby Settings > Network", "value": "On", "why": "the network stays on in standby"}
+  ],
+  "connections": [
+    {"id": "pjlink", "engine": "pjlink", "port": 4352, "class": 1, "auth": "pjlink-md5"},
+    {"id": "benq", "engine": "text", "port": 8000, "auth": "none",
+     "send": {"prefix": "\r", "lineEnd": "\r"}, "reply": {"end": "#", "error": "(Illegal format|Unsupported item|Block item)", "ignore": "=\\?$"}}
+  ],
+  "functions": {
+    "model": {"via": "benq", "send": "*modelname=?#", "expect": "\\*MODELNAME=(.+)$", "confirmed": false},
+    "power.state": {"via": "benq", "send": "*pow=?#", "expect": "\\*POW=(ON|OFF)$", "confirmed": false, "map": {"ON": "on", "OFF": "standby"}},
+    "input.state": {"via": "benq", "send": "*sour=?#", "expect": "\\*SOUR=(.+)$", "confirmed": false},
+    "mute.state": {"via": "benq", "send": "*blank=?#", "expect": "\\*BLANK=(ON|OFF)$", "confirmed": false},
+    "hours.light": {"via": "benq", "send": "*ltim=?#", "expect": "\\*LTIM=(\\d+)$", "confirmed": false},
+    "temperature": {"via": "benq", "send": "*tmp1=?#", "expect": "\\*TMP1=([0-9.]+)$", "confirmed": false},
+    "errors": {"via": "pjlink"},
+    "status": {"via": "pjlink"},
+    "mute.av.on": {"via": "pjlink"},
+    "mute.av.off": {"via": "pjlink"},
+    "mute.picture.on": {"via": "benq", "send": "*blank=on#", "expect": "\\*BLANK=ON$", "confirmed": false},
+    "mute.picture.off": {"via": "benq", "send": "*blank=off#", "expect": "\\*BLANK=OFF$", "confirmed": false},
+    "mute.sound.on": {"via": "benq", "send": "*mute=on#", "expect": "\\*MUTE=ON$", "confirmed": false},
+    "mute.sound.off": {"via": "benq", "send": "*mute=off#", "expect": "\\*MUTE=OFF$", "confirmed": false},
+    "input.select": {"via": "benq", "send": "*sour={code}#", "expect": "\\*SOUR=", "confirmed": false, "inputs": [
+      {"name": "HDMI1", "code": "hdmi"},
+      {"name": "HDMI2", "code": "hdmi2", "confirmed": false},
+      {"name": "HDBaseT", "code": "hdbaset", "confirmed": false}
+    ]},
+    "power.off": {"via": "benq", "send": "*pow=off#", "expect": "\\*POW=OFF$", "confirmed": false},
+    "power.on": {"via": "benq", "send": "*pow=on#", "expect": "\\*POW=ON$", "confirmed": false},
+    "shutter.close": {"unsupported": "BenQ uses blank (picture mute)"},
+    "lens.memory": {"unsupported": "not found in the public guides"}
+  }
+}

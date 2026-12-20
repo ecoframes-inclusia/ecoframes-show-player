@@ -1,0 +1,24 @@
+{
+  "format": "show-player-skin",
+  "version": 1,
+  "id": "daylight",
+  "name": "Daylight",
+  "description": "A light skin for rehearsals in bright rooms; not for the dark hall.",
+  "brightness": "light",
+  "colors": {
+    "background": "#DCE1E7", "panel": "#F6F7F9", "panelHeader": "#E6EAEF", "panelRaised": "#FFFFFF",
+    "border": "#C9D0D8", "borderStrong": "#77818E",
+    "textPrimary": "#161A1F", "textSecondary": "#46505B", "textDisabled": "#7C8590",
+    "accent": "#1F4E8C", "accentText": "#FFFFFF", "accentBorder": "#2F64AD", "accentForeground": "#1D4A86",
+    "selection": "#D3E2F6",
+    "success": "#1B6E37", "warning": "#8A5200", "danger": "#B0241C",
+    "blackout": "#B3261E", "onBlackout": "#FFFFFF",
+    "meterLow": "#23843F", "meterMid": "#977800", "meterHigh": "#D2452A", "meterHold": "#161A1F", "meterTrack": "#E3E7EC",
+    "timecode": "#FFFFFF", "timecodeBackground": "#161A1F",
+    "focusRing": "#0B5FC4", "shadow": "#5A6573", "picture": "#000000"
+  },
+  "type": {"family": "NotoSans", "micro": 11, "caption": 12, "label": 13, "bodySmall": 14, "body": 15, "bodyLarge": 16, "title": 18, "heading": 22, "display": 26, "clock": 30, "countdown": 40, "timecodeCompact": 64, "timecode": 104, "blackout": 24, "tracking": 1.2},
+  "space": {"xxs": 2, "xs": 4, "s": 6, "m": 8, "l": 12, "xl": 16, "xxl": 24},
+  "radius": {"s": 3, "m": 5, "l": 8},
+  "elevation": {"panel": 0, "raised": 2, "overlay": 16}
+}

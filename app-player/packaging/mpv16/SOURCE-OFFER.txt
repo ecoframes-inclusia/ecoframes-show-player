@@ -1,0 +1,43 @@
+The 16-channel mpv in the EcoFrames Show Player package: licence and source
+=============================================================================
+
+The folder app\mpv16 is mpv 0.40.0 for Windows (x86_64) built by the EcoFrames repository's
+app-player\tools\mpv16 (build.ps1 and build.sh) with two patches of its own:
+  0001-ao_wasapi-exclusive-mode-more-than-8-channels.patch   (16 channels in WASAPI exclusive mode)
+  0002-ao-pcm-tap-shared-memory-copy-of-device-samples.patch (a copy of the card's samples for the
+                                                              laptop encoder and the captions' clock)
+Both patches are next to this file. The Show Player starts this mpv as a separate program, only for
+a show that plays to Inclusia's sound card of more than 8 channels, and talks to it over its JSON IPC
+pipe; the Show Player itself contains no mpv code. Other shows use the unchanged mpv in app\mpv
+(licences\mpv).
+
+Licence. This build is mpv with its GPL code, FFmpeg 7.1.1 configured with --enable-gpl and
+--enable-version3, libopus 1.5.2 and libraries from MSYS2 (UCRT64), some of them under the GPL
+(for example Rubber Band and FFTW). The whole of app\mpv16 is therefore distributed under the GNU
+General Public License, version 3 (COPYING.GPLv3, next to this file; mpv's own LICENSE.GPL and
+LICENSE.LGPL and FFmpeg's FFmpeg-LICENSE.md say which parts are under which licence). The licences
+of the MSYS2 libraries, as MSYS2 installs them, are in libraries\<package>; libopus' BSD licence is
+in licences\libopus. Libraries whose MSYS2 package installs no licence file: libass (ISC), LuaJIT
+(MIT), zimg (WTFPL), FFTW (GPL version 2 or later), LZ4 (BSD 2-clause).
+
+Where the exact source is.
+  - mpv 0.40.0:     https://github.com/mpv-player/mpv/archive/refs/tags/v0.40.0.tar.gz
+  - FFmpeg 7.1.1:   https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz
+  - libopus 1.5.2:  https://downloads.xiph.org/releases/opus/opus-1.5.2.tar.gz
+  - the patches, the build scripts and FFmpeg's configuration: app-player\tools\mpv16 of the
+    EcoFrames repository; PROVENANCE.txt next to this file gives the SHA-256 of every source archive
+    and patch, FFmpeg's configuration line and every MSYS2 package with its version
+  - the MSYS2 packages' sources: https://github.com/msys2/MINGW-packages (the package recipes) and
+    https://repo.msys2.org/mingw/sources/ (the source archives, by package name and version)
+
+Written offer. For three years from the day you received this package, EcoFrames (the festival that
+made this package; https://ecoframes.gr) will give anyone who asks a copy of the complete
+corresponding source code of app\mpv16, as above, on a medium customarily used for software
+interchange, for no more than the cost of making the copy. Ask the festival's office.
+
+What the binary says about itself (app\mpv16\mpv.com --version, when the package was made):
+
+{{MPV_VERSION}}
+
+SHA-256 of the files of app\mpv16 when the package was made: see SHA256SUMS at the top of the package
+(and app\mpv16\SHA256SUMS.txt, written by the build).

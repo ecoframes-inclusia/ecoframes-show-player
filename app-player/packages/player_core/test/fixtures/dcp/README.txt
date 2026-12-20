@@ -1,0 +1,1 @@
+dcp.py (media/dcp 99f3967) on the tiny DCPs of dcp_fixtures.py (interop/, lone/smpte_vf/): its info --estimate --json, info --json of a version file without its original version, and convert --progress json, the folders written as D:\dcp\... and D:ilms\.... Made by the player session (P12d), never by hand.

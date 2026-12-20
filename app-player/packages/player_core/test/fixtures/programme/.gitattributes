@@ -1,0 +1,2 @@
+# The samples are byte for byte as Excel, VLC, Winamp and calendar programs write them (CRLF, BOM, Windows-1253).
+* -text

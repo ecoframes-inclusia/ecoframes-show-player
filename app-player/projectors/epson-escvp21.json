@@ -1,0 +1,49 @@
+{
+  "format": "inclusia-projector-profile",
+  "formatVersion": 1,
+  "id": "epson-escvp21",
+  "maker": "Epson",
+  "models": ["installation and business projectors with ESC/VP.net (EB-L, EB-PU, EB-PQ series)"],
+  "tested": false,
+  "testedNote": "From Epson's HTML guides and third-party code; not tested on a projector.",
+  "sources": [
+    {"title": "Epson ESC/VP21 Command List (HTML)", "url": "https://files.support.epson.com/docid/cpd6/cpd65395/EN/Monitoring/Reference/esc_vp21_command_list.html"},
+    {"title": "Epson ESC/VP.net commands (EB-PQ2008B guide)", "url": "https://files.support.epson.com/docid/cpd6/cpd64101/source/network/concepts/esc_vpnet.html"}
+  ],
+  "match": {"pjlinkInf1": "^EPSON$", "edidMaker": ["SEC"], "edidName": ["^EPSON"]},
+  "settings": [
+    {"menu": "Network > Network Settings > Projector Control > PJLink", "value": "On", "why": "the player finds the projector with PJLink"},
+    {"menu": "Standby Mode (Operation or ECO menu)", "value": "Communication On", "why": "otherwise the projector is silent in standby"},
+    {"menu": "Network > Others > Command Communication", "value": "Compatible, with a Monitor Password", "why": "only ESC/VP.net 1.0 is known"}
+  ],
+  "connections": [
+    {"id": "pjlink", "engine": "pjlink", "port": 4352, "class": 2, "auth": "pjlink-md5"},
+    {"id": "escvp", "engine": "text", "port": 3629, "auth": "escvpnet-header",
+     "send": {"lineEnd": "\r"}, "reply": {"end": ":", "error": "^ERR$"}, "minGapMs": 100}
+  ],
+  "functions": {
+    "model": {"via": "pjlink"},
+    "serial": {"via": "escvp", "send": "SNO?", "expect": "^SNO=(.+)$", "confirmed": false},
+    "power.state": {"via": "escvp", "send": "PWR?", "expect": "^PWR=(\\d\\d)$", "confirmed": false,
+      "map": {"00": "standby", "01": "on", "02": "warming", "03": "cooling", "04": "standby", "05": "error", "09": "standby"}},
+    "input.state": {"via": "escvp", "send": "SOURCE?", "expect": "^SOURCE=([0-9A-F]{2})$", "confirmed": false},
+    "mute.state": {"via": "escvp", "send": "MUTE?", "expect": "^MUTE=(ON|OFF)$", "confirmed": false, "map": {"ON": "muted", "OFF": "not muted"}},
+    "hours.light": {"via": "escvp", "send": "LAMP?", "expect": "^LAMP=(\\d+)$", "confirmed": false},
+    "errors": {"via": "escvp", "send": "ERR?", "expect": "^ERR=([0-9A-F]{2})$", "confirmed": false, "map": {"00": "none"}},
+    "status": {"via": "pjlink"},
+    "mute.av.on": {"via": "escvp", "send": "MUTE ON", "expect": "^$"},
+    "mute.av.off": {"via": "escvp", "send": "MUTE OFF", "expect": "^$"},
+    "input.select": {"via": "escvp", "send": "SOURCE {code}", "expect": "^$", "inputs": [
+      {"name": "HDMI1", "code": "30"},
+      {"name": "HDMI2", "code": "A0"},
+      {"name": "HDBaseT", "code": "80", "confirmed": false},
+      {"name": "LAN", "code": "53"}
+    ]},
+    "power.off": {"via": "escvp", "send": "PWR OFF", "expect": "^$"},
+    "power.on": {"via": "escvp", "send": "PWR ON", "expect": "^$", "timeoutMs": 60000},
+    "mute.picture.on": {"unsupported": "Epson has only the combined AV mute"},
+    "mute.sound.on": {"unsupported": "Epson has only the combined AV mute"},
+    "shutter.close": {"unsupported": "no shutter command in Epson's public documents"},
+    "temperature": {"unsupported": "no temperature query known"}
+  }
+}

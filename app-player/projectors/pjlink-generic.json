@@ -1,0 +1,42 @@
+{
+  "format": "inclusia-projector-profile",
+  "formatVersion": 1,
+  "id": "pjlink-generic",
+  "maker": "PJLink",
+  "models": ["any PJLink class 1 or 2 projector"],
+  "tested": false,
+  "testedNote": "The player's PJLink engine is tested against its simulator; this generic profile is the default for a projector no other profile fits.",
+  "sources": [
+    {"title": "JBMIA PJLink specifications (class 1 v1.04, class 2 v2.00); not read, see the research notes pjlink.md", "url": "https://pjlink.jbmia.or.jp/english/"}
+  ],
+  "match": {},
+  "settings": [
+    {"menu": "Network > PJLink (or Projector control > PJLink)", "value": "On", "why": "the player talks PJLink on TCP 4352"},
+    {"menu": "Standby / ECO mode", "value": "network on in standby", "why": "otherwise the projector does not answer while it is off"}
+  ],
+  "connections": [
+    {"id": "pjlink", "engine": "pjlink", "port": 4352, "class": 1, "auth": "pjlink-md5"}
+  ],
+  "functions": {
+    "model": {"via": "pjlink"},
+    "power.state": {"via": "pjlink"},
+    "input.state": {"via": "pjlink"},
+    "mute.state": {"via": "pjlink"},
+    "hours.light": {"via": "pjlink"},
+    "errors": {"via": "pjlink"},
+    "status": {"via": "pjlink"},
+    "mute.av.on": {"via": "pjlink"},
+    "mute.av.off": {"via": "pjlink"},
+    "mute.picture.on": {"via": "pjlink"},
+    "mute.picture.off": {"via": "pjlink"},
+    "mute.sound.on": {"via": "pjlink"},
+    "mute.sound.off": {"via": "pjlink"},
+    "input.select": {"via": "pjlink"},
+    "power.off": {"via": "pjlink"},
+    "power.on": {"via": "pjlink"},
+    "shutter.close": {"unsupported": "PJLink has no shutter (AV mute is the nearest)"},
+    "shutter.open": {"unsupported": "PJLink has no shutter (AV mute is the nearest)"},
+    "lens.memory": {"unsupported": "PJLink has no lens memory"},
+    "temperature": {"unsupported": "PJLink reports only a temperature warning in ERST, no value"}
+  }
+}

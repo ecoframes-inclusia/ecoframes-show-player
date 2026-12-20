@@ -1,0 +1,34 @@
+mpv in the EcoFrames Show Player package: licence and source
+==============================================================
+
+The folder app\mpv is an unchanged copy of mpv 0.40.0 for Windows (x86_64) as built by shinchiro
+(the archive mpv-0.40.0-x86_64.7z, 31 028 928 bytes, from
+https://sourceforge.net/projects/mpv-player-windows/files/release/ ; tools/mpv/README.md of the
+EcoFrames repository gives its checksum). The Show Player starts it as a separate program and talks
+to it over its JSON IPC pipe; the Show Player itself contains no mpv code.
+
+Licence. mpv is free software under the GNU General Public License, version 2 or later (GPLv2+);
+parts of it are under the GNU Lesser General Public License 2.1 or later. This build includes
+GPL-licensed parts (it is built with mpv's GPL code and a GPL build of FFmpeg and other libraries),
+so the whole of app\mpv is distributed under the GPL, version 2 or later. The licence texts are next
+to this file: LICENSE.GPL, LICENSE.LGPL, and mpv's own Copyright file (which lists the files under
+other licences).
+
+Where the exact source is.
+  - mpv 0.40.0:        https://github.com/mpv-player/mpv/tree/v0.40.0
+                       (release archive: https://github.com/mpv-player/mpv/archive/refs/tags/v0.40.0.tar.gz)
+  - the build recipe, and through it the exact versions of FFmpeg, libplacebo, libass and every
+    other library in this build: https://github.com/shinchiro/mpv-winbuild-cmake
+    (the build of 5 September 2025; the versions the binary reports are printed below)
+  - FFmpeg:            https://ffmpeg.org/download.html (the version below: git describe of FFmpeg's tree)
+
+Written offer. For three years from the day you received this package, EcoFrames (the festival that
+made this package; https://ecoframes.gr) will give anyone who asks a copy of the complete
+corresponding source code of app\mpv, as above, on a medium customarily used for software
+interchange, for no more than the cost of making the copy. Ask the festival's office.
+
+What the binary says about itself (app\mpv\mpv.com --version, when the package was made):
+
+{{MPV_VERSION}}
+
+SHA-256 of the files of app\mpv when the package was made: see SHA256SUMS at the top of the package.

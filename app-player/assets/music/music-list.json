@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "note": "No free internet radio stream was found whose own terms allow playing it to an audience (checked 2026-10-04: the design notes of the player, \"Version 0.19.0 (P11h)\"). The entries below are local folders of music whose licence allows public performance: download the files from the source into the folder (Open folder), then Test. Add a stream only with a licence that allows playing it to an audience.",
+  "entries": [
+    {
+      "id": "ishizaka-goldberg",
+      "name": "Bach: Open Goldberg Variations (Kimiko Ishizaka, piano)",
+      "genre": [
+        "classical",
+        "piano"
+      ],
+      "kind": "folder",
+      "path": "classical-open-goldberg",
+      "licence": "Creative Commons Attribution 4.0 (CC BY 4.0) on the album's Bandcamp page; the project's own site says \"free of copyright (all uses allowed)\". CC BY 4.0 allows public performance, with credit.",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://kimikoishizaka.bandcamp.com/album/j-s-bach-open-goldberg-variations-bwv-988-piano",
+      "checked": "2026-10-04",
+      "credit": "J.S. Bach, Open Goldberg Variations, Kimiko Ishizaka (CC BY 4.0)",
+      "note": "Download the album (name your price, 0 is allowed; MP3 or FLAC) from the source and put its files in this folder."
+    },
+    {
+      "id": "ishizaka-wtc1",
+      "name": "Bach: The Well-Tempered Clavier, Book 1 (Kimiko Ishizaka, piano)",
+      "genre": [
+        "classical",
+        "piano"
+      ],
+      "kind": "folder",
+      "path": "classical-well-tempered-clavier",
+      "licence": "Creative Commons Attribution 4.0 (CC BY 4.0) on the album's Bandcamp page (the Open Well-Tempered Clavier project). CC BY 4.0 allows public performance, with credit.",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://kimikoishizaka.bandcamp.com/album/bach-well-tempered-clavier-book-1",
+      "checked": "2026-10-04",
+      "credit": "J.S. Bach, The Well-Tempered Clavier Book 1, Kimiko Ishizaka (CC BY 4.0)",
+      "note": "Download the album (name your price, 0 is allowed; MP3 or FLAC) from the source and put its files in this folder."
+    },
+    {
+      "id": "macleod-jazz",
+      "name": "Kevin MacLeod: jazz (incompetech.com)",
+      "genre": "jazz",
+      "kind": "folder",
+      "path": "jazz-kevin-macleod",
+      "licence": "Creative Commons: By Attribution 4.0 (incompetech.com's licence for every track). CC BY 4.0 allows public performance, with credit.",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/music.html",
+      "checked": "2026-10-04",
+      "credit": "Music: Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0",
+      "note": "In the catalogue choose the genre Jazz, download the tracks you like and put them in this folder."
+    },
+    {
+      "id": "macleod-world",
+      "name": "Kevin MacLeod: world (incompetech.com)",
+      "genre": "world",
+      "kind": "folder",
+      "path": "world-kevin-macleod",
+      "licence": "Creative Commons: By Attribution 4.0 (incompetech.com's licence for every track). CC BY 4.0 allows public performance, with credit.",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/music.html",
+      "checked": "2026-10-04",
+      "credit": "Music: Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0",
+      "note": "In the catalogue choose the genre World (or African, Latin), download the tracks you like and put them in this folder."
+    },
+    {
+      "id": "macleod-electronic-calm",
+      "name": "Kevin MacLeod: calm electronic (incompetech.com)",
+      "genre": "electronic_calm",
+      "kind": "folder",
+      "path": "electronic-calm-kevin-macleod",
+      "licence": "Creative Commons: By Attribution 4.0 (incompetech.com's licence for every track). CC BY 4.0 allows public performance, with credit.",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/music.html",
+      "checked": "2026-10-04",
+      "credit": "Music: Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0",
+      "note": "In the catalogue choose the genre Electronica with the feel Calming or Relaxed, download the tracks you like and put them in this folder."
+    },
+    {
+      "id": "macleod-ambient",
+      "name": "Kevin MacLeod: ambient (incompetech.com)",
+      "genre": "ambient",
+      "kind": "folder",
+      "path": "ambient-kevin-macleod",
+      "licence": "Creative Commons: By Attribution 4.0 (incompetech.com's licence for every track). CC BY 4.0 allows public performance, with credit.",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/music.html",
+      "checked": "2026-10-04",
+      "credit": "Music: Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0",
+      "note": "In the catalogue choose the feel Calming (Contemporary, Soundtrack or Unclassifiable), download the tracks you like and put them in this folder."
+    }
+  ]
+}

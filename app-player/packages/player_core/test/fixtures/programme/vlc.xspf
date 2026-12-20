@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<playlist xmlns="http://xspf.org/ns/0/" xmlns:vlc="http://www.videolan.org/vlc/playlist/ns/0/" version="1">
+	<title>Λίστα αναπαραγωγής</title>
+	<trackList>
+		<track>
+			<location>file:///D:/festival/films/river.mkv</location>
+			<title>The River Remembers</title>
+			<duration>5700000</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>0</vlc:id>
+				<vlc:option>start-time=12.5</vlc:option>
+				<vlc:option>stop-time=5700</vlc:option>
+			</extension>
+		</track>
+		<track>
+			<location>films/olive%20trees.mkv</location>
+			<title>Ελιές &amp; λάδι</title>
+		</track>
+	</trackList>
+	<extension application="http://www.videolan.org/vlc/playlist/0">
+		<vlc:item tid="0"/>
+	</extension>
+</playlist>

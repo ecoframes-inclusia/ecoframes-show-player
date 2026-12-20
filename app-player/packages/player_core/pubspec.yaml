@@ -1,0 +1,21 @@
+name: player_core
+description: >-
+  The Show Player's core (ADR-0017): the show file, timecode, the mpv IPC client and supervisor, the
+  show engine, the kit client and the sync lead. Pure Dart, no Flutter.
+publish_to: none
+version: 0.2.0
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  # SHA-256 of the films for the pre-show checks (lib/src/checks/hasher.dart)
+  crypto: ^3.0.6
+  # calloc and UTF-16 strings for the Windows named pipe (lib/src/mpv/win32.dart) and the
+  # pre-show checks' reads (lib/src/checks/windows_probe.dart)
+  ffi: ^2.1.0
+  qr: ^4.0.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0

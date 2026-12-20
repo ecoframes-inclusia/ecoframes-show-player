@@ -1,0 +1,4800 @@
+{
+ "about": "made by app-player/tools/make_track_fixtures.py from tools/media/fixtures.py v5_cinema_71.mkv; tracks.py rules 1.4 (2026-10-06)",
+ "film": "v5_cinema_71.mkv",
+ "ffprobe": {
+  "format": {
+   "format_name": "matroska,webm",
+   "duration": "60.000000"
+  },
+  "streams": [
+   {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "tags": {
+     "ENCODER": "Lavc61.28.100 libx264",
+     "DURATION": "00:01:00.000000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 1,
+    "codec_name": "flac",
+    "codec_type": "audio",
+    "channels": 8,
+    "channel_layout": "7.1",
+    "sample_rate": "48000",
+    "tags": {
+     "language": "eng",
+     "title": "Original version",
+     "ENCODER": "Lavc61.28.100 flac",
+     "DURATION": "00:01:00.000000000"
+    },
+    "disposition": {
+     "default": 1,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   }
+  ]
+ },
+ "subtitle_text": {},
+ "expected": {
+  "file": "v5_cinema_71.mkv",
+  "container": "mkv",
+  "duration": 60.0,
+  "rules": "1.4 (2026-10-06)",
+  "audio": [
+   {
+    "label": "audio 1",
+    "file": "v5_cinema_71.mkv",
+    "input": 0,
+    "stream": 0,
+    "index": 1,
+    "codec": "flac",
+    "tags": {
+     "language": "eng",
+     "title": "Original version"
+    },
+    "flags": [
+     "default"
+    ],
+    "channels": 8,
+    "layout": "7.1",
+    "sample_rate": 48000,
+    "duration": 60.0,
+    "role": "original",
+    "channel": null,
+    "pick": null,
+    "source_channels": 8,
+    "stem": false,
+    "language": "eng",
+    "language_confidence": 0.95,
+    "language_reasons": [
+     "language tag 'eng' (ISO 639-2/T) = English"
+    ],
+    "confidence": 0.95,
+    "status": "sure",
+    "reasons": [
+     "flag default (the track players start with)",
+     "title 'Original version' contains 'original version'"
+    ],
+    "candidates": {
+     "original": 0.95
+    },
+    "conflicts": [],
+    "notes": [],
+    "language_variant": null,
+    "language_variant_reason": null
+   }
+  ],
+  "subtitles": [],
+  "video": [
+   "h264"
+  ],
+  "conflicts": [],
+  "notes": [],
+  "inputs": [
+   "v5_cinema_71.mkv"
+  ],
+  "cinema": []
+ },
+ "plans": {
+  "4": {
+   "args": {
+    "channels": 4
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v5_cinema_71.mkv",
+    "master": null,
+    "channels": 4,
+    "layout": "quad",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v5_cinema_71.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.95,
+      "status": "sure",
+      "title": "Original version",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono4",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v5_cinema_71.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[a0]anull,pan=FL+FR+BL+BR|c0=c0|c1=0*c0|c2=0*c0|c3=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[o]"
+   }
+  },
+  "8": {
+   "args": {
+    "channels": 8
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v5_cinema_71.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v5_cinema_71.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.95,
+      "status": "sure",
+      "title": "Original version",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "pairs",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v5_cinema_71.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];anullsrc=r=48000:cl=stereo,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];anullsrc=r=48000:cl=stereo,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];anullsrc=r=48000:cl=stereo,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[o]"
+   }
+  },
+  "mono8": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v5_cinema_71.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v5_cinema_71.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.95,
+      "status": "sure",
+      "title": "Original version",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v5_cinema_71.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[a0]anull,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[o]"
+   }
+  },
+  "mono8_fill": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "fill_missing": true,
+    "accept_proposals": true
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v5_cinema_71.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": true,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 2",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 3",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 4",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema KIDS",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v5_cinema_71.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.95,
+      "status": "sure",
+      "title": "Original version",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 2",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 3",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 4",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema KIDS",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v5_cinema_71.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": {
+     "lavfi_complex": "[aid1]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[i0_0_2]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[i0_0_3]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+     "audio_files": [],
+     "audio_channels": "7.1",
+     "usb_layout": "mono8",
+     "gains": false,
+     "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the 7.1 output for the hub (mono8). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+    }
+   },
+   "graphs": {
+    "live": "[aid1]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[i0_0_2]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[i0_0_3]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+    "master": "[0:a:0]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[i0_0_2]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[i0_0_3]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];[a0][a1][a2][a3]amerge=inputs=4,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=c0|c1=c1|c2=c2|c3=c3|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[o]"
+   }
+  },
+  "mono8_eng": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "hall": "eng"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v5_cinema_71.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EN",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in English: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 2",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (2 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (2 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (2 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (2 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v5_cinema_71.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.95,
+      "status": "sure",
+      "title": "Original version",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "eng",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EN",
+      "usb": [
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in English: the original again, for the hall's language"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 2",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή (Αγγλικά)",
+       "name_1_3": "Cinema EN",
+       "program_info_1_3": "English version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (2 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (2 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (2 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (2 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v5_cinema_71.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "[0:a:0]asplit=2[i0_0_0][i0_0_1];[i0_0_0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[a0][a1]amerge=inputs=2,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=c0|c1=c1|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[o]"
+   }
+  },
+  "pairs_fill_master": {
+   "args": {
+    "channels": 8,
+    "fill_missing": true,
+    "master": "m.mkv"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v5_cinema_71.mkv",
+    "master": "m.mkv",
+    "channels": 8,
+    "layout": "7.1",
+    "ok": true,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 2",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 3",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 4",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema KIDS",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v5_cinema_71.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.95,
+      "status": "sure",
+      "title": "Original version",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "pairs",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 2",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 3",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 4",
+       "program_info": "Αγγλικά (χωρίς δική της)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema KIDS",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "ell",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v5_cinema_71.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": {
+     "lavfi_complex": "[aid1]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];[i0_0_1]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];[i0_0_2]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];[i0_0_3]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4[ao]",
+     "audio_files": [],
+     "audio_channels": "7.1",
+     "usb_layout": "pairs",
+     "gains": false,
+     "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the 7.1 output for the hub (pairs). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+    }
+   },
+   "graphs": {
+    "live": "[aid1]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];[i0_0_1]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];[i0_0_2]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];[i0_0_3]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4[ao]",
+    "master": "[0:a:0]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];[i0_0_1]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];[i0_0_2]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];[i0_0_3]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,aresample=48000,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[o]"
+   }
+  },
+  "mono8_venue": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "fill_missing": true,
+    "venue": "Σινεμά Αιγαίου",
+    "festival": "eng"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v5_cinema_71.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": true,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "English · original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EN 2",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "English · original (no own version)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EN 3",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "English · original (no own version)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EN 4",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema KIDS",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "English · original (no own version)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v5_cinema_71.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.95,
+      "status": "sure",
+      "title": "Original version",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "English · original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EN 2",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "English · original (no own version)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EN 3",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "English · original (no own version)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Sinema Aigaiou EN 4",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema KIDS",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "English · original (no own version)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v5_cinema_71.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [
+     "the venue 'Σινεμά Αιγαίου' is written 'Sinema Aigaiou' in the Broadcast Names (Latin letters only)"
+    ],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Sinema Aigaiou",
+     "venue_given": "Σινεμά Αιγαίου",
+     "festival_language": "eng",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": {
+     "lavfi_complex": "[aid1]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[i0_0_2]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[i0_0_3]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+     "audio_files": [],
+     "audio_channels": "7.1",
+     "usb_layout": "mono8",
+     "gains": false,
+     "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the 7.1 output for the hub (mono8). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+    }
+   },
+   "graphs": {
+    "live": "[aid1]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[i0_0_2]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[i0_0_3]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+    "master": "[0:a:0]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[i0_0_2]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[i0_0_3]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];[a0][a1][a2][a3]amerge=inputs=4,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=c0|c1=c1|c2=c2|c3=c3|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[o]"
+   }
+  },
+  "mono8_long_venue": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "venue": "International Film Festival of the Aegean Islands",
+    "festival": "spa"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v5_cinema_71.mkv",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "International Film Festival EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "English · versión original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v5_cinema_71.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.95,
+      "status": "sure",
+      "title": "Original version",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "International Film Festival EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "English · versión original"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v5_cinema_71.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "International Film Festival of the Aegean Islands",
+     "venue_given": "International Film Festival of the Aegean Islands",
+     "festival_language": "spa",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[a0]anull,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[o]"
+   }
+  },
+  "mono16": {
+   "args": {
+    "channels": 16
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "v5_cinema_71.mkv",
+    "master": null,
+    "channels": 16,
+    "layout": "FL+FR+FC+LFE+BL+BR+FLC+FRC+BC+SL+SR+TC+TFL+TFC+TFR+TBL",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 5,
+      "slot": "V5",
+      "usb": [
+       5
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V5 (no more versions in the film for this broadcast (1 placed)): give -Set V5 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 6,
+      "slot": "V6",
+      "usb": [
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V6 (no more versions in the film for this broadcast (1 placed)): give -Set V6 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 6,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 7,
+      "slot": "V7",
+      "usb": [
+       7
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V7 (no more versions in the film for this broadcast (1 placed)): give -Set V7 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 8,
+      "slot": "V8",
+      "usb": [
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V8 (no more versions in the film for this broadcast (1 placed)): give -Set V8 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 8,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [],
+    "subtitles": [],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "v5_cinema_71.mkv",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.95,
+      "status": "sure",
+      "title": "Original version",
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono16",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "ok",
+      "track": {
+       "label": "audio 1",
+       "file": "v5_cinema_71.mkv",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.95,
+       "status": "sure",
+       "title": "Original version",
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)",
+       "title 'Original version' contains 'original version'"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "Original version",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "title",
+       "program_info_language": null,
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "ok"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 8,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": "standard",
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 5,
+      "slot": "V5",
+      "usb": [
+       5
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V5 (no more versions in the film for this broadcast (1 placed)): give -Set V5 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 6,
+      "slot": "V6",
+      "usb": [
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V6 (no more versions in the film for this broadcast (1 placed)): give -Set V6 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 6,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 7,
+      "slot": "V7",
+      "usb": [
+       7
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V7 (no more versions in the film for this broadcast (1 placed)): give -Set V7 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 8,
+      "slot": "V8",
+      "usb": [
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V8 (no more versions in the film for this broadcast (1 placed)): give -Set V8 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 8,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "v5_cinema_71.mkv"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[a0]anull,pan=FL+FR+FC+LFE+BL+BR+FLC+FRC+BC+SL+SR+TC+TFL+TFC+TFR+TBL|c0=c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0|c8=0*c0|c9=0*c0|c10=0*c0|c11=0*c0|c12=0*c0|c13=0*c0|c14=0*c0|c15=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4+0.7071*c6|c1=c1+0.7071*c2+0.7071*c5+0.7071*c7,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[o]"
+   }
+  }
+ },
+ "reports": {
+  "el": {
+   "exit": 0,
+   "lines": [
+    "EcoFrames Inclusia: έλεγχος αρχείου ταινίας",
+    "Προδιαγραφές παράδοσης ταινίας v1.2",
+    "v5_cinema_71.mkv",
+    "",
+    "1. ΑΡΧΕΙΟ",
+    "  v Matroska (.mkv): η προτιμώμενη μορφή",
+    "    μέγεθος 33 MB (εικόνα 2.1 MB, ήχος 1 κομμάτια 31 MB)",
+    "  ! Όνομα αρχείου: προτείνεται Τίτλος_Έτος.mkv",
+    "",
+    "2. ΚΟΜΜΑΤΙΑ ΗΧΟΥ (ΕΝΟΤΗΤΕΣ 3-5)",
+    "  v audio 1: Πρωτότυπη εκδοχή, γλώσσα eng, 8 ch, 48000 Hz, \"Original version\" [default]",
+    "        μέγεθος 31 MB (flac, 4141 kbit/s)",
+    "      > θα παίζει στο Cinema EN (Auracast και κινητά)",
+    "      ! λείπει η σήμανση original",
+    "      ! 8 κανάλια: στείλτε και στερεοφωνική μίξη αυτής της εκδοχής",
+    "",
+    "3. ΤΙ ΘΑ ΚΑΝΟΥΜΕ ΜΕ ΤΟΝ ΗΧΟ",
+    "  v 1. Cinema EN, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1)",
+    "        όνομα «Cinema EN», πληροφορίες «Original version» (ο τίτλος του κομματιού)",
+    "  ! 2. EL: λείπει (no more versions in the film for this broadcast (1 placed))",
+    "  ! 3. AD: λείπει (no more versions in the film for this broadcast (1 placed))",
+    "  ! 4. KIDS: λείπει (no more versions in the film for this broadcast (1 placed))",
+    "  > το αρχείο παίζει όπως είναι: κάθε εκδοχή στο δικό της κομμάτι και κωδικοποίηση· αν χρειαστεί διόρθωση (σημάνσεις, σειρά, ονόματα), επανασυσκευασία χωρίς επανακωδικοποίηση (ίδιο μέγεθος)",
+    "    δεν παραδόθηκε: Ακουστική περιγραφή (προαιρετικό, ενότητα 3)",
+    "    δεν παραδόθηκε: Για βαρήκοους (καθαρός διάλογος) (προαιρετικό, ενότητα 3)",
+    "    δεν παραδόθηκε: Παιδική εκδοχή (προαιρετικό, ενότητα 3)",
+    "    δεν παραδόθηκε: Εύληπτη εκδοχή (προαιρετικό, ενότητα 3)",
+    "",
+    "4. ΥΠΟΤΙΤΛΟΙ (ΕΝΟΤΗΤΑ 6)",
+    "  ! Δεν υπάρχουν υπότιτλοι (ούτε ενσωματωμένοι ούτε δίπλα στο αρχείο, π.χ. v5_cinema_71.ell.srt)",
+    "",
+    "ΑΠΟΤΕΛΕΣΜΑ",
+    "  v ΕΤΟΙΜΟ για αποστολή (!: 7)",
+    "v = εντάξει, ? = μάλλον (επιβεβαιώστε), ! = παρατήρηση, X = διορθώστε, > = τι θα κάνουμε",
+    "Ερωτήσεις: info@ecoframes.gr"
+   ]
+  },
+  "en": {
+   "exit": 0,
+   "lines": [
+    "EcoFrames Inclusia: film file check",
+    "Film delivery specification v1.2",
+    "v5_cinema_71.mkv",
+    "",
+    "1. FILE",
+    "  v Matroska (.mkv): the preferred container",
+    "    size 33 MB (video 2.1 MB, audio 1 tracks 31 MB)",
+    "  ! File name: Title_Year.mkv is recommended",
+    "",
+    "2. AUDIO TRACKS (SECTIONS 3-5)",
+    "  v audio 1: Original version, language eng, 8 ch, 48000 Hz, \"Original version\" [default]",
+    "        size 31 MB (flac, 4141 kbit/s)",
+    "      > will play on Cinema EN (Auracast and phones)",
+    "      ! flag original missing",
+    "      ! 8 channels: please also deliver a stereo downmix of this version",
+    "",
+    "3. WHAT WE WILL DO WITH THE SOUND",
+    "  v 1. Cinema EN, Auracast and phones: Original version (audio 1)",
+    "        name \"Cinema EN\", program info \"Original version\" (the track's own title)",
+    "  ! 2. EL: missing (no more versions in the film for this broadcast (1 placed))",
+    "  ! 3. AD: missing (no more versions in the film for this broadcast (1 placed))",
+    "  ! 4. KIDS: missing (no more versions in the film for this broadcast (1 placed))",
+    "  > the file plays as it is: every version in its own track and codec; if it needs fixing (flags, order, names), a remux by stream copy, nothing coded again (the same size)",
+    "    not delivered: Audio description (optional, section 3)",
+    "    not delivered: Hard of hearing (clear dialogue) (optional, section 3)",
+    "    not delivered: Kids version (optional, section 3)",
+    "    not delivered: Easy to understand (optional, section 3)",
+    "",
+    "4. SUBTITLES (SECTION 6)",
+    "  ! No subtitles (neither in the file nor next to it, e.g. v5_cinema_71.ell.srt)",
+    "",
+    "RESULT",
+    "  v READY to send (!: 7)",
+    "v = fine, ? = probably (please confirm), ! = remark, X = please fix, > = what we will do",
+    "Questions: info@ecoframes.gr"
+   ]
+  },
+  "both": {
+   "exit": 0,
+   "lines": [
+    "EcoFrames Inclusia: έλεγχος αρχείου ταινίας / EcoFrames Inclusia: film file check",
+    "Προδιαγραφές παράδοσης ταινίας v1.2 / Film delivery specification v1.2",
+    "v5_cinema_71.mkv",
+    "",
+    "1. ΑΡΧΕΙΟ / 1. FILE",
+    "  v Matroska (.mkv): η προτιμώμενη μορφή / Matroska (.mkv): the preferred container",
+    "    μέγεθος 33 MB (εικόνα 2.1 MB, ήχος 1 κομμάτια 31 MB) / size 33 MB (video 2.1 MB, audio 1 tracks 31 MB)",
+    "  ! Όνομα αρχείου: προτείνεται Τίτλος_Έτος.mkv / File name: Title_Year.mkv is recommended",
+    "",
+    "2. ΚΟΜΜΑΤΙΑ ΗΧΟΥ (ΕΝΟΤΗΤΕΣ 3-5) / 2. AUDIO TRACKS (SECTIONS 3-5)",
+    "  v audio 1: Πρωτότυπη εκδοχή / Original version, γλώσσα / language eng, 8 ch, 48000 Hz, \"Original version\" [default]",
+    "        μέγεθος 31 MB (flac, 4141 kbit/s) / size 31 MB (flac, 4141 kbit/s)",
+    "      > θα παίζει στο Cinema EN (Auracast και κινητά) / will play on Cinema EN (Auracast and phones)",
+    "      ! λείπει η σήμανση original / flag original missing",
+    "      ! 8 κανάλια: στείλτε και στερεοφωνική μίξη αυτής της εκδοχής / 8 channels: please also deliver a stereo downmix of this version",
+    "",
+    "3. ΤΙ ΘΑ ΚΑΝΟΥΜΕ ΜΕ ΤΟΝ ΗΧΟ / 3. WHAT WE WILL DO WITH THE SOUND",
+    "  v 1. Cinema EN, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1) / 1. Cinema EN, Auracast and phones: Original version (audio 1)",
+    "        όνομα «Cinema EN», πληροφορίες «Original version» (ο τίτλος του κομματιού) / name \"Cinema EN\", program info \"Original version\" (the track's own title)",
+    "  ! 2. EL: λείπει (no more versions in the film for this broadcast (1 placed)) / 2. EL: missing (no more versions in the film for this broadcast (1 placed))",
+    "  ! 3. AD: λείπει (no more versions in the film for this broadcast (1 placed)) / 3. AD: missing (no more versions in the film for this broadcast (1 placed))",
+    "  ! 4. KIDS: λείπει (no more versions in the film for this broadcast (1 placed)) / 4. KIDS: missing (no more versions in the film for this broadcast (1 placed))",
+    "  > το αρχείο παίζει όπως είναι: κάθε εκδοχή στο δικό της κομμάτι και κωδικοποίηση· αν χρειαστεί διόρθωση (σημάνσεις, σειρά, ονόματα), επανασυσκευασία χωρίς επανακωδικοποίηση (ίδιο μέγεθος) / the file plays as it is: every version in its own track and codec; if it needs fixing (flags, order, names), a remux by stream copy, nothing coded again (the same size)",
+    "    δεν παραδόθηκε: Ακουστική περιγραφή (προαιρετικό, ενότητα 3) / not delivered: Audio description (optional, section 3)",
+    "    δεν παραδόθηκε: Για βαρήκοους (καθαρός διάλογος) (προαιρετικό, ενότητα 3) / not delivered: Hard of hearing (clear dialogue) (optional, section 3)",
+    "    δεν παραδόθηκε: Παιδική εκδοχή (προαιρετικό, ενότητα 3) / not delivered: Kids version (optional, section 3)",
+    "    δεν παραδόθηκε: Εύληπτη εκδοχή (προαιρετικό, ενότητα 3) / not delivered: Easy to understand (optional, section 3)",
+    "",
+    "4. ΥΠΟΤΙΤΛΟΙ (ΕΝΟΤΗΤΑ 6) / 4. SUBTITLES (SECTION 6)",
+    "  ! Δεν υπάρχουν υπότιτλοι (ούτε ενσωματωμένοι ούτε δίπλα στο αρχείο, π.χ. v5_cinema_71.ell.srt) / No subtitles (neither in the file nor next to it, e.g. v5_cinema_71.ell.srt)",
+    "",
+    "ΑΠΟΤΕΛΕΣΜΑ / RESULT",
+    "  v ΕΤΟΙΜΟ για αποστολή (!: 7) / READY to send (!: 7)",
+    "v = εντάξει, ? = μάλλον (επιβεβαιώστε), ! = παρατήρηση, X = διορθώστε, > = τι θα κάνουμε / v = fine, ? = probably (please confirm), ! = remark, X = please fix, > = what we will do",
+    "Ερωτήσεις: info@ecoframes.gr / Questions: info@ecoframes.gr"
+   ]
+  }
+ },
+ "sizes": {
+  "bytes": 33208824,
+  "duration": 60.0,
+  "streams": [
+   {
+    "index": 0,
+    "type": "video",
+    "codec": "h264",
+    "channels": null,
+    "bytes": 2134220,
+    "how": "packets"
+   },
+   {
+    "index": 1,
+    "type": "audio",
+    "codec": "flac",
+    "channels": 8,
+    "bytes": 31058301,
+    "how": "packets"
+   }
+  ]
+ }
+}

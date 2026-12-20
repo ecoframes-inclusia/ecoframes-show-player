@@ -1,0 +1,161 @@
+{
+ "confirmed": true,
+ "read_by": "ffprobe",
+ "rules": "1.16 (2026-11-14)",
+ "master": false,
+ "size": null,
+ "film_language": "deu",
+ "hall_language": "deu",
+ "broadcasts": [
+  {
+   "slot": "INT",
+   "usb": [
+    1,
+    2
+   ],
+   "role": "original",
+   "language": "deu",
+   "stream": 0,
+   "channel": null,
+   "status": "operator",
+   "how": "operator",
+   "track_title": "Original version (German)",
+   "track_channels": 2,
+   "stereo": true,
+   "name": "DE - ORIG",
+   "program_info": "Πρωτότυπη εκδοχή (Γερμανικά)",
+   "el": ""
+  },
+  {
+   "slot": "EL",
+   "usb": [
+    3
+   ],
+   "role": "ad",
+   "language": "ell",
+   "stream": 2,
+   "channel": null,
+   "status": "operator",
+   "how": "operator",
+   "track_title": "Audio description (Greek)",
+   "track_channels": 2,
+   "name": "EL - AD",
+   "program_info": "Audio description (Greek)",
+   "el": "Ακουστική περιγραφή",
+   "naming": {
+    "code": "EL",
+    "role_code": "AD",
+    "language": "ell",
+    "language_tag": "el",
+    "endonym": "Ελληνικά",
+    "script": "grek",
+    "program_info_from": "title",
+    "program_info_language": null,
+    "festival_program_info": "Ελληνικά · ακουστική περιγραφή",
+    "name_1_3": "Cinema AD",
+    "program_info_1_3": "Audio description",
+    "name_rest": "EL - AD"
+   }
+  },
+  {
+   "slot": "AD",
+   "usb": [
+    4
+   ],
+   "role": "original",
+   "language": "deu",
+   "stream": 0,
+   "channel": null,
+   "status": "missing",
+   "how": "filled from INT",
+   "track_channels": 2,
+   "name": "DE - ORIG 2",
+   "program_info": "Γερμανικά (χωρίς δική της)",
+   "el": "Πρωτότυπη εκδοχή",
+   "naming": {
+    "code": "DE",
+    "role_code": "ORIG",
+    "language": "deu",
+    "language_tag": "de",
+    "endonym": "Deutsch",
+    "script": "latn",
+    "program_info_from": "filled",
+    "program_info_language": "ell",
+    "festival_program_info": "Γερμανικά (χωρίς δική της)",
+    "name_1_3": "Cinema AD",
+    "program_info_1_3": "Original version (no own version)",
+    "name_rest": "DE - ORIG 2"
+   }
+  },
+  {
+   "slot": "KIDS",
+   "usb": [
+    5
+   ],
+   "role": "original",
+   "language": "deu",
+   "stream": 0,
+   "channel": null,
+   "status": "missing",
+   "how": "filled from INT",
+   "track_channels": 2,
+   "name": "DE - ORIG 3",
+   "program_info": "Γερμανικά (χωρίς δική της)",
+   "el": "Πρωτότυπη εκδοχή",
+   "naming": {
+    "code": "DE",
+    "role_code": "ORIG",
+    "language": "deu",
+    "language_tag": "de",
+    "endonym": "Deutsch",
+    "script": "latn",
+    "program_info_from": "filled",
+    "program_info_language": "ell",
+    "festival_program_info": "Γερμανικά (χωρίς δική της)",
+    "name_1_3": "Cinema KIDS",
+    "program_info_1_3": "Original version (no own version)",
+    "name_rest": "DE - ORIG 3"
+   }
+  },
+  {
+   "slot": "V5",
+   "stream": 1,
+   "language": "ell",
+   "role": "dub",
+   "status": "operator",
+   "auracast": false,
+   "phone": 1,
+   "name": "",
+   "program_info": "",
+   "sent": false
+  },
+  {
+   "slot": "V6",
+   "stream": 3,
+   "language": "deu",
+   "role": "hoh",
+   "status": "operator",
+   "auracast": false,
+   "phone": 2,
+   "name": "",
+   "program_info": "",
+   "sent": false
+  }
+ ],
+ "subtitle": {
+  "choice": "sdh",
+  "language": "ell",
+  "source": "embedded",
+  "track": "subtitle 2",
+  "how": "operator"
+ },
+ "play": "live",
+ "live": {
+  "lavfi_complex": "[aid1]asplit=3[i0_0_0][i0_0_1][i0_0_2];[i0_0_0]aformat=channel_layouts=stereo,aresample=48000,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];[aid3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,acompressor=threshold=0.125:ratio=3:attack=20:release=250:makeup=1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a1];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a2];[i0_0_2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-BL:channel_layout=BL[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-FLC:channel_layout=FLC[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-FRC:channel_layout=FRC[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-BC:channel_layout=BC[a7];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a8];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a9];anullsrc=r=48000:cl=mono,channelmap=map=0-TC:channel_layout=TC[a10];anullsrc=r=48000:cl=mono,channelmap=map=0-TFL:channel_layout=TFL[a11];anullsrc=r=48000:cl=mono,channelmap=map=0-TFC:channel_layout=TFC[a12];anullsrc=r=48000:cl=mono,channelmap=map=0-TFR:channel_layout=TFR[a13];anullsrc=r=48000:cl=mono,channelmap=map=0-TBL:channel_layout=TBL[a14];[a0][a1][a2][a3][a4][a5][a6][a7][a8][a9][a10][a11][a12][a13][a14]amerge=inputs=15[ao]",
+  "usb_layout": "hall16",
+  "audio_channels": "FL+FR+FC+LFE+BL+BR+FLC+FRC+BC+SL+SR+TC+TFL+TFC+TFR+TBL",
+  "versions": 2,
+  "gains": false
+ },
+ "play_by": "operator"
+}

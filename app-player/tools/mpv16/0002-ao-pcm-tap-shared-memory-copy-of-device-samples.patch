@@ -1,0 +1,546 @@
+Subject: [PATCH] ao_wasapi, ao_pcm: PCM tap, a shared-memory copy of the device's samples
+
+A local process that encodes the sound again for the network (the
+Auracast Cinema / Inclusia show laptop encodes its phone streams, ADR-0023)
+needs exactly the samples the output hands to the device: after the
+filters, the channel mapping, the volume and the format conversion, and
+the silence mpv writes when it has nothing else. Decoding the file a second
+time cannot give that.
+
+--wasapi-pcm-tap=<name> (and --ao-pcm-tap=<name>, for tests: the tap's
+samples equal the written file's) copies every block the audio thread
+writes into a named shared-memory ring (Local\<name>, Windows only), with
+a position per block: the frames that reached the device since the output
+opened it (an epoch, random per open). Start, stop and reset are events in
+the ring; a reset takes back the frames that were dropped from the device's
+buffer and never played. The writer never waits for a reader. The layout is
+in audio/out/pcm_tap.h. Without the option nothing changes.
+
+Tested with mpv 0.40.0 (app-player/tools/mpv16 of auracast-cinema).
+---
+--- a/audio/out/ao_pcm.c	2025-03-25 19:33:27.000000000 +0200
++++ b/audio/out/ao_pcm.c	2026-10-06 18:42:30.428346400 +0300
+@@ -34,6 +34,7 @@
+ #include "internal.h"
+ #include "common/msg.h"
+ #include "osdep/endian.h"
++#include "pcm_tap.h"
+ 
+ #ifdef _WIN32
+ // for GetFileType to detect pipes
+@@ -47,6 +48,8 @@
+     bool append;
+     uint64_t data_length;
+     FILE *fp;
++    char *tap_name;
++    struct pcm_tap *tap;
+ };
+ 
+ #define WAV_ID_RIFF 0x46464952 /* "RIFF" */
+@@ -163,6 +166,14 @@
+     ao->untimed = true;
+     ao->device_buffer = 1 << 16;
+ 
++    // the same tap as ao_wasapi's (tests: the tap's samples are the file's)
++    if (priv->tap_name && priv->tap_name[0]) {
++        int bits = af_fmt_to_bytes(ao->format) * 8;
++        priv->tap = pcm_tap_open(ao->log, priv->tap_name, ao->channels.num, ao->samplerate,
++                                 bits, bits, af_fmt_is_float(ao->format));
++        pcm_tap_started(priv->tap, 0);
++    }
++
+     return 0;
+ }
+ 
+@@ -191,6 +202,8 @@
+         }
+     }
+     fclose(priv->fp);
++    pcm_tap_close(priv->tap);
++    priv->tap = NULL;
+ }
+ 
+ static bool audio_write(struct ao *ao, void **data, int samples)
+@@ -200,6 +213,7 @@
+ 
+     fwrite(data[0], len, 1, priv->fp);
+     priv->data_length += len;
++    pcm_tap_write(priv->tap, data[0], samples);
+ 
+     return true;
+ }
+@@ -243,6 +257,7 @@
+         {"file", OPT_STRING(outputfilename), .flags = M_OPT_FILE},
+         {"waveheader", OPT_BOOL(waveheader)},
+         {"append", OPT_BOOL(append)},
++        {"tap", OPT_STRING(tap_name)},
+         {0}
+     },
+     .options_prefix = "ao-pcm",
+--- a/audio/out/ao_wasapi.c	2025-03-25 19:33:27.000000000 +0200
++++ b/audio/out/ao_wasapi.c	2026-10-06 18:52:52.294357700 +0300
+@@ -26,7 +26,9 @@
+ #include "osdep/timer.h"
+ #include "osdep/io.h"
+ #include "misc/dispatch.h"
++#include "audio/format.h"
+ #include "ao_wasapi.h"
++#include "pcm_tap.h"
+ 
+ // naive av_rescale for unsigned
+ static UINT64 uint64_scale(UINT64 x, UINT64 num, UINT64 den)
+@@ -133,6 +135,8 @@
+     ao_read_data_converted(ao, &state->convert_format,
+                            (void **)data, frame_count,
+                            mp_time_ns() + (int64_t)llrint(delay_ns));
++    // the exact samples the device gets (pcm_tap.h)
++    pcm_tap_write(state->tap, pData, frame_count);
+ 
+     // note, we can't use ao_read_data return value here since we already
+     // committed to frame_count above in the GetBuffer call
+@@ -157,16 +161,22 @@
+     HRESULT hr = IAudioClient_Stop(state->pAudioClient);
+     if (FAILED(hr))
+         MP_ERR(state, "IAudioClient_Stop returned: %s\n", mp_HRESULT_to_str(hr));
++    pcm_tap_stopped(state->tap);
+ }
+ 
+ static void thread_unpause(struct ao *ao)
+ {
+     struct wasapi_state *state = ao->priv;
+     MP_DBG(state, "Thread Unpause\n");
++    UINT32 buffered = 0;
++    if (state->tap && FAILED(IAudioClient_GetCurrentPadding(state->pAudioClient, &buffered)))
++        buffered = 0;
+     HRESULT hr = IAudioClient_Start(state->pAudioClient);
+     if (FAILED(hr)) {
+         MP_ERR(state, "IAudioClient_Start returned %s\n",
+                mp_HRESULT_to_str(hr));
++    } else {
++        pcm_tap_started(state->tap, buffered);
+     }
+ }
+ 
+@@ -177,9 +187,15 @@
+     MP_DBG(state, "Thread Reset\n");
+     thread_pause(ao);
+ 
++    // the frames still in the device's buffer are dropped and never played
++    UINT32 dropped = 0;
++    if (state->tap && FAILED(IAudioClient_GetCurrentPadding(state->pAudioClient, &dropped)))
++        dropped = 0;
+     hr = IAudioClient_Reset(state->pAudioClient);
+     if (FAILED(hr))
+         MP_ERR(state, "IAudioClient_Reset returned: %s\n", mp_HRESULT_to_str(hr));
++    else
++        pcm_tap_reset(state->tap, dropped);
+ 
+     atomic_store(&state->sample_count, 0);
+ }
+@@ -220,6 +236,16 @@
+     if (!state->init_ok)
+         goto exit_label;
+ 
++    if (state->opt_pcm_tap && state->opt_pcm_tap[0] && !af_fmt_is_spdif(ao->format)) {
++        WAVEFORMATEXTENSIBLE *wf = &state->format;
++        bool ext = wf->Format.wFormatTag == WAVE_FORMAT_EXTENSIBLE;
++        bool is_float = ext ? IsEqualGUID(&wf->SubFormat, &KSDATAFORMAT_SUBTYPE_IEEE_FLOAT)
++                            : wf->Format.wFormatTag == WAVE_FORMAT_IEEE_FLOAT;
++        state->tap = pcm_tap_open(ao->log, state->opt_pcm_tap, wf->Format.nChannels,
++                                  wf->Format.nSamplesPerSec, wf->Format.wBitsPerSample,
++                                  ext ? wf->Samples.wValidBitsPerSample : 0, is_float);
++    }
++
+     MP_DBG(ao, "Entering dispatch loop\n");
+     while (true) {
+         HANDLE handles[] = {state->hWake, state->hUserWake};
+@@ -265,6 +291,8 @@
+                                        WASAPI_THREAD_FEED);
+     }
+ exit_label:
++    pcm_tap_close(state->tap);
++    state->tap = NULL;
+     wasapi_thread_uninit(ao);
+ 
+     CoUninitialize();
+@@ -541,6 +569,7 @@
+     .options        = (const struct m_option[]) {
+         {"exclusive-buffer", OPT_CHOICE(opt_exclusive_buffer,
+             {"default", 0}, {"min", -1}), M_RANGE(1, 2000000)},
++        {"pcm-tap", OPT_STRING(opt_pcm_tap)},
+         {0}
+     },
+ };
+--- a/audio/out/ao_wasapi.h	2025-03-25 19:33:27.000000000 +0200
++++ b/audio/out/ao_wasapi.h	2026-10-06 18:42:30.285993800 +0300
+@@ -92,6 +92,8 @@
+     // ao options
+     int opt_exclusive;
+     int opt_exclusive_buffer; // exclusive mode buffer duration in us
++    char *opt_pcm_tap;        // name of the PCM tap's shared memory (pcm_tap.h)
++    struct pcm_tap *tap;      // owned by the audio thread
+ 
+     // format info
+     WAVEFORMATEXTENSIBLE format;
+--- a/audio/out/pcm_tap.c	1970-01-01 02:00:00.000000000 +0200
++++ b/audio/out/pcm_tap.c	1970-01-01 02:00:00.000000000 +0200
+@@ -0,0 +1,276 @@
++/*
++ * PCM tap: see pcm_tap.h.
++ *
++ * This file is part of mpv.
++ *
++ * mpv is free software; you can redistribute it and/or
++ * modify it under the terms of the GNU Lesser General Public
++ * License as published by the Free Software Foundation; either
++ * version 2.1 of the License, or (at your option) any later version.
++ *
++ * mpv is distributed in the hope that it will be useful,
++ * but WITHOUT ANY WARRANTY; without even the implied warranty of
++ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
++ * GNU Lesser General Public License for more details.
++ *
++ * You should have received a copy of the GNU Lesser General Public
++ * License along with mpv.  If not, see <http://www.gnu.org/licenses/>.
++ */
++
++#include <string.h>
++
++#include "common/msg.h"
++#include "common/common.h"
++#include "mpv_talloc.h"
++#include "pcm_tap.h"
++
++#ifdef _WIN32
++
++#include <windows.h>
++
++struct pcm_tap {
++    struct mp_log *log;
++    HANDLE map;
++    uint8_t *base;          /* header, then the ring */
++    uint32_t ring;
++    uint32_t epoch, start_id;
++    uint64_t position, start_pos;
++    uint16_t channels, bits, valid_bits, is_float;
++    uint32_t rate, frame_bytes;
++};
++
++static uint64_t splitmix64(uint64_t *s)
++{
++    uint64_t z = (*s += 0x9e3779b97f4a7c15ull);
++    z = (z ^ (z >> 30)) * 0xbf58476d1ce4e5b9ull;
++    z = (z ^ (z >> 27)) * 0x94d049bb133111ebull;
++    return z ^ (z >> 31);
++}
++
++static uint32_t random_nonzero(void)
++{
++    static uint64_t seed;
++    LARGE_INTEGER q;
++    QueryPerformanceCounter(&q);
++    seed ^= (uint64_t)q.QuadPart ^ ((uint64_t)GetCurrentProcessId() << 32) ^ GetTickCount64();
++    uint32_t v;
++    do {
++        v = (uint32_t)splitmix64(&seed);
++    } while (!v);
++    return v;
++}
++
++static uint64_t qpc_now(void)
++{
++    LARGE_INTEGER q;
++    QueryPerformanceCounter(&q);
++    return (uint64_t)q.QuadPart;
++}
++
++#define H32(o) (*(volatile uint32_t *)(t->base + (o)))
++#define H64(o) (*(volatile uint64_t *)(t->base + (o)))
++
++static uint64_t load_write_pos(struct pcm_tap *t)
++{
++    return __atomic_load_n((uint64_t *)(t->base + 24), __ATOMIC_ACQUIRE);
++}
++
++static void publish(struct pcm_tap *t, uint64_t write_pos)
++{
++    H64(40) = qpc_now();
++    H32(56) = t->epoch;
++    H32(60) = t->start_id;
++    H64(64) = t->position;
++    H64(72) = t->start_pos;
++    __atomic_store_n((uint64_t *)(t->base + 24), write_pos, __ATOMIC_RELEASE);
++}
++
++/* Room for `bytes` at the write position (a PAD record first when the ring's end is too near). */
++static uint8_t *reserve(struct pcm_tap *t, uint32_t bytes, uint64_t *wp)
++{
++    uint64_t w = load_write_pos(t);
++    uint32_t off = (uint32_t)(w % t->ring);
++    if (t->ring - off < bytes) {
++        uint8_t *pad = t->base + PCM_TAP_HEADER_BYTES + off;
++        memset(pad, 0, PCM_TAP_REC_HDR < t->ring - off ? PCM_TAP_REC_HDR : t->ring - off);
++        *(uint32_t *)(pad + 0) = PCM_TAP_PAD;
++        *(uint32_t *)(pad + 4) = t->ring - off;
++        w += t->ring - off;
++        __atomic_store_n((uint64_t *)(t->base + 24), w, __ATOMIC_RELEASE);
++        off = 0;
++    }
++    *wp = w;
++    return t->base + PCM_TAP_HEADER_BYTES + off;
++}
++
++static void fill_header(struct pcm_tap *t, uint8_t *r, uint32_t type, uint32_t bytes,
++                        uint64_t position, uint32_t count, uint32_t discarded)
++{
++    memset(r, 0, PCM_TAP_REC_HDR);
++    *(uint32_t *)(r + 0) = type;
++    *(uint32_t *)(r + 4) = bytes;
++    *(uint32_t *)(r + 8) = t->epoch;
++    *(uint32_t *)(r + 12) = t->start_id;
++    *(uint64_t *)(r + 16) = position;
++    *(uint64_t *)(r + 24) = t->start_pos;
++    *(uint64_t *)(r + 32) = qpc_now();
++    *(uint32_t *)(r + 40) = count;
++    *(uint16_t *)(r + 44) = t->channels;
++    *(uint16_t *)(r + 46) = t->bits;
++    *(uint16_t *)(r + 48) = t->valid_bits;
++    *(uint16_t *)(r + 50) = t->is_float;
++    *(uint32_t *)(r + 52) = t->rate;
++    *(uint32_t *)(r + 56) = discarded;
++}
++
++static void event(struct pcm_tap *t, uint32_t kind, uint32_t discarded)
++{
++    uint64_t w;
++    uint8_t *r = reserve(t, PCM_TAP_REC_HDR, &w);
++    fill_header(t, r, PCM_TAP_EVENT, PCM_TAP_REC_HDR, t->position, kind, discarded);
++    publish(t, w + PCM_TAP_REC_HDR);
++}
++
++struct pcm_tap *pcm_tap_open(struct mp_log *log, const char *name, int channels, int rate,
++                             int bits, int valid_bits, bool is_float)
++{
++    if (!name || !name[0] || channels < 1 || channels > 64 || rate < 1 || bits < 8 || bits > 64)
++        return NULL;
++    wchar_t wname[128] = L"Local\\";
++    size_t n = wcslen(wname);
++    for (const char *p = name; *p; p++) {
++        char c = *p;
++        bool ok = (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z') || (c >= '0' && c <= '9') ||
++                  c == '-' || c == '_' || c == '.';
++        if (!ok || n + 1 >= MP_ARRAY_SIZE(wname)) {
++            mp_err(log, "pcm tap: invalid name '%s'\n", name);
++            return NULL;
++        }
++        wname[n++] = (wchar_t)c;
++    }
++    wname[n] = 0;
++
++    uint64_t size = (uint64_t)PCM_TAP_HEADER_BYTES + PCM_TAP_RING_BYTES;
++    HANDLE map = CreateFileMappingW(INVALID_HANDLE_VALUE, NULL, PAGE_READWRITE,
++                                    (DWORD)(size >> 32), (DWORD)size, wname);
++    if (!map) {
++        mp_err(log, "pcm tap: CreateFileMapping '%s' failed (%lu)\n", name, GetLastError());
++        return NULL;
++    }
++    bool existed = GetLastError() == ERROR_ALREADY_EXISTS;
++    uint8_t *base = MapViewOfFile(map, FILE_MAP_ALL_ACCESS, 0, 0, (SIZE_T)size);
++    if (!base) {
++        mp_err(log, "pcm tap: MapViewOfFile '%s' failed (%lu)\n", name, GetLastError());
++        CloseHandle(map);
++        return NULL;
++    }
++
++    struct pcm_tap *t = talloc_zero(NULL, struct pcm_tap);
++    t->log = log;
++    t->map = map;
++    t->base = base;
++    t->ring = PCM_TAP_RING_BYTES;
++    t->channels = channels;
++    t->bits = bits;
++    t->valid_bits = valid_bits ? valid_bits : bits;
++    t->is_float = is_float;
++    t->rate = rate;
++    t->frame_bytes = channels * (bits / 8);
++
++    /* A mapping kept by a reader from an earlier writer keeps its write position, so the reader's
++     * own position stays valid; anything else starts from zero. */
++    bool keep = existed && H32(0) == PCM_TAP_MAGIC && H32(4) == PCM_TAP_VERSION &&
++                H32(8) == PCM_TAP_HEADER_BYTES && H32(12) == PCM_TAP_RING_BYTES;
++    if (!keep) {
++        memset(base, 0, PCM_TAP_HEADER_BYTES);
++        H32(8) = PCM_TAP_HEADER_BYTES;
++        H32(12) = PCM_TAP_RING_BYTES;
++        H32(4) = PCM_TAP_VERSION;
++        __atomic_store_n((uint32_t *)base, PCM_TAP_MAGIC, __ATOMIC_RELEASE);
++    }
++    LARGE_INTEGER f;
++    QueryPerformanceFrequency(&f);
++    H64(32) = (uint64_t)f.QuadPart;
++    H32(16) = GetCurrentProcessId();
++    H32(20) = random_nonzero();
++    H32(52) = PCM_TAP_MAX_RECORD;
++    H32(48) = 1;
++    t->epoch = random_nonzero();
++    event(t, PCM_TAP_EV_OPEN, 0);
++    mp_verbose(log, "pcm tap: %s, %d ch, %d Hz, %d/%d bits%s, epoch %08x\n", name, channels,
++               rate, bits, t->valid_bits, is_float ? " float" : "", (unsigned)t->epoch);
++    return t;
++}
++
++void pcm_tap_write(struct pcm_tap *t, const void *data, uint32_t frames)
++{
++    if (!t || !frames)
++        return;
++    const uint8_t *src = data;
++    uint32_t max_frames = (PCM_TAP_MAX_RECORD - PCM_TAP_REC_HDR) / t->frame_bytes;
++    while (frames) {
++        uint32_t f = frames < max_frames ? frames : max_frames;
++        uint32_t bytes = PCM_TAP_REC_HDR + ((f * t->frame_bytes + 7) & ~7u);
++        uint64_t w;
++        uint8_t *r = reserve(t, bytes, &w);
++        fill_header(t, r, PCM_TAP_AUDIO, bytes, t->position, f, 0);
++        memcpy(r + PCM_TAP_REC_HDR, src, (size_t)f * t->frame_bytes);
++        t->position += f;
++        publish(t, w + bytes);
++        src += (size_t)f * t->frame_bytes;
++        frames -= f;
++    }
++}
++
++void pcm_tap_started(struct pcm_tap *t, uint32_t buffered)
++{
++    if (!t)
++        return;
++    t->start_id++;
++    t->start_pos = t->position >= buffered ? t->position - buffered : 0;
++    event(t, PCM_TAP_EV_START, 0);
++}
++
++void pcm_tap_stopped(struct pcm_tap *t)
++{
++    if (t)
++        event(t, PCM_TAP_EV_STOP, 0);
++}
++
++void pcm_tap_reset(struct pcm_tap *t, uint32_t discarded)
++{
++    if (!t)
++        return;
++    if (discarded > t->position)
++        discarded = (uint32_t)t->position;
++    t->position -= discarded;
++    event(t, PCM_TAP_EV_RESET, discarded);
++}
++
++void pcm_tap_close(struct pcm_tap *t)
++{
++    if (!t)
++        return;
++    event(t, PCM_TAP_EV_CLOSE, 0);
++    H32(48) = 0;
++    UnmapViewOfFile(t->base);
++    CloseHandle(t->map);
++    talloc_free(t);
++}
++
++#else
++
++struct pcm_tap *pcm_tap_open(struct mp_log *log, const char *name, int channels, int rate,
++                             int bits, int valid_bits, bool is_float)
++{
++    if (name && name[0])
++        mp_err(log, "pcm tap: only on Windows\n");
++    return NULL;
++}
++void pcm_tap_write(struct pcm_tap *t, const void *data, uint32_t frames) {}
++void pcm_tap_started(struct pcm_tap *t, uint32_t buffered) {}
++void pcm_tap_stopped(struct pcm_tap *t) {}
++void pcm_tap_reset(struct pcm_tap *t, uint32_t discarded) {}
++void pcm_tap_close(struct pcm_tap *t) {}
++
++#endif
+--- a/audio/out/pcm_tap.h	1970-01-01 02:00:00.000000000 +0200
++++ b/audio/out/pcm_tap.h	1970-01-01 02:00:00.000000000 +0200
+@@ -0,0 +1,70 @@
++/*
++ * PCM tap: a copy of the exact samples an audio output hands to the device, for another local
++ * process (a network encoder), in a named shared-memory ring (Windows only; elsewhere every call is
++ * a no-op and pcm_tap_open() returns NULL).
++ *
++ * The writer is the audio output's own thread: it copies each block into the ring and returns; it
++ * never waits for a reader and never fails the output. A reader that falls behind loses blocks and
++ * sees the gap in the positions. Layout (little endian, all offsets in bytes):
++ *
++ *   header, PCM_TAP_HEADER_BYTES:
++ *     0  u32 magic PCM_TAP_MAGIC ("IPT1")    4  u32 version PCM_TAP_VERSION
++ *     8  u32 header bytes                     12 u32 ring bytes (R)
++ *     16 u32 writer pid                       20 u32 session (random per pcm_tap_open)
++ *     24 u64 write_pos: bytes written into the ring since the mapping was made (release-stored
++ *        after each record; a record starts at ring offset write_pos % R)
++ *     32 u64 QueryPerformanceFrequency        40 u64 QPC of the last record
++ *     48 u32 state: 0 closed, 1 open           52 u32 max record bytes (M)
++ *     56 u32 epoch now                         60 u32 start id now
++ *     64 u64 position now (the next frame)     72 u64 start position now
++ *   ring, R bytes, records 8-byte aligned, never split at the ring's end (a PAD record fills it):
++ *     0  u32 type: 1 AUDIO, 2 EVENT, 3 PAD    4  u32 bytes of the record (header + data, aligned)
++ *     8  u32 epoch                            12 u32 start id
++ *     16 u64 position: AUDIO the first frame of the block, EVENT the next frame after the event
++ *     24 u64 start position (the position of the first frame played after the latest start)
++ *     32 u64 QPC at the write                 40 u32 frames (AUDIO) / event kind (EVENT)
++ *     44 u16 channels                         46 u16 bits per sample (container)
++ *     48 u16 valid bits                       50 u16 1 = float, 0 = integer PCM
++ *     52 u32 sample rate                      56 u32 discarded frames (EVENT reset), else 0
++ *     60 u32 0
++ *     64.. AUDIO: frames x channels interleaved samples, exactly as handed to the device
++ *
++ * Positions count the frames that reached the device since the output opened it (the epoch): each
++ * AUDIO block adds its frames; a reset (the device's buffer dropped) takes back the frames that
++ * were written but never played. A reader checks a record it copied: it is intact when
++ * write_pos - (its start) <= R - M after the copy.
++ */
++#pragma once
++
++#include <stdbool.h>
++#include <stdint.h>
++
++struct mp_log;
++struct pcm_tap;
++
++#define PCM_TAP_MAGIC        0x31545049u /* "IPT1" */
++#define PCM_TAP_VERSION      1
++#define PCM_TAP_HEADER_BYTES 4096
++#define PCM_TAP_RING_BYTES   (8u << 20)
++#define PCM_TAP_MAX_RECORD   (1u << 20)
++#define PCM_TAP_REC_HDR      64
++
++enum pcm_tap_rec_type { PCM_TAP_AUDIO = 1, PCM_TAP_EVENT = 2, PCM_TAP_PAD = 3 };
++enum pcm_tap_event {
++    PCM_TAP_EV_OPEN = 1,  /* a new epoch: the output opened the device */
++    PCM_TAP_EV_START = 2, /* the device started (again); start id and start position are new */
++    PCM_TAP_EV_STOP = 3,  /* the device stopped; its buffer is kept */
++    PCM_TAP_EV_RESET = 4, /* the device's buffer was dropped: "discarded" frames never played */
++    PCM_TAP_EV_CLOSE = 5, /* the output closed the device */
++};
++
++/* name: the mapping's name without "Local\" (ASCII letters, digits, '-', '_', '.'). */
++struct pcm_tap *pcm_tap_open(struct mp_log *log, const char *name, int channels, int rate,
++                             int bits, int valid_bits, bool is_float);
++void pcm_tap_write(struct pcm_tap *t, const void *data, uint32_t frames);
++/* The device started; `buffered` frames written earlier are still in its buffer and play first. */
++void pcm_tap_started(struct pcm_tap *t, uint32_t buffered);
++void pcm_tap_stopped(struct pcm_tap *t);
++/* The device's buffer was dropped with `discarded` frames in it. */
++void pcm_tap_reset(struct pcm_tap *t, uint32_t discarded);
++void pcm_tap_close(struct pcm_tap *t);
+--- a/meson.build	2025-03-25 19:33:27.000000000 +0200
++++ b/meson.build	2026-10-06 18:42:30.429347400 +0300
+@@ -73,6 +73,7 @@
+     'audio/out/ao_lavc.c',
+     'audio/out/ao_null.c',
+     'audio/out/ao_pcm.c',
++    'audio/out/pcm_tap.c',
+     'audio/out/buffer.c',
+ 
+     ## Core

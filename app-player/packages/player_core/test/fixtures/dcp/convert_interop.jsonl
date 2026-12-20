@@ -1,0 +1,22 @@
+{"event": "message", "text": "DCP: Tiny_FTR_F_EN-EL_51-HI-VI_2K_DI_20261007_EF_IOP_OV (Interop, 2 reels, 54 frames at 24 fps, 400x216)"}
+{"event": "message", "text": "Checking the files against the PKL hashes (--no-hash skips it) ..."}
+{"event": "stage", "stage": "hash", "total": 3567713, "unit": "bytes", "what": "SHA-1 of 8 files"}
+{"event": "progress", "stage": "hash", "done": 3007, "total": 3567713, "unit": "bytes", "percent": 0.08, "rate": null, "eta_s": null, "what": "cpl_fc2a1036-4d31-549c-b6d7-cb3e39978bb7.xml"}
+{"event": "progress", "stage": "hash", "done": 3567713, "total": 3567713, "unit": "bytes", "percent": 100.0, "rate": null, "eta_s": null, "what": ""}
+{"event": "message", "text": "  picture: 400x216 -> 1600x864 HEVC Main10 (libx265, the first that works here of hevc_qsv, hevc_nvenc, hevc_amf, libx265 (hevc_qsv, hevc_nvenc, hevc_amf: not available or not 10-bit here)), 40 Mbit/s (max 50), 24 fps"}
+{"event": "message", "text": "  colour: X'Y'Z' gamma 2.6, x 52.37/48, D65 white, Rec.709 matrix and curve"}
+{"event": "message", "text": "    (made with DCP-o-matic 2.16.61, EcoFrames, which keeps a Rec.709 master's D65 white: no adaptation (--white dci adapts from the DCI white))"}
+{"event": "message", "text": "  sound: from 2 reel(s), PCM 24-bit 48 kHz, 8 channels: L R C LFE Ls Rs HI VI-N"}
+{"event": "message", "text": "  about 13.8 MB for the copy (13.6 GB free); parts in D:\\films\\Tiny.mkv.work"}
+{"event": "stage", "stage": "convert", "total": 54, "unit": "frames", "what": "Tiny_FTR_F_EN-EL_51-HI-VI_2K_DI_20261007_EF_IOP_OV"}
+{"event": "progress", "stage": "convert", "done": 0, "total": 54, "unit": "frames", "percent": 0.0, "rate": null, "eta_s": null, "what": ""}
+{"event": "progress", "stage": "convert", "done": 24, "total": 54, "unit": "frames", "percent": 44.44, "rate": 10.588, "eta_s": 3, "what": "reel 1/2"}
+{"event": "progress", "stage": "convert", "done": 24, "total": 54, "unit": "frames", "percent": 44.44, "rate": 9.983, "eta_s": 3, "what": "reel 1/2"}
+{"event": "progress", "stage": "convert", "done": 54, "total": 54, "unit": "frames", "percent": 100.0, "rate": 12.213, "eta_s": 0, "what": "reel 2/2"}
+{"event": "progress", "stage": "convert", "done": 54, "total": 54, "unit": "frames", "percent": 100.0, "rate": 11.789, "eta_s": 0, "what": "reel 2/2"}
+{"event": "message", "text": "  subtitle (ell): 1 image subtitles (PNG): not converted (SRT and ASS carry text only)"}
+{"event": "message", "text": "Joining 2 parts, the sound of 2 reel(s) and 1 subtitle track(s) ..."}
+{"event": "stage", "stage": "join", "total": 2, "unit": "seconds", "what": "D:\\films\\Tiny.mkv"}
+{"event": "progress", "stage": "join", "done": 2, "total": 2, "unit": "seconds", "percent": 100.0, "rate": null, "eta_s": null, "what": ""}
+{"event": "message", "text": "tracks.json: D:\\films\\Tiny.tracks.json (not every broadcast decided: the Show Player asks the operator)"}
+{"event": "done", "out": "D:\\films\\Tiny.mkv", "tracks_json": "D:\\films\\Tiny.tracks.json", "subtitles": [{"srt": "D:\\films\\Tiny.dcp-subtitles\\Tiny.gre.srt", "ass": "D:\\films\\Tiny.dcp-subtitles\\Tiny.gre.ass", "language": "ell", "kind": "subtitle", "cues": 3}], "encoder": "libx265", "size": 2635129, "frames": 54, "width": 1600, "height": 864, "channels": 8, "labels": ["L", "R", "C", "LFE", "Ls", "Rs", "HI", "VI-N"], "problems": []}

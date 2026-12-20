@@ -1,0 +1,48 @@
+{
+  "format": "inclusia-projector-profile",
+  "formatVersion": 1,
+  "id": "sony-adcp",
+  "maker": "Sony",
+  "models": ["VPL-FHZ, PHZ, GTZ, XW series"],
+  "tested": false,
+  "testedNote": "ADCP port and settings from Sony's Help Guides; the command words from community code: NOT TESTED (Sony's Protocol Manual not read).",
+  "sources": [
+    {"title": "Sony VPL-PHZ60/PHZ50 Help Guide: Setting ADCP", "url": "https://helpguide.sony.net/vpl/phz50/v1/en/contents/TP1000002544.html"}
+  ],
+  "match": {"pjlinkInf1": ["^SONY"], "edidMaker": ["SNY"]},
+  "settings": [
+    {"menu": "Web page > Advanced > ADCP > Start ADCP Service", "value": "On", "why": "ADCP on TCP 53595 (off by default)"},
+    {"menu": "Web page > Advanced > PJ Link > Start PJ Link Service", "value": "On", "why": "the player finds the projector with PJLink (off by default)"},
+    {"menu": "Menu > Connection/Power > ECO > Standby Mode", "value": "Standard (not Low)", "why": "with Low the network is off in standby"}
+  ],
+  "connections": [
+    {"id": "pjlink", "engine": "pjlink", "port": 4352, "class": 1, "auth": "pjlink-md5"},
+    {"id": "adcp", "engine": "text", "port": 53595, "auth": "adcp-sha256",
+     "send": {"lineEnd": "\r\n"}, "reply": {"end": "\r\n", "error": "^err_"}}
+  ],
+  "functions": {
+    "model": {"via": "adcp", "send": "modelname ?", "expect": "^\"?([^\"]+)\"?$", "confirmed": false},
+    "serial": {"via": "adcp", "send": "serialnum ?", "expect": "^\"?([^\"]+)\"?$", "confirmed": false},
+    "power.state": {"via": "adcp", "send": "power_status ?", "expect": "^\"([a-z_0-9.]+)\"$", "confirmed": false,
+      "map": {"standby": "standby", "on": "on", "startup": "warming", "cooling1": "cooling", "cooling2": "cooling", "saving_standby": "standby"}},
+    "input.state": {"via": "adcp", "send": "input ?", "expect": "^\"([a-z0-9]+)\"$", "confirmed": false},
+    "mute.state": {"via": "adcp", "send": "blank ?", "expect": "^\"(on|off)\"$", "confirmed": false},
+    "hours.light": {"via": "pjlink"},
+    "errors": {"via": "adcp", "send": "error ?", "confirmed": false},
+    "status": {"via": "pjlink"},
+    "mute.picture.on": {"via": "adcp", "send": "blank \"on\"", "expect": "^ok$", "confirmed": false},
+    "mute.picture.off": {"via": "adcp", "send": "blank \"off\"", "expect": "^ok$", "confirmed": false},
+    "mute.av.on": {"via": "pjlink"},
+    "mute.av.off": {"via": "pjlink"},
+    "input.select": {"via": "adcp", "send": "input \"{code}\"", "expect": "^ok$", "confirmed": false, "inputs": [
+      {"name": "HDMI1", "code": "hdmi1"},
+      {"name": "HDMI2", "code": "hdmi2"}
+    ]},
+    "power.off": {"via": "adcp", "send": "power \"off\"", "expect": "^ok$", "confirmed": false},
+    "power.on": {"via": "adcp", "send": "power \"on\"", "expect": "^ok$", "confirmed": false},
+    "mute.sound.on": {"unsupported": "no sound mute command found"},
+    "shutter.close": {"unsupported": "no shutter command found"},
+    "lens.memory": {"unsupported": "no lens memory command found"},
+    "temperature": {"unsupported": "no temperature command found"}
+  }
+}

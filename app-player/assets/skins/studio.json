@@ -1,0 +1,24 @@
+{
+  "format": "show-player-skin",
+  "version": 1,
+  "id": "studio",
+  "name": "Studio",
+  "description": "Neutral graphite greys with a muted steel-teal accent, like a grading suite.",
+  "brightness": "dark",
+  "colors": {
+    "background": "#18181B", "panel": "#232327", "panelHeader": "#2C2C31", "panelRaised": "#303036",
+    "border": "#3A3A41", "borderStrong": "#6C6C76",
+    "textPrimary": "#DEDEE1", "textSecondary": "#B0B0B8", "textDisabled": "#7C7C86",
+    "accent": "#365F68", "accentText": "#F1F6F7", "accentBorder": "#5B8C96", "accentForeground": "#93C7D1",
+    "selection": "#33454A",
+    "success": "#82C48B", "warning": "#DDAA4A", "danger": "#F0857A",
+    "blackout": "#B3261E", "onBlackout": "#FFFFFF",
+    "meterLow": "#5DAA6C", "meterMid": "#CDB650", "meterHigh": "#DD6A4A", "meterHold": "#E2E2E5", "meterTrack": "#1B1B1E",
+    "timecode": "#F4F4F5", "timecodeBackground": "#111113",
+    "focusRing": "#7FD3E0", "shadow": "#000000", "picture": "#000000"
+  },
+  "type": {"family": "NotoSans", "micro": 11, "caption": 12, "label": 13, "bodySmall": 14, "body": 15, "bodyLarge": 16, "title": 18, "heading": 22, "display": 26, "clock": 30, "countdown": 40, "timecodeCompact": 64, "timecode": 104, "blackout": 24, "tracking": 1.2},
+  "space": {"xxs": 2, "xs": 4, "s": 6, "m": 8, "l": 12, "xl": 16, "xxl": 24},
+  "radius": {"s": 2, "m": 3, "l": 4},
+  "elevation": {"panel": 0, "raised": 1, "overlay": 12}
+}

@@ -1,0 +1,1608 @@
+{
+ "about": "made by app-player/tools/make_track_fixtures.py: c1_commercial.mkv through prepare_film -Auto -Layout mono8 -FillMissing",
+ "film": "c1_commercial_remux.mkv",
+ "ffprobe": {
+  "format": {
+   "format_name": "matroska,webm",
+   "duration": "30.058000"
+  },
+  "streams": [
+   {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "tags": {
+     "language": "eng",
+     "ENCODER": "Lavc61.28.100 libx264",
+     "DURATION": "00:00:30.020000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "channels": 6,
+    "channel_layout": "5.1",
+    "sample_rate": "48000",
+    "tags": {
+     "language": "eng",
+     "title": "English · original",
+     "DURATION": "00:00:30.058000000"
+    },
+    "disposition": {
+     "default": 1,
+     "dub": 0,
+     "original": 1,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 2,
+    "codec_name": "eac3",
+    "codec_type": "audio",
+    "channels": 6,
+    "channel_layout": "5.1(side)",
+    "sample_rate": "48000",
+    "bit_rate": "384000",
+    "tags": {
+     "language": "por",
+     "title": "Português (Brasil) · dublagem",
+     "DURATION": "00:00:30.037000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 1,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 3,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "por",
+     "title": "PT-BR FULL",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 1,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 4,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "por",
+     "title": "PT-BR SDH",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 1,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 5,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "chi",
+     "title": "Taiwan (Forced)",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 1,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 6,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "eng",
+     "title": "SDH",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 1,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 7,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "spa",
+     "title": "Latin American",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 8,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "spa",
+     "title": "Latin American (SDH)",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 1,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 9,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "fre",
+     "title": "Canadian (Forced)",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 1,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 10,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "fre",
+     "title": "Canadian",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 11,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "fre",
+     "title": "Canadian (SDH)",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 1,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 12,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "jpn",
+     "title": "Japanese",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 13,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "kor",
+     "title": "Forced",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 1,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 14,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "kor",
+     "title": "Korean",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 15,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "tur",
+     "title": "Turkish",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 16,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "chi",
+     "title": "Forced",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 1,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 17,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "chi",
+     "title": "Hong Kong",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 18,
+    "codec_name": "subrip",
+    "codec_type": "subtitle",
+    "duration": "30.058000",
+    "tags": {
+     "language": "chi",
+     "title": "Traditional",
+     "DURATION": "00:00:25.521000000"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   }
+  ]
+ },
+ "tracks_json": {
+  "schema": "inclusia.film-tracks/1",
+  "rules": "1.4 (2026-10-06)",
+  "source": "c1_commercial_remux.mkv",
+  "master": null,
+  "channels": 8,
+  "layout": "7.1",
+  "ok": true,
+  "slots": [
+   {
+    "n": 1,
+    "slot": "INT",
+    "usb": [
+     1
+    ],
+    "status": "ok",
+    "track": {
+     "label": "audio 1",
+     "file": "c1_commercial_remux.mkv",
+     "input": 0,
+     "stream": 0,
+     "role": "original",
+     "language": "eng",
+     "confidence": 0.95,
+     "status": "sure",
+     "title": "English · original",
+     "stem": false,
+     "channel": null,
+     "pick": null,
+     "language_variant": null
+    },
+    "stem_over": null,
+    "reasons": [
+     "flag original"
+    ],
+    "broadcast": {
+     "name": "Cinema EN",
+     "program_info": "English · original",
+     "el": "Πρωτότυπη εκδοχή",
+     "name_1_3": "Cinema INT",
+     "program_info_1_3": "Original version",
+     "code": "EN",
+     "role_code": "",
+     "language": "eng",
+     "language_tag": "en",
+     "endonym": "English",
+     "script": "latn",
+     "program_info_from": "words",
+     "program_info_language": "eng",
+     "festival_program_info": "Αγγλικά · πρωτότυπο"
+    },
+    "use": {
+     "input": 0,
+     "stream": 0,
+     "how": "ok"
+    },
+    "refusal": null,
+    "auracast": true,
+    "phone": null,
+    "usb_channel": 1,
+    "priority": "original",
+    "same_as": null,
+    "source": {
+     "input": 0,
+     "stream": 0,
+     "channel": null,
+     "pick": null,
+     "channels": 6,
+     "aid": 1
+    },
+    "bed": null,
+    "compress": false,
+    "downmix": "standard",
+    "loudness": {
+     "lufs": -24.7,
+     "true_peak": -21.0,
+     "gain_to_target_db": 1.7,
+     "gain_to_film_db": 0.0
+    },
+    "gain_db": 0.0,
+    "gain_applied": false
+   },
+   {
+    "n": 2,
+    "slot": "PT",
+    "usb": [
+     2
+    ],
+    "status": "ok",
+    "track": {
+     "label": "audio 2",
+     "file": "c1_commercial_remux.mkv",
+     "input": 0,
+     "stream": 1,
+     "role": "dub",
+     "language": "por",
+     "confidence": 0.85,
+     "status": "sure",
+     "title": "Português (Brasil) · dublagem",
+     "stem": false,
+     "channel": null,
+     "pick": null,
+     "language_variant": "pt-BR"
+    },
+    "stem_over": null,
+    "reasons": [
+     "the default track is in Portuguese while audio 2 carries the original flag (English): a dub, the version the file starts with"
+    ],
+    "broadcast": {
+     "name": "Cinema PT-BR",
+     "program_info": "Português (Brasil) · dublagem",
+     "el": "Μεταγλώττιση (Πορτογαλικά)",
+     "name_1_3": "Cinema PT",
+     "program_info_1_3": "Portuguese version",
+     "code": "PT-BR",
+     "role_code": "",
+     "language": "por",
+     "language_tag": "pt-BR",
+     "endonym": "Português (Brasil)",
+     "script": "latn",
+     "program_info_from": "words",
+     "program_info_language": "por",
+     "festival_program_info": "Πορτογαλικά · μεταγλώττιση"
+    },
+    "use": {
+     "input": 0,
+     "stream": 1,
+     "how": "ok"
+    },
+    "refusal": null,
+    "auracast": true,
+    "phone": null,
+    "usb_channel": 2,
+    "priority": "other",
+    "same_as": null,
+    "source": {
+     "input": 0,
+     "stream": 1,
+     "channel": null,
+     "pick": null,
+     "channels": 6,
+     "aid": 2
+    },
+    "bed": null,
+    "compress": false,
+    "downmix": "standard",
+    "loudness": {
+     "lufs": -24.8,
+     "true_peak": -21.1,
+     "gain_to_target_db": 1.8,
+     "gain_to_film_db": 0.1
+    },
+    "gain_db": 0.1,
+    "gain_applied": false
+   },
+   {
+    "n": 3,
+    "slot": "AD",
+    "usb": [
+     3
+    ],
+    "status": "missing",
+    "track": {
+     "label": "audio 1",
+     "file": "c1_commercial_remux.mkv",
+     "input": 0,
+     "stream": 0,
+     "role": "original",
+     "language": "eng",
+     "confidence": 0.95,
+     "status": "sure",
+     "title": "English · original",
+     "stem": false,
+     "channel": null,
+     "pick": null,
+     "language_variant": null
+    },
+    "stem_over": null,
+    "reasons": [
+     "no more versions in the film for this broadcast (2 placed)",
+     "-FillMissing: this broadcast carries the original (INT)"
+    ],
+    "broadcast": {
+     "name": "Cinema EN 2",
+     "program_info": "English · original (no own version)",
+     "el": "Πρωτότυπη εκδοχή",
+     "name_1_3": "Cinema AD",
+     "program_info_1_3": "Original version (no own version)",
+     "code": "EN",
+     "language": "eng",
+     "language_tag": "en",
+     "endonym": "English",
+     "script": "latn",
+     "role_code": "",
+     "program_info_from": "filled",
+     "program_info_language": "eng",
+     "festival_program_info": "Αγγλικά (χωρίς δική της)"
+    },
+    "use": {
+     "input": 0,
+     "stream": 0,
+     "how": "filled from INT"
+    },
+    "refusal": null,
+    "auracast": true,
+    "phone": null,
+    "usb_channel": 3,
+    "priority": "filled",
+    "same_as": 1,
+    "source": {
+     "input": 0,
+     "stream": 0,
+     "channel": null,
+     "pick": null,
+     "channels": 6,
+     "aid": 1
+    },
+    "bed": null,
+    "compress": false,
+    "downmix": "standard",
+    "loudness": {
+     "lufs": -24.7,
+     "true_peak": -21.0,
+     "gain_to_target_db": 1.7,
+     "gain_to_film_db": 0.0
+    },
+    "gain_db": 0.0,
+    "gain_applied": false
+   },
+   {
+    "n": 4,
+    "slot": "KIDS",
+    "usb": [
+     4
+    ],
+    "status": "missing",
+    "track": {
+     "label": "audio 1",
+     "file": "c1_commercial_remux.mkv",
+     "input": 0,
+     "stream": 0,
+     "role": "original",
+     "language": "eng",
+     "confidence": 0.95,
+     "status": "sure",
+     "title": "English · original",
+     "stem": false,
+     "channel": null,
+     "pick": null,
+     "language_variant": null
+    },
+    "stem_over": null,
+    "reasons": [
+     "no more versions in the film for this broadcast (2 placed)",
+     "-FillMissing: this broadcast carries the original (INT)"
+    ],
+    "broadcast": {
+     "name": "Cinema EN 3",
+     "program_info": "English · original (no own version)",
+     "el": "Πρωτότυπη εκδοχή",
+     "name_1_3": "Cinema KIDS",
+     "program_info_1_3": "Original version (no own version)",
+     "code": "EN",
+     "language": "eng",
+     "language_tag": "en",
+     "endonym": "English",
+     "script": "latn",
+     "role_code": "",
+     "program_info_from": "filled",
+     "program_info_language": "eng",
+     "festival_program_info": "Αγγλικά (χωρίς δική της)"
+    },
+    "use": {
+     "input": 0,
+     "stream": 0,
+     "how": "filled from INT"
+    },
+    "refusal": null,
+    "auracast": true,
+    "phone": null,
+    "usb_channel": 4,
+    "priority": "filled",
+    "same_as": 1,
+    "source": {
+     "input": 0,
+     "stream": 0,
+     "channel": null,
+     "pick": null,
+     "channels": 6,
+     "aid": 1
+    },
+    "bed": null,
+    "compress": false,
+    "downmix": "standard",
+    "loudness": {
+     "lufs": -24.7,
+     "true_peak": -21.0,
+     "gain_to_target_db": 1.7,
+     "gain_to_film_db": 0.0
+    },
+    "gain_db": 0.0,
+    "gain_applied": false
+   }
+  ],
+  "unplaced": [],
+  "subtitles": [
+   {
+    "label": "subtitle 1",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 0,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "por",
+    "title": "PT-BR FULL",
+    "kind": "full",
+    "status": "sure",
+    "flags": [
+     "default"
+    ],
+    "charset": null,
+    "master_stream": 0
+   },
+   {
+    "label": "subtitle 2",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 1,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "por",
+    "title": "PT-BR SDH",
+    "kind": "sdh",
+    "status": "sure",
+    "flags": [
+     "hearing_impaired"
+    ],
+    "charset": null,
+    "master_stream": 1
+   },
+   {
+    "label": "subtitle 3",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 2,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "zho",
+    "title": "Taiwan (Forced)",
+    "kind": "forced",
+    "status": "sure",
+    "flags": [
+     "forced"
+    ],
+    "charset": null,
+    "master_stream": 2
+   },
+   {
+    "label": "subtitle 4",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 3,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "eng",
+    "title": "SDH",
+    "kind": "sdh",
+    "status": "sure",
+    "flags": [
+     "hearing_impaired"
+    ],
+    "charset": null,
+    "master_stream": 3
+   },
+   {
+    "label": "subtitle 5",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 4,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "spa",
+    "title": "Latin American",
+    "kind": "full",
+    "status": "sure",
+    "flags": [],
+    "charset": null,
+    "master_stream": 4
+   },
+   {
+    "label": "subtitle 6",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 5,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "spa",
+    "title": "Latin American (SDH)",
+    "kind": "sdh",
+    "status": "sure",
+    "flags": [
+     "hearing_impaired"
+    ],
+    "charset": null,
+    "master_stream": 5
+   },
+   {
+    "label": "subtitle 7",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 6,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "fra",
+    "title": "Canadian (Forced)",
+    "kind": "forced",
+    "status": "sure",
+    "flags": [
+     "forced"
+    ],
+    "charset": null,
+    "master_stream": 6
+   },
+   {
+    "label": "subtitle 8",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 7,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "fra",
+    "title": "Canadian",
+    "kind": "full",
+    "status": "sure",
+    "flags": [],
+    "charset": null,
+    "master_stream": 7
+   },
+   {
+    "label": "subtitle 9",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 8,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "fra",
+    "title": "Canadian (SDH)",
+    "kind": "sdh",
+    "status": "sure",
+    "flags": [
+     "hearing_impaired"
+    ],
+    "charset": null,
+    "master_stream": 8
+   },
+   {
+    "label": "subtitle 10",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 9,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "jpn",
+    "title": "Japanese",
+    "kind": "full",
+    "status": "sure",
+    "flags": [],
+    "charset": null,
+    "master_stream": 9
+   },
+   {
+    "label": "subtitle 11",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 10,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "kor",
+    "title": "Forced",
+    "kind": "forced",
+    "status": "sure",
+    "flags": [
+     "forced"
+    ],
+    "charset": null,
+    "master_stream": 10
+   },
+   {
+    "label": "subtitle 12",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 11,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "kor",
+    "title": "Korean",
+    "kind": "full",
+    "status": "sure",
+    "flags": [],
+    "charset": null,
+    "master_stream": 11
+   },
+   {
+    "label": "subtitle 13",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 12,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "tur",
+    "title": "Turkish",
+    "kind": "full",
+    "status": "sure",
+    "flags": [],
+    "charset": null,
+    "master_stream": 12
+   },
+   {
+    "label": "subtitle 14",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 13,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "zho",
+    "title": "Forced",
+    "kind": "forced",
+    "status": "sure",
+    "flags": [
+     "forced"
+    ],
+    "charset": null,
+    "master_stream": 13
+   },
+   {
+    "label": "subtitle 15",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 14,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "zho",
+    "title": "Hong Kong",
+    "kind": "full",
+    "status": "sure",
+    "flags": [],
+    "charset": null,
+    "master_stream": 14
+   },
+   {
+    "label": "subtitle 16",
+    "source": "embedded",
+    "file": "c1_commercial_remux.mkv",
+    "stream": 15,
+    "codec": "subrip",
+    "action": "copy",
+    "language": "zho",
+    "title": "Traditional",
+    "kind": "full",
+    "status": "sure",
+    "flags": [],
+    "charset": null,
+    "master_stream": 15
+   }
+  ],
+  "problems": [],
+  "conflicts": [],
+  "audio": [
+   {
+    "label": "audio 1",
+    "file": "c1_commercial_remux.mkv",
+    "input": 0,
+    "stream": 0,
+    "role": "original",
+    "language": "eng",
+    "confidence": null,
+    "status": "remux",
+    "title": "English · original",
+    "stem": false,
+    "channel": null,
+    "pick": null
+   },
+   {
+    "label": "audio 2",
+    "file": "c1_commercial_remux.mkv",
+    "input": 0,
+    "stream": 1,
+    "role": "dub",
+    "language": "por",
+    "confidence": null,
+    "status": "remux",
+    "title": "Português (Brasil) · dublagem",
+    "stem": false,
+    "channel": null,
+    "pick": null
+   }
+  ],
+  "usb_layout": "mono8",
+  "hall_language": "ell",
+  "priority": [
+   "original",
+   "hall",
+   "ad",
+   "access",
+   "other",
+   "commentary"
+  ],
+  "versions": [
+   {
+    "n": 1,
+    "slot": "INT",
+    "usb": [
+     1
+    ],
+    "status": "ok",
+    "track": {
+     "label": "audio 1",
+     "file": "c1_commercial_remux.mkv",
+     "input": 0,
+     "stream": 0,
+     "role": "original",
+     "language": "eng",
+     "confidence": 0.95,
+     "status": "sure",
+     "title": "English · original",
+     "stem": false,
+     "channel": null,
+     "pick": null,
+     "language_variant": null
+    },
+    "stem_over": null,
+    "reasons": [
+     "flag original"
+    ],
+    "broadcast": {
+     "name": "Cinema EN",
+     "program_info": "English · original",
+     "el": "Πρωτότυπη εκδοχή",
+     "name_1_3": "Cinema INT",
+     "program_info_1_3": "Original version",
+     "code": "EN",
+     "role_code": "",
+     "language": "eng",
+     "language_tag": "en",
+     "endonym": "English",
+     "script": "latn",
+     "program_info_from": "words",
+     "program_info_language": "eng",
+     "festival_program_info": "Αγγλικά · πρωτότυπο"
+    },
+    "use": {
+     "input": 0,
+     "stream": 0,
+     "how": "ok"
+    },
+    "refusal": null,
+    "auracast": true,
+    "phone": null,
+    "usb_channel": 1,
+    "priority": "original",
+    "same_as": null,
+    "source": {
+     "input": 0,
+     "stream": 0,
+     "channel": null,
+     "pick": null,
+     "channels": 6,
+     "aid": 1
+    },
+    "bed": null,
+    "compress": false,
+    "downmix": "standard",
+    "loudness": {
+     "lufs": -24.7,
+     "true_peak": -21.0,
+     "gain_to_target_db": 1.7,
+     "gain_to_film_db": 0.0
+    },
+    "gain_db": 0.0,
+    "gain_applied": false
+   },
+   {
+    "n": 2,
+    "slot": "PT",
+    "usb": [
+     2
+    ],
+    "status": "ok",
+    "track": {
+     "label": "audio 2",
+     "file": "c1_commercial_remux.mkv",
+     "input": 0,
+     "stream": 1,
+     "role": "dub",
+     "language": "por",
+     "confidence": 0.85,
+     "status": "sure",
+     "title": "Português (Brasil) · dublagem",
+     "stem": false,
+     "channel": null,
+     "pick": null,
+     "language_variant": "pt-BR"
+    },
+    "stem_over": null,
+    "reasons": [
+     "the default track is in Portuguese while audio 2 carries the original flag (English): a dub, the version the file starts with"
+    ],
+    "broadcast": {
+     "name": "Cinema PT-BR",
+     "program_info": "Português (Brasil) · dublagem",
+     "el": "Μεταγλώττιση (Πορτογαλικά)",
+     "name_1_3": "Cinema PT",
+     "program_info_1_3": "Portuguese version",
+     "code": "PT-BR",
+     "role_code": "",
+     "language": "por",
+     "language_tag": "pt-BR",
+     "endonym": "Português (Brasil)",
+     "script": "latn",
+     "program_info_from": "words",
+     "program_info_language": "por",
+     "festival_program_info": "Πορτογαλικά · μεταγλώττιση"
+    },
+    "use": {
+     "input": 0,
+     "stream": 1,
+     "how": "ok"
+    },
+    "refusal": null,
+    "auracast": true,
+    "phone": null,
+    "usb_channel": 2,
+    "priority": "other",
+    "same_as": null,
+    "source": {
+     "input": 0,
+     "stream": 1,
+     "channel": null,
+     "pick": null,
+     "channels": 6,
+     "aid": 2
+    },
+    "bed": null,
+    "compress": false,
+    "downmix": "standard",
+    "loudness": {
+     "lufs": -24.8,
+     "true_peak": -21.1,
+     "gain_to_target_db": 1.8,
+     "gain_to_film_db": 0.1
+    },
+    "gain_db": 0.1,
+    "gain_applied": false
+   },
+   {
+    "n": 3,
+    "slot": "AD",
+    "usb": [
+     3
+    ],
+    "status": "missing",
+    "track": {
+     "label": "audio 1",
+     "file": "c1_commercial_remux.mkv",
+     "input": 0,
+     "stream": 0,
+     "role": "original",
+     "language": "eng",
+     "confidence": 0.95,
+     "status": "sure",
+     "title": "English · original",
+     "stem": false,
+     "channel": null,
+     "pick": null,
+     "language_variant": null
+    },
+    "stem_over": null,
+    "reasons": [
+     "no more versions in the film for this broadcast (2 placed)",
+     "-FillMissing: this broadcast carries the original (INT)"
+    ],
+    "broadcast": {
+     "name": "Cinema EN 2",
+     "program_info": "English · original (no own version)",
+     "el": "Πρωτότυπη εκδοχή",
+     "name_1_3": "Cinema AD",
+     "program_info_1_3": "Original version (no own version)",
+     "code": "EN",
+     "language": "eng",
+     "language_tag": "en",
+     "endonym": "English",
+     "script": "latn",
+     "role_code": "",
+     "program_info_from": "filled",
+     "program_info_language": "eng",
+     "festival_program_info": "Αγγλικά (χωρίς δική της)"
+    },
+    "use": {
+     "input": 0,
+     "stream": 0,
+     "how": "filled from INT"
+    },
+    "refusal": null,
+    "auracast": true,
+    "phone": null,
+    "usb_channel": 3,
+    "priority": "filled",
+    "same_as": 1,
+    "source": {
+     "input": 0,
+     "stream": 0,
+     "channel": null,
+     "pick": null,
+     "channels": 6,
+     "aid": 1
+    },
+    "bed": null,
+    "compress": false,
+    "downmix": "standard",
+    "loudness": {
+     "lufs": -24.7,
+     "true_peak": -21.0,
+     "gain_to_target_db": 1.7,
+     "gain_to_film_db": 0.0
+    },
+    "gain_db": 0.0,
+    "gain_applied": false
+   },
+   {
+    "n": 4,
+    "slot": "KIDS",
+    "usb": [
+     4
+    ],
+    "status": "missing",
+    "track": {
+     "label": "audio 1",
+     "file": "c1_commercial_remux.mkv",
+     "input": 0,
+     "stream": 0,
+     "role": "original",
+     "language": "eng",
+     "confidence": 0.95,
+     "status": "sure",
+     "title": "English · original",
+     "stem": false,
+     "channel": null,
+     "pick": null,
+     "language_variant": null
+    },
+    "stem_over": null,
+    "reasons": [
+     "no more versions in the film for this broadcast (2 placed)",
+     "-FillMissing: this broadcast carries the original (INT)"
+    ],
+    "broadcast": {
+     "name": "Cinema EN 3",
+     "program_info": "English · original (no own version)",
+     "el": "Πρωτότυπη εκδοχή",
+     "name_1_3": "Cinema KIDS",
+     "program_info_1_3": "Original version (no own version)",
+     "code": "EN",
+     "language": "eng",
+     "language_tag": "en",
+     "endonym": "English",
+     "script": "latn",
+     "role_code": "",
+     "program_info_from": "filled",
+     "program_info_language": "eng",
+     "festival_program_info": "Αγγλικά (χωρίς δική της)"
+    },
+    "use": {
+     "input": 0,
+     "stream": 0,
+     "how": "filled from INT"
+    },
+    "refusal": null,
+    "auracast": true,
+    "phone": null,
+    "usb_channel": 4,
+    "priority": "filled",
+    "same_as": 1,
+    "source": {
+     "input": 0,
+     "stream": 0,
+     "channel": null,
+     "pick": null,
+     "channels": 6,
+     "aid": 1
+    },
+    "bed": null,
+    "compress": false,
+    "downmix": "standard",
+    "loudness": {
+     "lufs": -24.7,
+     "true_peak": -21.0,
+     "gain_to_target_db": 1.7,
+     "gain_to_film_db": 0.0
+    },
+    "gain_db": 0.0,
+    "gain_applied": false
+   }
+  ],
+  "inputs": [
+   "c1_commercial_remux.mkv"
+  ],
+  "cinema": [],
+  "loudness": {
+   "target_lufs": -23.0,
+   "true_peak_dbtp": -2.0,
+   "film_lufs": -24.7,
+   "reference": "original",
+   "measured": true
+  },
+  "warnings": [],
+  "naming": {
+   "rules": "1.4",
+   "venue": "Cinema",
+   "venue_given": "Cinema",
+   "festival_language": "ell",
+   "template": "{venue} {CODE}[ {ROLE}]"
+  },
+  "live": {
+   "lavfi_complex": "[aid1]asplit=3[i0_0_0][i0_0_1][i0_0_2];[i0_0_0]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4|c1=c1+0.7071*c2+0.7071*c5,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,volume=0dB,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[aid2]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4|c1=c1+0.7071*c2+0.7071*c5,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,volume=0.1dB,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[i0_0_1]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4|c1=c1+0.7071*c2+0.7071*c5,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,volume=0dB,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[i0_0_2]aformat=sample_fmts=fltp,pan=stereo|c0=c0+0.7071*c2+0.7071*c4|c1=c1+0.7071*c2+0.7071*c5,alimiter=limit=0.8913:attack=5:release=50:level=disabled:latency=1,pan=mono|c0=0.5*c0+0.5*c1,volume=0dB,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+   "audio_files": [],
+   "audio_channels": "7.1",
+   "usb_layout": "mono8",
+   "gains": true,
+   "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the 7.1 output for the hub (mono8). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+  },
+  "remux": {
+   "file": "c1_commercial_remux.mkv",
+   "from": [
+    "c1_commercial.mkv"
+   ],
+   "bytes": 3170847,
+   "source_bytes": 3171341,
+   "audio": [
+    {
+     "out": 0,
+     "input": 0,
+     "stream": 1,
+     "how": "copy",
+     "codec": "aac",
+     "versions": [
+      1,
+      3,
+      4
+     ],
+     "role": "original",
+     "language": "eng",
+     "title": "English · original",
+     "disposition": [
+      "default",
+      "original"
+     ],
+     "why": "stream copy (aac, not coded again)",
+     "bytes": 613706
+    },
+    {
+     "out": 1,
+     "input": 0,
+     "stream": 0,
+     "how": "copy",
+     "codec": "eac3",
+     "versions": [
+      2
+     ],
+     "role": "dub",
+     "language": "por",
+     "title": "Português (Brasil) · dublagem",
+     "disposition": [
+      "dub"
+     ],
+     "why": "stream copy (eac3, not coded again)",
+     "bytes": 1441776
+    }
+   ],
+   "coded_again": [],
+   "about": "the small files rule (2026-10-05): a clean MKV by stream copy; only a stem mix (FLAC 24-bit) and 16/24-bit PCM (FLAC, lossless) are coded again. Play it with 'live' (mpv --lavfi-complex): the USB layout is a playback layout, not a file format.",
+   "check": []
+  }
+ },
+ "remux": true
+}

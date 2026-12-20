@@ -1,0 +1,50 @@
+name: ecoframes_show_player
+description: "EcoFrames Show Player: the festival's film player (ADR-0017, docs/show-player.md)"
+publish_to: 'none'
+version: 0.57.8+92
+
+environment:
+  sdk: ^3.13.4
+
+# Every dependency and why: the design notes of the player "Dependencies".
+dependencies:
+  flutter:
+    sdk: flutter
+  # The pure-Dart core: show file, timecode, mpv IPC and supervisor, engine, kit client.
+  player_core:
+    path: packages/player_core
+  # The system's Open and Save dialogs: show files (Ctrl+O, Ctrl+N, Ctrl+Shift+S), films, subtitles,
+  # the holding picture (P3b).
+  file_selector: ^1.0.3
+  # Flutter's own words (a text field's menu, tooltips, the dialogs' buttons) in Greek and English
+  # (P6, the design notes of the player "Languages"); part of the Flutter SDK, with its pinned intl.
+  flutter_localizations:
+    sdk: flutter
+  # Films dropped from File Explorer (Finder, a file manager) onto the playlist (P3b): Flutter's
+  # desktop embedders have no file drop of their own yet.
+  desktop_drop: ^0.8.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  # Material Icons (bundled with Flutter): the icons on the transport keys and the panels' headers.
+  uses-material-design: true
+  # The built-in skins (P5): one small JSON token file each, read at start (lib/src/theme/skin.dart).
+  assets:
+    - assets/skins/
+    # 0.49.0 (P15, item 32): the Inclusia panel's presentation card without a hub (a copy in the state folder replaces it).
+    - assets/inclusia/
+    # P11h: the music list shipped with the app (copied once into the state folder, where the operator edits it).
+    - assets/music/
+    # 0.21.0 (P11j): the festival's recorded voice (FLAC levelled to -23 LUFS, voice.json), rebuilt from
+    # the recordings by tools/voice_assets.ps1; mpv plays them and the app mixes them per channel.
+    - assets/voice/
+  fonts:
+    # Noto Sans Medium (SIL Open Font License, assets/fonts/OFL.txt): the same look on every system
+    # and in the golden tests.
+    - family: NotoSans
+      fonts:
+        - asset: assets/fonts/NotoSans-Medium.ttf

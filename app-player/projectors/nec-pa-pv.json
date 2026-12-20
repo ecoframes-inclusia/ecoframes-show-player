@@ -1,0 +1,51 @@
+{
+  "format": "inclusia-projector-profile",
+  "formatVersion": 1,
+  "id": "nec-pa-pv",
+  "maker": "NEC",
+  "models": ["Sharp NEC PA, PV, P and ME installation projectors"],
+  "tested": false,
+  "testedNote": "Bytes from search excerpts of NEC's Projector Control Command Reference Manual and from memory of it (checksums recomputed): NOT TESTED; newer firmware may need the Control Command Authentication Flow (not read), use PJLink then.",
+  "sources": [
+    {"title": "NEC Projector Control Command Reference Manual rev 7.1 (PDF, not read)", "url": "https://www.nec.com.au/download_file/3153/1322"},
+    {"title": "Sharp NEC control command appendix 2024 (PDF, not read)", "url": "https://assets.sharpnecdisplays.us/documents/miscellaneous/sharp-pj-control-command-appendix.pdf"}
+  ],
+  "match": {"pjlinkInf1": ["^NEC", "^SHARP NEC", "^SHARP"], "edidMaker": ["NEC", "SHP"]},
+  "settings": [
+    {"menu": "Setup > Control > Network Settings > PJLink", "value": "On (password as the show's)", "why": "the player finds the projector with PJLink"},
+    {"menu": "Setup > Installation > Standby Mode", "value": "Normal (not Power-Saving)", "why": "the network stays on in standby"}
+  ],
+  "connections": [
+    {"id": "pjlink", "engine": "pjlink", "port": 4352, "class": 1, "auth": "pjlink-md5"},
+    {"id": "nec", "engine": "bytes", "port": 7142, "checksum": "sum8",
+     "reply": {"lengthAt": 4, "lengthAdd": 6, "error": "^a[0-9a-f] "}, "minGapMs": 100}
+  ],
+  "functions": {
+    "model": {"via": "pjlink"},
+    "serial": {"via": "nec", "send": "hex:00 BF 00 00 02 01 06 {cks}", "confirmed": false},
+    "power.state": {"via": "pjlink"},
+    "input.state": {"via": "pjlink"},
+    "mute.state": {"via": "pjlink"},
+    "hours.light": {"via": "nec", "send": "hex:03 96 00 00 02 00 01 {cks}", "expect": "^23 96 .. .. .. 00 01 (.. .. .. ..)", "decode": "u32le", "confirmed": false},
+    "errors": {"via": "pjlink"},
+    "status": {"via": "pjlink"},
+    "mute.av.on": {"via": "pjlink"},
+    "mute.av.off": {"via": "pjlink"},
+    "mute.picture.on": {"via": "nec", "send": "hex:02 10 00 00 00 {cks}", "expect": "^22 10 ", "confirmed": false},
+    "mute.picture.off": {"via": "nec", "send": "hex:02 11 00 00 00 {cks}", "expect": "^22 11 ", "confirmed": false},
+    "mute.sound.on": {"via": "nec", "send": "hex:02 12 00 00 00 {cks}", "expect": "^22 12 ", "confirmed": false},
+    "mute.sound.off": {"via": "nec", "send": "hex:02 13 00 00 00 {cks}", "expect": "^22 13 ", "confirmed": false},
+    "shutter.close": {"via": "nec", "send": "hex:02 16 00 00 00 {cks}", "expect": "^22 16 ", "confirmed": false},
+    "shutter.open": {"via": "nec", "send": "hex:02 17 00 00 00 {cks}", "expect": "^22 17 ", "confirmed": false},
+    "input.select": {"via": "nec", "send": "hex:02 03 00 00 02 01 {code} {cks}", "expect": "^22 03 .. .. 01 00", "confirmed": false, "inputs": [
+      {"name": "HDMI1", "code": "A1"},
+      {"name": "HDMI2", "code": "A2", "confirmed": false},
+      {"name": "DisplayPort", "code": "A6", "confirmed": false},
+      {"name": "HDBaseT", "code": "BF", "confirmed": false}
+    ]},
+    "power.off": {"via": "nec", "send": "hex:02 01 00 00 00 {cks}", "expect": "^22 01 ", "confirmed": false},
+    "power.on": {"via": "nec", "send": "hex:02 00 00 00 00 {cks}", "expect": "^22 00 ", "confirmed": false, "timeoutMs": 30000},
+    "lens.memory": {"unsupported": "the lens memory command was not found in the public excerpts"},
+    "temperature": {"unsupported": "no temperature value known (only the error bits)"}
+  }
+}

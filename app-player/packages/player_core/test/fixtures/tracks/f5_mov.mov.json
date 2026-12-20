@@ -1,0 +1,5436 @@
+{
+ "about": "made by app-player/tools/make_track_fixtures.py from tools/media/fixtures.py f5_mov.mov; tracks.py rules 1.4 (2026-10-06)",
+ "film": "f5_mov.mov",
+ "ffprobe": {
+  "format": {
+   "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+   "duration": "4.000000"
+  },
+  "streams": [
+   {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "duration": "4.000000",
+    "bit_rate": "287464",
+    "tags": {
+     "handler_name": "VideoHandler",
+     "vendor_id": "FFMP",
+     "encoder": "Lavc61.28.100 libx264"
+    },
+    "disposition": {
+     "default": 1,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 1,
+    "codec_name": "pcm_s16le",
+    "codec_type": "audio",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "sample_rate": "48000",
+    "duration": "4.000000",
+    "bit_rate": "1536000",
+    "tags": {
+     "language": "eng",
+     "handler_name": "SoundHandler",
+     "vendor_id": "[0][0][0][0]"
+    },
+    "disposition": {
+     "default": 1,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 2,
+    "codec_name": "pcm_s16le",
+    "codec_type": "audio",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "sample_rate": "48000",
+    "duration": "4.000000",
+    "bit_rate": "1536000",
+    "tags": {
+     "language": "gre",
+     "handler_name": "SoundHandler",
+     "vendor_id": "[0][0][0][0]"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 3,
+    "codec_name": "pcm_s16le",
+    "codec_type": "audio",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "sample_rate": "48000",
+    "duration": "4.000000",
+    "bit_rate": "1536000",
+    "tags": {
+     "handler_name": "SoundHandler",
+     "vendor_id": "[0][0][0][0]"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 4,
+    "codec_name": "mov_text",
+    "codec_type": "subtitle",
+    "duration": "2.500000",
+    "bit_rate": "307",
+    "tags": {
+     "handler_name": "SubtitleHandler"
+    },
+    "disposition": {
+     "default": 1,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 5,
+    "codec_name": "mov_text",
+    "codec_type": "subtitle",
+    "duration": "2.500000",
+    "bit_rate": "163",
+    "tags": {
+     "language": "eng",
+     "handler_name": "SubtitleHandler"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 6,
+    "codec_name": "mov_text",
+    "codec_type": "subtitle",
+    "duration": "2.500000",
+    "bit_rate": "342",
+    "tags": {
+     "handler_name": "SubtitleHandler"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   },
+   {
+    "index": 7,
+    "codec_name": "mov_text",
+    "codec_type": "subtitle",
+    "duration": "2.500000",
+    "bit_rate": "198",
+    "tags": {
+     "language": "eng",
+     "handler_name": "SubtitleHandler"
+    },
+    "disposition": {
+     "default": 0,
+     "dub": 0,
+     "original": 0,
+     "comment": 0,
+     "lyrics": 0,
+     "karaoke": 0,
+     "forced": 0,
+     "hearing_impaired": 0,
+     "visual_impaired": 0,
+     "clean_effects": 0,
+     "attached_pic": 0,
+     "timed_thumbnails": 0,
+     "non_diegetic": 0,
+     "captions": 0,
+     "descriptions": 0,
+     "metadata": 0,
+     "dependent": 0,
+     "still_image": 0,
+     "multilayer": 0
+    }
+   }
+  ]
+ },
+ "subtitle_text": {
+  "0": "1\n00:00:01,000 --> 00:00:01,500\nΚαλησπέρα σας.\n\n2\n00:00:02,000 --> 00:00:02,500\nΑυτοί είναι ελληνικοί υπότιτλοι.\n\n",
+  "1": "1\n00:00:01,000 --> 00:00:01,500\nGood evening.\n\n2\n00:00:02,000 --> 00:00:02,500\nThese are English subtitles.\n\n",
+  "2": "1\n00:00:01,000 --> 00:00:01,500\n[ΑΠΑΛΗ ΜΟΥΣΙΚΗ]\n\n2\n00:00:02,000 --> 00:00:02,500\nΓΙΑΝΝΗΣ: Καλησπέρα σας. [ΠΟΡΤΑ ΚΛΕΙΝΕΙ]\n\n",
+  "3": "1\n00:00:01,000 --> 00:00:01,500\n[Sign: EXIT]\n\n2\n00:00:02,000 --> 00:00:02,500\n(speaking Italian) Where is the station?\n\n"
+ },
+ "expected": {
+  "file": "f5_mov.mov",
+  "container": "mov",
+  "duration": 4.0,
+  "rules": "1.4 (2026-10-06)",
+  "audio": [
+   {
+    "label": "audio 1",
+    "file": "f5_mov.mov",
+    "input": 0,
+    "stream": 0,
+    "index": 1,
+    "codec": "pcm_s16le",
+    "tags": {
+     "language": "eng",
+     "handler_name": "SoundHandler"
+    },
+    "flags": [
+     "default"
+    ],
+    "channels": 2,
+    "layout": "stereo",
+    "sample_rate": 48000,
+    "duration": 4.0,
+    "role": "original",
+    "channel": null,
+    "pick": null,
+    "source_channels": 2,
+    "stem": false,
+    "language": "eng",
+    "language_confidence": 0.45,
+    "language_reasons": [
+     "language tag 'eng' (ISO 639-2/T) = English; in a MOV file QuickTime writes eng for no language too (a guess)"
+    ],
+    "confidence": 0.5,
+    "status": "likely",
+    "reasons": [
+     "flag default (the track players start with)"
+    ],
+    "candidates": {
+     "original": 0.5
+    },
+    "conflicts": [],
+    "notes": [],
+    "language_variant": null,
+    "language_variant_reason": null
+   },
+   {
+    "label": "audio 2",
+    "file": "f5_mov.mov",
+    "input": 0,
+    "stream": 1,
+    "index": 2,
+    "codec": "pcm_s16le",
+    "tags": {
+     "language": "gre",
+     "handler_name": "SoundHandler"
+    },
+    "flags": [],
+    "channels": 2,
+    "layout": "stereo",
+    "sample_rate": 48000,
+    "duration": 4.0,
+    "role": "unknown",
+    "channel": null,
+    "pick": null,
+    "source_channels": 2,
+    "stem": false,
+    "language": "ell",
+    "language_confidence": 0.95,
+    "language_reasons": [
+     "language tag 'gre' (ISO 639-2/B) = Greek"
+    ],
+    "confidence": 0.0,
+    "status": "unknown",
+    "reasons": [],
+    "candidates": {},
+    "conflicts": [],
+    "notes": [],
+    "language_variant": null,
+    "language_variant_reason": null
+   },
+   {
+    "label": "audio 3",
+    "file": "f5_mov.mov",
+    "input": 0,
+    "stream": 2,
+    "index": 3,
+    "codec": "pcm_s16le",
+    "tags": {
+     "handler_name": "SoundHandler"
+    },
+    "flags": [],
+    "channels": 2,
+    "layout": "stereo",
+    "sample_rate": 48000,
+    "duration": 4.0,
+    "role": "unknown",
+    "channel": null,
+    "pick": null,
+    "source_channels": 2,
+    "stem": false,
+    "language": null,
+    "language_confidence": 0.0,
+    "language_reasons": [
+     "no language tag, name or text"
+    ],
+    "confidence": 0.0,
+    "status": "unknown",
+    "reasons": [],
+    "candidates": {},
+    "conflicts": [],
+    "notes": [],
+    "language_variant": null,
+    "language_variant_reason": null
+   }
+  ],
+  "subtitles": [
+   {
+    "label": "subtitle 1",
+    "file": "f5_mov.mov",
+    "input": 0,
+    "stream": 0,
+    "index": 4,
+    "codec": "mov_text",
+    "tags": {},
+    "flags": [
+     "default"
+    ],
+    "source": "embedded",
+    "kind": "full",
+    "language": "ell",
+    "language_confidence": 0.6,
+    "language_reasons": [
+     "the text is in Greek letters (40 of 40)"
+    ],
+    "confidence": 0.5,
+    "status": "likely",
+    "reasons": [
+     "no SDH or forced flag, name or sound tags: full subtitles (the container loses flags: it could be SDH or forced)"
+    ],
+    "candidates": {
+     "full": 0.5
+    },
+    "conflicts": [],
+    "notes": [
+     "2 cues: too few to tell SDH from the text"
+    ],
+    "language_variant": null,
+    "language_variant_reason": null,
+    "quality": {
+     "cues": 2,
+     "over_2_lines": 0,
+     "over_42_chars": 0,
+     "over_17_cps": 2,
+     "under_1s": 2
+    },
+    "utf8": null
+   },
+   {
+    "label": "subtitle 2",
+    "file": "f5_mov.mov",
+    "input": 0,
+    "stream": 1,
+    "index": 5,
+    "codec": "mov_text",
+    "tags": {
+     "language": "eng"
+    },
+    "flags": [],
+    "source": "embedded",
+    "kind": "full",
+    "language": "eng",
+    "language_confidence": 0.45,
+    "language_reasons": [
+     "language tag 'eng' (ISO 639-2/T) = English; in a MOV file QuickTime writes eng for no language too (a guess)"
+    ],
+    "confidence": 0.5,
+    "status": "likely",
+    "reasons": [
+     "no SDH or forced flag, name or sound tags: full subtitles (the container loses flags: it could be SDH or forced)"
+    ],
+    "candidates": {
+     "full": 0.5
+    },
+    "conflicts": [],
+    "notes": [
+     "2 cues: too few to tell SDH from the text"
+    ],
+    "language_variant": null,
+    "language_variant_reason": null,
+    "quality": {
+     "cues": 2,
+     "over_2_lines": 0,
+     "over_42_chars": 0,
+     "over_17_cps": 2,
+     "under_1s": 2
+    },
+    "utf8": null
+   },
+   {
+    "label": "subtitle 3",
+    "file": "f5_mov.mov",
+    "input": 0,
+    "stream": 2,
+    "index": 6,
+    "codec": "mov_text",
+    "tags": {},
+    "flags": [],
+    "source": "embedded",
+    "kind": "full",
+    "language": "ell",
+    "language_confidence": 0.6,
+    "language_reasons": [
+     "the text is in Greek letters (43 of 43)"
+    ],
+    "confidence": 0.5,
+    "status": "likely",
+    "reasons": [
+     "no SDH or forced flag, name or sound tags: full subtitles (the container loses flags: it could be SDH or forced)"
+    ],
+    "candidates": {
+     "full": 0.5
+    },
+    "conflicts": [],
+    "notes": [
+     "2 cues: too few to tell SDH from the text"
+    ],
+    "language_variant": null,
+    "language_variant_reason": null,
+    "quality": {
+     "cues": 2,
+     "over_2_lines": 0,
+     "over_42_chars": 0,
+     "over_17_cps": 2,
+     "under_1s": 2
+    },
+    "utf8": null
+   },
+   {
+    "label": "subtitle 4",
+    "file": "f5_mov.mov",
+    "input": 0,
+    "stream": 3,
+    "index": 7,
+    "codec": "mov_text",
+    "tags": {
+     "language": "eng"
+    },
+    "flags": [],
+    "source": "embedded",
+    "kind": "full",
+    "language": "eng",
+    "language_confidence": 0.45,
+    "language_reasons": [
+     "language tag 'eng' (ISO 639-2/T) = English; in a MOV file QuickTime writes eng for no language too (a guess)"
+    ],
+    "confidence": 0.5,
+    "status": "likely",
+    "reasons": [
+     "no SDH or forced flag, name or sound tags: full subtitles (the container loses flags: it could be SDH or forced)"
+    ],
+    "candidates": {
+     "full": 0.5
+    },
+    "conflicts": [],
+    "notes": [
+     "2 cues: too few to tell SDH from the text"
+    ],
+    "language_variant": null,
+    "language_variant_reason": null,
+    "quality": {
+     "cues": 2,
+     "over_2_lines": 0,
+     "over_42_chars": 0,
+     "over_17_cps": 2,
+     "under_1s": 2
+    },
+    "utf8": null
+   }
+  ],
+  "video": [
+   "h264"
+  ],
+  "conflicts": [],
+  "notes": [],
+  "inputs": [
+   "f5_mov.mov"
+  ],
+  "cinema": []
+ },
+ "plans": {
+  "4": {
+   "args": {
+    "channels": 4
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f5_mov.mov",
+    "master": null,
+    "channels": 4,
+    "layout": "quad",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 2",
+      "role": "unknown",
+      "language": "ell",
+      "reason": "its role is not known: place it with -Kids <stream> if it is a version"
+     },
+     {
+      "label": "audio 3",
+      "role": "unknown",
+      "language": null,
+      "reason": "its role is not known: place it with -Kids <stream> if it is a version"
+     }
+    ],
+    "subtitles": [
+     {
+      "label": "subtitle 1",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 0,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [
+       "default"
+      ],
+      "charset": null,
+      "master_stream": 0
+     },
+     {
+      "label": "subtitle 2",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 1,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 1
+     },
+     {
+      "label": "subtitle 3",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 2,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 2
+     },
+     {
+      "label": "subtitle 4",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 3,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 3
+     }
+    ],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.5,
+      "status": "likely",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 1,
+      "role": "unknown",
+      "language": "ell",
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 2,
+      "role": "unknown",
+      "language": null,
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono4",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f5_mov.mov"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+BL+BR|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "8": {
+   "args": {
+    "channels": 8
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f5_mov.mov",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 2",
+      "role": "unknown",
+      "language": "ell",
+      "reason": "its role is not known: place it with -Kids <stream> if it is a version"
+     },
+     {
+      "label": "audio 3",
+      "role": "unknown",
+      "language": null,
+      "reason": "its role is not known: place it with -Kids <stream> if it is a version"
+     }
+    ],
+    "subtitles": [
+     {
+      "label": "subtitle 1",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 0,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [
+       "default"
+      ],
+      "charset": null,
+      "master_stream": 0
+     },
+     {
+      "label": "subtitle 2",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 1,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 1
+     },
+     {
+      "label": "subtitle 3",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 2,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 2
+     },
+     {
+      "label": "subtitle 4",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 3,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 3
+     }
+    ],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.5,
+      "status": "likely",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 1,
+      "role": "unknown",
+      "language": "ell",
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 2,
+      "role": "unknown",
+      "language": null,
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "pairs",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f5_mov.mov"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "anullsrc=r=48000:cl=stereo,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];anullsrc=r=48000:cl=stereo,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];anullsrc=r=48000:cl=stereo,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];anullsrc=r=48000:cl=stereo,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "mono8": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f5_mov.mov",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 2",
+      "role": "unknown",
+      "language": "ell",
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     },
+     {
+      "label": "audio 3",
+      "role": "unknown",
+      "language": null,
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     }
+    ],
+    "subtitles": [
+     {
+      "label": "subtitle 1",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 0,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [
+       "default"
+      ],
+      "charset": null,
+      "master_stream": 0
+     },
+     {
+      "label": "subtitle 2",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 1,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 1
+     },
+     {
+      "label": "subtitle 3",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 2,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 2
+     },
+     {
+      "label": "subtitle 4",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 3,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 3
+     }
+    ],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.5,
+      "status": "likely",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 1,
+      "role": "unknown",
+      "language": "ell",
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 2,
+      "role": "unknown",
+      "language": null,
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f5_mov.mov"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "mono8_fill": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "fill_missing": true,
+    "accept_proposals": true
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f5_mov.mov",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": true,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English · original",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "words",
+       "program_info_language": "eng",
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "proposal accepted"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 2",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 3",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original (INT)"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 4",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema KIDS",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 2",
+      "role": "unknown",
+      "language": "ell",
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     },
+     {
+      "label": "audio 3",
+      "role": "unknown",
+      "language": null,
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     }
+    ],
+    "subtitles": [
+     {
+      "label": "subtitle 1",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 0,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [
+       "default"
+      ],
+      "charset": null,
+      "master_stream": 0
+     },
+     {
+      "label": "subtitle 2",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 1,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 1
+     },
+     {
+      "label": "subtitle 3",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 2,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 2
+     },
+     {
+      "label": "subtitle 4",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 3,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 3
+     }
+    ],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.5,
+      "status": "likely",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 1,
+      "role": "unknown",
+      "language": "ell",
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 2,
+      "role": "unknown",
+      "language": null,
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": {
+       "name": "Cinema EN",
+       "program_info": "English · original",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema INT",
+       "program_info_1_3": "Original version",
+       "code": "EN",
+       "role_code": "",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "program_info_from": "words",
+       "program_info_language": "eng",
+       "festival_program_info": "Αγγλικά · πρωτότυπο"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "proposal accepted"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 2",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema EL",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 3",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema AD",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)",
+       "-FillMissing: this broadcast carries the original"
+      ],
+      "broadcast": {
+       "name": "Cinema EN 4",
+       "program_info": "English · original (no own version)",
+       "el": "Πρωτότυπη εκδοχή",
+       "name_1_3": "Cinema KIDS",
+       "program_info_1_3": "Original version (no own version)",
+       "code": "EN",
+       "language": "eng",
+       "language_tag": "en",
+       "endonym": "English",
+       "script": "latn",
+       "role_code": "",
+       "program_info_from": "filled",
+       "program_info_language": "eng",
+       "festival_program_info": "Αγγλικά (χωρίς δική της)"
+      },
+      "use": {
+       "input": 0,
+       "stream": 0,
+       "how": "filled from INT"
+      },
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": "filled",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f5_mov.mov"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": {
+     "lavfi_complex": "[aid1]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[i0_0_2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[i0_0_3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+     "audio_files": [],
+     "audio_channels": "7.1",
+     "usb_layout": "mono8",
+     "gains": false,
+     "about": "mpv --lavfi-complex: [aidN] = mpv's audio track N (the film's tracks, then the audio_files loaded with --audio-files in order), [ao] = the 7.1 output for the hub (mono8). The same version_chain as prepare_film's mono8 master, gains to the film's level (none when not measured), without the master's dither."
+    }
+   },
+   "graphs": {
+    "live": "[aid1]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[i0_0_2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[i0_0_3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];anullsrc=r=48000:cl=mono,channelmap=map=0-BL:channel_layout=BL[a4];anullsrc=r=48000:cl=mono,channelmap=map=0-BR:channel_layout=BR[a5];anullsrc=r=48000:cl=mono,channelmap=map=0-SL:channel_layout=SL[a6];anullsrc=r=48000:cl=mono,channelmap=map=0-SR:channel_layout=SR[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amerge=inputs=8[ao]",
+    "master": "[0:a:0]asplit=4[i0_0_0][i0_0_1][i0_0_2][i0_0_3];[i0_0_0]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FL:channel_layout=FL[a0];[i0_0_1]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FR:channel_layout=FR[a1];[i0_0_2]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-FC:channel_layout=FC[a2];[i0_0_3]aformat=sample_fmts=fltp:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,aresample=48000,channelmap=map=0-LFE:channel_layout=LFE[a3];[a0][a1][a2][a3]amerge=inputs=4,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=c0|c1=c1|c2=c2|c3=c3|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": "[0:a:0]aformat=sample_fmts=fltp:channel_layouts=stereo,asplit[m0][d0];[m0]pan=mono|c0=0.5*c0+0.5*c1,ebur128@v1=peak=true:framelog=verbose,aresample=48000[mv1];[d0]pan=mono|c0=0.5*c0-0.5*c1,ebur128@s1=framelog=verbose,aresample=48000[ms1];[mv1][ms1]amix=inputs=2:duration=longest:normalize=0[o]"
+   }
+  },
+  "mono8_eng": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "hall": "eng"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f5_mov.mov",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EN",
+      "usb": [
+       2
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in English: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: the film is in English: the original again, for the hall's language): confirm with -El 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (2 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (2 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (2 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (2 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 2",
+      "role": "unknown",
+      "language": "ell",
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     },
+     {
+      "label": "audio 3",
+      "role": "unknown",
+      "language": null,
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     }
+    ],
+    "subtitles": [
+     {
+      "label": "subtitle 1",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 0,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [
+       "default"
+      ],
+      "charset": null,
+      "master_stream": 0
+     },
+     {
+      "label": "subtitle 2",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 1,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 1
+     },
+     {
+      "label": "subtitle 3",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 2,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 2
+     },
+     {
+      "label": "subtitle 4",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 3,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 3
+     }
+    ],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.5,
+      "status": "likely",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 1,
+      "role": "unknown",
+      "language": "ell",
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 2,
+      "role": "unknown",
+      "language": null,
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "eng",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EN",
+      "usb": [
+       2
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "the film is in English: the original again, for the hall's language"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: the film is in English: the original again, for the hall's language): confirm with -El 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": "hall",
+      "same_as": 1,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (2 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (2 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (2 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (2 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f5_mov.mov"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "pairs_fill_master": {
+   "args": {
+    "channels": 8,
+    "fill_missing": true,
+    "master": "m.mkv"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f5_mov.mov",
+    "master": "m.mkv",
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 2",
+      "role": "unknown",
+      "language": "ell",
+      "reason": "its role is not known: place it with -Kids <stream> if it is a version"
+     },
+     {
+      "label": "audio 3",
+      "role": "unknown",
+      "language": null,
+      "reason": "its role is not known: place it with -Kids <stream> if it is a version"
+     }
+    ],
+    "subtitles": [
+     {
+      "label": "subtitle 1",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 0,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [
+       "default"
+      ],
+      "charset": null,
+      "master_stream": 0
+     },
+     {
+      "label": "subtitle 2",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 1,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 1
+     },
+     {
+      "label": "subtitle 3",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 2,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 2
+     },
+     {
+      "label": "subtitle 4",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 3,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 3
+     }
+    ],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.5,
+      "status": "likely",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 1,
+      "role": "unknown",
+      "language": "ell",
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 2,
+      "role": "unknown",
+      "language": null,
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "pairs",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1,
+       2
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       3,
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       5,
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       7,
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f5_mov.mov"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": "anullsrc=r=48000:cl=stereo,channelmap=map=0-FL|1-FR:channel_layout=FL+FR[a0];anullsrc=r=48000:cl=stereo,channelmap=map=0-FC|1-LFE:channel_layout=FC+LFE[a1];anullsrc=r=48000:cl=stereo,channelmap=map=0-BL|1-BR:channel_layout=BL+BR[a2];anullsrc=r=48000:cl=stereo,channelmap=map=0-SL|1-SR:channel_layout=SL+SR[a3];[a0][a1][a2][a3]amerge=inputs=4,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "mono8_venue": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "fill_missing": true,
+    "venue": "Σινεμά Αιγαίου",
+    "festival": "eng"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f5_mov.mov",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 2",
+      "role": "unknown",
+      "language": "ell",
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     },
+     {
+      "label": "audio 3",
+      "role": "unknown",
+      "language": null,
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     }
+    ],
+    "subtitles": [
+     {
+      "label": "subtitle 1",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 0,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [
+       "default"
+      ],
+      "charset": null,
+      "master_stream": 0
+     },
+     {
+      "label": "subtitle 2",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 1,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 1
+     },
+     {
+      "label": "subtitle 3",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 2,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 2
+     },
+     {
+      "label": "subtitle 4",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 3,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 3
+     }
+    ],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.5,
+      "status": "likely",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 1,
+      "role": "unknown",
+      "language": "ell",
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 2,
+      "role": "unknown",
+      "language": null,
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": null,
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f5_mov.mov"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [
+     "the venue 'Σινεμά Αιγαίου' is written 'Sinema Aigaiou' in the Broadcast Names (Latin letters only)"
+    ],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Sinema Aigaiou",
+     "venue_given": "Σινεμά Αιγαίου",
+     "festival_language": "eng",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "mono8_long_venue": {
+   "args": {
+    "channels": 8,
+    "layout": "mono8",
+    "venue": "International Film Festival of the Aegean Islands",
+    "festival": "spa"
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f5_mov.mov",
+    "master": null,
+    "channels": 8,
+    "layout": "7.1",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 2",
+      "role": "unknown",
+      "language": "ell",
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     },
+     {
+      "label": "audio 3",
+      "role": "unknown",
+      "language": null,
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     }
+    ],
+    "subtitles": [
+     {
+      "label": "subtitle 1",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 0,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [
+       "default"
+      ],
+      "charset": null,
+      "master_stream": 0
+     },
+     {
+      "label": "subtitle 2",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 1,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 1
+     },
+     {
+      "label": "subtitle 3",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 2,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 2
+     },
+     {
+      "label": "subtitle 4",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 3,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 3
+     }
+    ],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.5,
+      "status": "likely",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 1,
+      "role": "unknown",
+      "language": "ell",
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 2,
+      "role": "unknown",
+      "language": null,
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono8",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f5_mov.mov"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "International Film Festival of the Aegean Islands",
+     "venue_given": "International Film Festival of the Aegean Islands",
+     "festival_language": "spa",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+FC+LFE+BL+BR+SL+SR|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  },
+  "mono16": {
+   "args": {
+    "channels": 16
+   },
+   "plan": {
+    "schema": "inclusia.film-tracks/1",
+    "rules": "1.4 (2026-10-06)",
+    "source": "f5_mov.mov",
+    "master": null,
+    "channels": 16,
+    "layout": "FL+FR+FC+LFE+BL+BR+FLC+FRC+BC+SL+SR+TC+TFL+TFC+TFR+TBL",
+    "ok": false,
+    "slots": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 5,
+      "slot": "V5",
+      "usb": [
+       5
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V5 (no more versions in the film for this broadcast (1 placed)): give -Set V5 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 6,
+      "slot": "V6",
+      "usb": [
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V6 (no more versions in the film for this broadcast (1 placed)): give -Set V6 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 6,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 7,
+      "slot": "V7",
+      "usb": [
+       7
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V7 (no more versions in the film for this broadcast (1 placed)): give -Set V7 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 8,
+      "slot": "V8",
+      "usb": [
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V8 (no more versions in the film for this broadcast (1 placed)): give -Set V8 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 8,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "unplaced": [
+     {
+      "label": "audio 2",
+      "role": "unknown",
+      "language": "ell",
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     },
+     {
+      "label": "audio 3",
+      "role": "unknown",
+      "language": null,
+      "reason": "its role is not known: place it with -Set V5=0:<stream> if it is a version"
+     }
+    ],
+    "subtitles": [
+     {
+      "label": "subtitle 1",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 0,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [
+       "default"
+      ],
+      "charset": null,
+      "master_stream": 0
+     },
+     {
+      "label": "subtitle 2",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 1,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 1
+     },
+     {
+      "label": "subtitle 3",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 2,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "ell",
+      "title": "Ελληνικά",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 2
+     },
+     {
+      "label": "subtitle 4",
+      "source": "embedded",
+      "file": "f5_mov.mov",
+      "stream": 3,
+      "codec": "mov_text",
+      "action": "srt",
+      "language": "eng",
+      "title": "English",
+      "kind": "full",
+      "status": "likely",
+      "flags": [],
+      "charset": null,
+      "master_stream": 3
+     }
+    ],
+    "problems": [],
+    "conflicts": [],
+    "audio": [
+     {
+      "label": "audio 1",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 0,
+      "role": "original",
+      "language": "eng",
+      "confidence": 0.5,
+      "status": "likely",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 2",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 1,
+      "role": "unknown",
+      "language": "ell",
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     },
+     {
+      "label": "audio 3",
+      "file": "f5_mov.mov",
+      "input": 0,
+      "stream": 2,
+      "role": "unknown",
+      "language": null,
+      "confidence": 0.0,
+      "status": "unknown",
+      "title": null,
+      "stem": false,
+      "channel": null,
+      "pick": null,
+      "language_variant": null
+     }
+    ],
+    "usb_layout": "mono16",
+    "hall_language": "ell",
+    "priority": [
+     "original",
+     "hall",
+     "ad",
+     "access",
+     "other",
+     "commentary"
+    ],
+    "versions": [
+     {
+      "n": 1,
+      "slot": "INT",
+      "usb": [
+       1
+      ],
+      "status": "proposal",
+      "track": {
+       "label": "audio 1",
+       "file": "f5_mov.mov",
+       "input": 0,
+       "stream": 0,
+       "role": "original",
+       "language": "eng",
+       "confidence": 0.5,
+       "status": "likely",
+       "title": null,
+       "stem": false,
+       "channel": null,
+       "pick": null,
+       "language_variant": null
+      },
+      "stem_over": null,
+      "reasons": [
+       "flag default (the track players start with)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "audio 1 is only probably original (0.50: flag default (the track players start with)): confirm with -Int 0, or -AcceptProposals",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 1,
+      "priority": "original",
+      "same_as": null,
+      "source": {
+       "input": 0,
+       "stream": 0,
+       "channel": null,
+       "pick": null,
+       "channels": 2,
+       "aid": 1
+      },
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 2,
+      "slot": "EL",
+      "usb": [
+       2
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for EL (no more versions in the film for this broadcast (1 placed)): give -El <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 2,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 3,
+      "slot": "AD",
+      "usb": [
+       3
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for AD (no more versions in the film for this broadcast (1 placed)): give -Ad <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 3,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 4,
+      "slot": "KIDS",
+      "usb": [
+       4
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for KIDS (no more versions in the film for this broadcast (1 placed)): give -Kids <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 4,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 5,
+      "slot": "V5",
+      "usb": [
+       5
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V5 (no more versions in the film for this broadcast (1 placed)): give -Set V5 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 5,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 6,
+      "slot": "V6",
+      "usb": [
+       6
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V6 (no more versions in the film for this broadcast (1 placed)): give -Set V6 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 6,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 7,
+      "slot": "V7",
+      "usb": [
+       7
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V7 (no more versions in the film for this broadcast (1 placed)): give -Set V7 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 7,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     },
+     {
+      "n": 8,
+      "slot": "V8",
+      "usb": [
+       8
+      ],
+      "status": "missing",
+      "track": null,
+      "stem_over": null,
+      "reasons": [
+       "no more versions in the film for this broadcast (1 placed)"
+      ],
+      "broadcast": null,
+      "use": null,
+      "refusal": "no track for V8 (no more versions in the film for this broadcast (1 placed)): give -Set V8 <stream>, or -FillMissing to put the original there",
+      "auracast": true,
+      "phone": null,
+      "usb_channel": 8,
+      "priority": null,
+      "same_as": null,
+      "source": null,
+      "bed": null,
+      "compress": false,
+      "downmix": null,
+      "loudness": null,
+      "gain_db": null,
+      "gain_applied": false
+     }
+    ],
+    "inputs": [
+     "f5_mov.mov"
+    ],
+    "cinema": [],
+    "loudness": {
+     "target_lufs": -23.0,
+     "true_peak_dbtp": -2.0,
+     "film_lufs": null,
+     "reference": "original",
+     "measured": false
+    },
+    "warnings": [],
+    "naming": {
+     "rules": "1.4",
+     "venue": "Cinema",
+     "venue_given": "Cinema",
+     "festival_language": "ell",
+     "template": "{venue} {CODE}[ {ROLE}]"
+    },
+    "live": null
+   },
+   "graphs": {
+    "live": null,
+    "master": ";anull,pan=FL+FR+FC+LFE+BL+BR+FLC+FRC+BC+SL+SR+TC+TFL+TFC+TFR+TBL|c0=0*c0|c1=0*c0|c2=0*c0|c3=0*c0|c4=0*c0|c5=0*c0|c6=0*c0|c7=0*c0|c8=0*c0|c9=0*c0|c10=0*c0|c11=0*c0|c12=0*c0|c13=0*c0|c14=0*c0|c15=0*c0,asetnsamples=n=1024:p=0,aresample=48000:osf=s32[a]",
+    "measure": null
+   }
+  }
+ },
+ "reports": {
+  "el": {
+   "exit": 1,
+   "lines": [
+    "EcoFrames Inclusia: έλεγχος αρχείου ταινίας",
+    "Προδιαγραφές παράδοσης ταινίας v1.2",
+    "f5_mov.mov",
+    "",
+    "1. ΑΡΧΕΙΟ",
+    "  X MOV: παρακαλούμε όχι· χάνονται ονόματα, σημάνσεις και οι γλώσσες μετά το πρώτο κομμάτι. Στείλτε MKV",
+    "    μέγεθος 2.5 MB (εικόνα 144 kB, ήχος 3 κομμάτια 2.3 MB, υπότιτλοι 312 B)",
+    "  ! Όνομα αρχείου: προτείνεται Τίτλος_Έτος.mkv",
+    "",
+    "2. ΚΟΜΜΑΤΙΑ ΗΧΟΥ (ΕΝΟΤΗΤΕΣ 3-5)",
+    "  ? audio 1: Πρωτότυπη εκδοχή, γλώσσα eng, 2 ch, 48000 Hz, \"\" [default]",
+    "        μέγεθος 768 kB (pcm_s16le, 1536 kbit/s)",
+    "      > θα παίζει στο ORIG (Auracast και κινητά)",
+    "      ? αναγνωρίστηκε μόνο από: flag default (the track players start with)",
+    "      ? γλώσσα eng: σε MOV σημαίνει και «χωρίς γλώσσα» (κωδικός 0 του QuickTime)· επιβεβαιώστε τη στο φύλλο κομματιών",
+    "  X audio 2: Άγνωστο, γλώσσα ell, 2 ch, 48000 Hz, \"\" [-]",
+    "        μέγεθος 768 kB (pcm_s16le, 1536 kbit/s)",
+    "      > δεν μπαίνει στις εκδοχές του Inclusia Hub (its role is not known: place it with -Set V5=0:<stream> if it is a version)",
+    "        δεν ξέρουμε τι είναι: βάλτε γλώσσα, όνομα και σήμανση (ενότητα 4)",
+    "  X audio 3: Άγνωστο, γλώσσα ?, 2 ch, 48000 Hz, \"\" [-]",
+    "        μέγεθος 768 kB (pcm_s16le, 1536 kbit/s)",
+    "      > δεν μπαίνει στις εκδοχές του Inclusia Hub (its role is not known: place it with -Set V5=0:<stream> if it is a version)",
+    "        δεν ξέρουμε τι είναι: βάλτε γλώσσα, όνομα και σήμανση (ενότητα 4)",
+    "  ! σε MOV τα ελληνικά σημαίνονται gre (το ell χάνεται)",
+    "",
+    "3. ΤΙ ΘΑ ΚΑΝΟΥΜΕ ΜΕ ΤΟΝ ΗΧΟ",
+    "  ? 1. ORIG, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1)",
+    "  ! 2. EL: λείπει (no more versions in the film for this broadcast (1 placed))",
+    "  ! 3. AD: λείπει (no more versions in the film for this broadcast (1 placed))",
+    "  ! 4. KIDS: λείπει (no more versions in the film for this broadcast (1 placed))",
+    "  > το αρχείο παίζει όπως είναι: κάθε εκδοχή στο δικό της κομμάτι και κωδικοποίηση· αν χρειαστεί διόρθωση (σημάνσεις, σειρά, ονόματα), επανασυσκευασία χωρίς επανακωδικοποίηση (ίδιο μέγεθος)",
+    "    δεν παραδόθηκε: Ακουστική περιγραφή (προαιρετικό, ενότητα 3)",
+    "    δεν παραδόθηκε: Για βαρήκοους (καθαρός διάλογος) (προαιρετικό, ενότητα 3)",
+    "    δεν παραδόθηκε: Παιδική εκδοχή (προαιρετικό, ενότητα 3)",
+    "    δεν παραδόθηκε: Εύληπτη εκδοχή (προαιρετικό, ενότητα 3)",
+    "",
+    "4. ΥΠΟΤΙΤΛΟΙ (ΕΝΟΤΗΤΑ 6)",
+    "  ? subtitle 1 (ενσωματωμένοι, mov_text): ell, πλήρεις, \"\" [default]",
+    "      ! 2 από 2 υπότιτλους: πάνω από 17 χαρακτήρες/δευτ.",
+    "      ! 2 από 2 υπότιτλους: κάτω από 1 δευτ.",
+    "  ? subtitle 2 (ενσωματωμένοι, mov_text): eng, πλήρεις, \"\" [-]",
+    "      ? γλώσσα eng: σε MOV σημαίνει και «χωρίς γλώσσα» (κωδικός 0 του QuickTime)· επιβεβαιώστε τη στο φύλλο κομματιών",
+    "      ! 2 από 2 υπότιτλους: πάνω από 17 χαρακτήρες/δευτ.",
+    "      ! 2 από 2 υπότιτλους: κάτω από 1 δευτ.",
+    "  ? subtitle 3 (ενσωματωμένοι, mov_text): ell, πλήρεις, \"\" [-]",
+    "      ! 2 από 2 υπότιτλους: πάνω από 17 χαρακτήρες/δευτ.",
+    "      ! 2 από 2 υπότιτλους: κάτω από 1 δευτ.",
+    "  ? subtitle 4 (ενσωματωμένοι, mov_text): eng, πλήρεις, \"\" [-]",
+    "      ? γλώσσα eng: σε MOV σημαίνει και «χωρίς γλώσσα» (κωδικός 0 του QuickTime)· επιβεβαιώστε τη στο φύλλο κομματιών",
+    "      ! 2 από 2 υπότιτλους: πάνω από 17 χαρακτήρες/δευτ.",
+    "      ! 2 από 2 υπότιτλους: κάτω από 1 δευτ.",
+    "",
+    "ΑΠΟΤΕΛΕΣΜΑ",
+    "  X ΧΡΕΙΑΖΕΤΑΙ ΔΙΟΡΘΩΣΗ (X: 3, !: 13)",
+    "v = εντάξει, ? = μάλλον (επιβεβαιώστε), ! = παρατήρηση, X = διορθώστε, > = τι θα κάνουμε",
+    "Ερωτήσεις: info@ecoframes.gr"
+   ]
+  },
+  "en": {
+   "exit": 1,
+   "lines": [
+    "EcoFrames Inclusia: film file check",
+    "Film delivery specification v1.2",
+    "f5_mov.mov",
+    "",
+    "1. FILE",
+    "  X MOV: please avoid; names, flags and the languages after the first track are lost. Please send MKV",
+    "    size 2.5 MB (video 144 kB, audio 3 tracks 2.3 MB, subtitles 312 B)",
+    "  ! File name: Title_Year.mkv is recommended",
+    "",
+    "2. AUDIO TRACKS (SECTIONS 3-5)",
+    "  ? audio 1: Original version, language eng, 2 ch, 48000 Hz, \"\" [default]",
+    "        size 768 kB (pcm_s16le, 1536 kbit/s)",
+    "      > will play on ORIG (Auracast and phones)",
+    "      ? recognised only from: flag default (the track players start with)",
+    "      ? language eng: in MOV it also means \"no language\" (QuickTime's code 0); please confirm it in the track sheet",
+    "  X audio 2: Unknown, language ell, 2 ch, 48000 Hz, \"\" [-]",
+    "        size 768 kB (pcm_s16le, 1536 kbit/s)",
+    "      > not one of the Inclusia Hub's versions (its role is not known: place it with -Set V5=0:<stream> if it is a version)",
+    "        we cannot tell what it is: please set its language, name and flag (section 4)",
+    "  X audio 3: Unknown, language ?, 2 ch, 48000 Hz, \"\" [-]",
+    "        size 768 kB (pcm_s16le, 1536 kbit/s)",
+    "      > not one of the Inclusia Hub's versions (its role is not known: place it with -Set V5=0:<stream> if it is a version)",
+    "        we cannot tell what it is: please set its language, name and flag (section 4)",
+    "  ! in MOV, Greek must be tagged gre (ell is lost)",
+    "",
+    "3. WHAT WE WILL DO WITH THE SOUND",
+    "  ? 1. ORIG, Auracast and phones: Original version (audio 1)",
+    "  ! 2. EL: missing (no more versions in the film for this broadcast (1 placed))",
+    "  ! 3. AD: missing (no more versions in the film for this broadcast (1 placed))",
+    "  ! 4. KIDS: missing (no more versions in the film for this broadcast (1 placed))",
+    "  > the file plays as it is: every version in its own track and codec; if it needs fixing (flags, order, names), a remux by stream copy, nothing coded again (the same size)",
+    "    not delivered: Audio description (optional, section 3)",
+    "    not delivered: Hard of hearing (clear dialogue) (optional, section 3)",
+    "    not delivered: Kids version (optional, section 3)",
+    "    not delivered: Easy to understand (optional, section 3)",
+    "",
+    "4. SUBTITLES (SECTION 6)",
+    "  ? subtitle 1 (embedded, mov_text): ell, full, \"\" [default]",
+    "      ! 2 of 2 subtitles: over 17 characters per second",
+    "      ! 2 of 2 subtitles: under 1 s",
+    "  ? subtitle 2 (embedded, mov_text): eng, full, \"\" [-]",
+    "      ? language eng: in MOV it also means \"no language\" (QuickTime's code 0); please confirm it in the track sheet",
+    "      ! 2 of 2 subtitles: over 17 characters per second",
+    "      ! 2 of 2 subtitles: under 1 s",
+    "  ? subtitle 3 (embedded, mov_text): ell, full, \"\" [-]",
+    "      ! 2 of 2 subtitles: over 17 characters per second",
+    "      ! 2 of 2 subtitles: under 1 s",
+    "  ? subtitle 4 (embedded, mov_text): eng, full, \"\" [-]",
+    "      ? language eng: in MOV it also means \"no language\" (QuickTime's code 0); please confirm it in the track sheet",
+    "      ! 2 of 2 subtitles: over 17 characters per second",
+    "      ! 2 of 2 subtitles: under 1 s",
+    "",
+    "RESULT",
+    "  X NEEDS FIXING (X: 3, !: 13)",
+    "v = fine, ? = probably (please confirm), ! = remark, X = please fix, > = what we will do",
+    "Questions: info@ecoframes.gr"
+   ]
+  },
+  "both": {
+   "exit": 1,
+   "lines": [
+    "EcoFrames Inclusia: έλεγχος αρχείου ταινίας / EcoFrames Inclusia: film file check",
+    "Προδιαγραφές παράδοσης ταινίας v1.2 / Film delivery specification v1.2",
+    "f5_mov.mov",
+    "",
+    "1. ΑΡΧΕΙΟ / 1. FILE",
+    "  X MOV: παρακαλούμε όχι· χάνονται ονόματα, σημάνσεις και οι γλώσσες μετά το πρώτο κομμάτι. Στείλτε MKV / MOV: please avoid; names, flags and the languages after the first track are lost. Please send MKV",
+    "    μέγεθος 2.5 MB (εικόνα 144 kB, ήχος 3 κομμάτια 2.3 MB, υπότιτλοι 312 B) / size 2.5 MB (video 144 kB, audio 3 tracks 2.3 MB, subtitles 312 B)",
+    "  ! Όνομα αρχείου: προτείνεται Τίτλος_Έτος.mkv / File name: Title_Year.mkv is recommended",
+    "",
+    "2. ΚΟΜΜΑΤΙΑ ΗΧΟΥ (ΕΝΟΤΗΤΕΣ 3-5) / 2. AUDIO TRACKS (SECTIONS 3-5)",
+    "  ? audio 1: Πρωτότυπη εκδοχή / Original version, γλώσσα / language eng, 2 ch, 48000 Hz, \"\" [default]",
+    "        μέγεθος 768 kB (pcm_s16le, 1536 kbit/s) / size 768 kB (pcm_s16le, 1536 kbit/s)",
+    "      > θα παίζει στο ORIG (Auracast και κινητά) / will play on ORIG (Auracast and phones)",
+    "      ? αναγνωρίστηκε μόνο από: flag default (the track players start with) / recognised only from: flag default (the track players start with)",
+    "      ? γλώσσα eng: σε MOV σημαίνει και «χωρίς γλώσσα» (κωδικός 0 του QuickTime)· επιβεβαιώστε τη στο φύλλο κομματιών / language eng: in MOV it also means \"no language\" (QuickTime's code 0); please confirm it in the track sheet",
+    "  X audio 2: Άγνωστο / Unknown, γλώσσα / language ell, 2 ch, 48000 Hz, \"\" [-]",
+    "        μέγεθος 768 kB (pcm_s16le, 1536 kbit/s) / size 768 kB (pcm_s16le, 1536 kbit/s)",
+    "      > δεν μπαίνει στις εκδοχές του Inclusia Hub (its role is not known: place it with -Set V5=0:<stream> if it is a version) / not one of the Inclusia Hub's versions (its role is not known: place it with -Set V5=0:<stream> if it is a version)",
+    "        δεν ξέρουμε τι είναι: βάλτε γλώσσα, όνομα και σήμανση (ενότητα 4) / we cannot tell what it is: please set its language, name and flag (section 4)",
+    "  X audio 3: Άγνωστο / Unknown, γλώσσα / language ?, 2 ch, 48000 Hz, \"\" [-]",
+    "        μέγεθος 768 kB (pcm_s16le, 1536 kbit/s) / size 768 kB (pcm_s16le, 1536 kbit/s)",
+    "      > δεν μπαίνει στις εκδοχές του Inclusia Hub (its role is not known: place it with -Set V5=0:<stream> if it is a version) / not one of the Inclusia Hub's versions (its role is not known: place it with -Set V5=0:<stream> if it is a version)",
+    "        δεν ξέρουμε τι είναι: βάλτε γλώσσα, όνομα και σήμανση (ενότητα 4) / we cannot tell what it is: please set its language, name and flag (section 4)",
+    "  ! σε MOV τα ελληνικά σημαίνονται gre (το ell χάνεται) / in MOV, Greek must be tagged gre (ell is lost)",
+    "",
+    "3. ΤΙ ΘΑ ΚΑΝΟΥΜΕ ΜΕ ΤΟΝ ΗΧΟ / 3. WHAT WE WILL DO WITH THE SOUND",
+    "  ? 1. ORIG, Auracast και κινητά: Πρωτότυπη εκδοχή (audio 1) / 1. ORIG, Auracast and phones: Original version (audio 1)",
+    "  ! 2. EL: λείπει (no more versions in the film for this broadcast (1 placed)) / 2. EL: missing (no more versions in the film for this broadcast (1 placed))",
+    "  ! 3. AD: λείπει (no more versions in the film for this broadcast (1 placed)) / 3. AD: missing (no more versions in the film for this broadcast (1 placed))",
+    "  ! 4. KIDS: λείπει (no more versions in the film for this broadcast (1 placed)) / 4. KIDS: missing (no more versions in the film for this broadcast (1 placed))",
+    "  > το αρχείο παίζει όπως είναι: κάθε εκδοχή στο δικό της κομμάτι και κωδικοποίηση· αν χρειαστεί διόρθωση (σημάνσεις, σειρά, ονόματα), επανασυσκευασία χωρίς επανακωδικοποίηση (ίδιο μέγεθος) / the file plays as it is: every version in its own track and codec; if it needs fixing (flags, order, names), a remux by stream copy, nothing coded again (the same size)",
+    "    δεν παραδόθηκε: Ακουστική περιγραφή (προαιρετικό, ενότητα 3) / not delivered: Audio description (optional, section 3)",
+    "    δεν παραδόθηκε: Για βαρήκοους (καθαρός διάλογος) (προαιρετικό, ενότητα 3) / not delivered: Hard of hearing (clear dialogue) (optional, section 3)",
+    "    δεν παραδόθηκε: Παιδική εκδοχή (προαιρετικό, ενότητα 3) / not delivered: Kids version (optional, section 3)",
+    "    δεν παραδόθηκε: Εύληπτη εκδοχή (προαιρετικό, ενότητα 3) / not delivered: Easy to understand (optional, section 3)",
+    "",
+    "4. ΥΠΟΤΙΤΛΟΙ (ΕΝΟΤΗΤΑ 6) / 4. SUBTITLES (SECTION 6)",
+    "  ? subtitle 1 (ενσωματωμένοι / embedded, mov_text): ell, πλήρεις / full, \"\" [default]",
+    "      ! 2 από 2 υπότιτλους: πάνω από 17 χαρακτήρες/δευτ. / 2 of 2 subtitles: over 17 characters per second",
+    "      ! 2 από 2 υπότιτλους: κάτω από 1 δευτ. / 2 of 2 subtitles: under 1 s",
+    "  ? subtitle 2 (ενσωματωμένοι / embedded, mov_text): eng, πλήρεις / full, \"\" [-]",
+    "      ? γλώσσα eng: σε MOV σημαίνει και «χωρίς γλώσσα» (κωδικός 0 του QuickTime)· επιβεβαιώστε τη στο φύλλο κομματιών / language eng: in MOV it also means \"no language\" (QuickTime's code 0); please confirm it in the track sheet",
+    "      ! 2 από 2 υπότιτλους: πάνω από 17 χαρακτήρες/δευτ. / 2 of 2 subtitles: over 17 characters per second",
+    "      ! 2 από 2 υπότιτλους: κάτω από 1 δευτ. / 2 of 2 subtitles: under 1 s",
+    "  ? subtitle 3 (ενσωματωμένοι / embedded, mov_text): ell, πλήρεις / full, \"\" [-]",
+    "      ! 2 από 2 υπότιτλους: πάνω από 17 χαρακτήρες/δευτ. / 2 of 2 subtitles: over 17 characters per second",
+    "      ! 2 από 2 υπότιτλους: κάτω από 1 δευτ. / 2 of 2 subtitles: under 1 s",
+    "  ? subtitle 4 (ενσωματωμένοι / embedded, mov_text): eng, πλήρεις / full, \"\" [-]",
+    "      ? γλώσσα eng: σε MOV σημαίνει και «χωρίς γλώσσα» (κωδικός 0 του QuickTime)· επιβεβαιώστε τη στο φύλλο κομματιών / language eng: in MOV it also means \"no language\" (QuickTime's code 0); please confirm it in the track sheet",
+    "      ! 2 από 2 υπότιτλους: πάνω από 17 χαρακτήρες/δευτ. / 2 of 2 subtitles: over 17 characters per second",
+    "      ! 2 από 2 υπότιτλους: κάτω από 1 δευτ. / 2 of 2 subtitles: under 1 s",
+    "",
+    "ΑΠΟΤΕΛΕΣΜΑ / RESULT",
+    "  X ΧΡΕΙΑΖΕΤΑΙ ΔΙΟΡΘΩΣΗ (X: 3, !: 13) / NEEDS FIXING (X: 3, !: 13)",
+    "v = εντάξει, ? = μάλλον (επιβεβαιώστε), ! = παρατήρηση, X = διορθώστε, > = τι θα κάνουμε / v = fine, ? = probably (please confirm), ! = remark, X = please fix, > = what we will do",
+    "Ερωτήσεις: info@ecoframes.gr / Questions: info@ecoframes.gr"
+   ]
+  }
+ },
+ "sizes": {
+  "bytes": 2456103,
+  "duration": 4.0,
+  "streams": [
+   {
+    "index": 0,
+    "type": "video",
+    "codec": "h264",
+    "channels": null,
+    "bytes": 143732,
+    "how": "bit rate"
+   },
+   {
+    "index": 1,
+    "type": "audio",
+    "codec": "pcm_s16le",
+    "channels": 2,
+    "bytes": 768000,
+    "how": "bit rate"
+   },
+   {
+    "index": 2,
+    "type": "audio",
+    "codec": "pcm_s16le",
+    "channels": 2,
+    "bytes": 768000,
+    "how": "bit rate"
+   },
+   {
+    "index": 3,
+    "type": "audio",
+    "codec": "pcm_s16le",
+    "channels": 2,
+    "bytes": 768000,
+    "how": "bit rate"
+   },
+   {
+    "index": 4,
+    "type": "subtitle",
+    "codec": "mov_text",
+    "channels": null,
+    "bytes": 95,
+    "how": "bit rate"
+   },
+   {
+    "index": 5,
+    "type": "subtitle",
+    "codec": "mov_text",
+    "channels": null,
+    "bytes": 50,
+    "how": "bit rate"
+   },
+   {
+    "index": 6,
+    "type": "subtitle",
+    "codec": "mov_text",
+    "channels": null,
+    "bytes": 106,
+    "how": "bit rate"
+   },
+   {
+    "index": 7,
+    "type": "subtitle",
+    "codec": "mov_text",
+    "channels": null,
+    "bytes": 61,
+    "how": "bit rate"
+   }
+  ]
+ }
+}

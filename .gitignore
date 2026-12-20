@@ -1,0 +1,10 @@
+# Flutter, Dart and tool output (each app folder has its own .gitignore too)
+build/
+.dart_tool/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store

@@ -1,0 +1,17 @@
+# 0.42.0 (our loaded gates of 2026-10-10): a test's own limit only stops a hang; the unit tests that
+# start a real process (ffmpeg, ffprobe, a socket) ran past 30 s while the mpv tests and a firmware build
+# shared the PC.
+timeout: 2x
+
+tags:
+  mpv:
+    # The real mpv on a loaded PC (P11k: our gate runs while other sessions build): each test
+    # polls mpv with generous bounds, so its own limit is generous too (30 s x 6).
+    timeout: 6x
+  laptop:
+    # P11v: the laptop encoder in real time (a fake mpv, the service, a loopback hub) on a loaded PC.
+    timeout: 6x
+  api_sim:
+    # 0.49.0 (P15, item 14b): training mode on the real api_sim (127.0.0.1 only; Python 3 starts it): optional,
+    # --exclude-tags api_sim skips it.
+    timeout: 3x

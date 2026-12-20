@@ -1,0 +1,144 @@
+{
+ "schema": "inclusia.dcp-info/1",
+ "folder": "D:\\dcp\\lone\\smpte_vf",
+ "standard": "SMPTE",
+ "package_standard": "SMPTE",
+ "volindex": true,
+ "pkls": 1,
+ "cpls": [
+  {
+   "id": "2bcb8e30-85ca-5456-9c3f-17e4f5501bb1",
+   "title": "Tiny_FTR_S_EL-XX_GR-K_51_2K_DI_20261007_EF_SMPTE_VF",
+   "kind": "feature"
+  }
+ ],
+ "cpl": {
+  "id": "2bcb8e30-85ca-5456-9c3f-17e4f5501bb1",
+  "title": "Tiny_FTR_S_EL-XX_GR-K_51_2K_DI_20261007_EF_SMPTE_VF",
+  "kind": "feature",
+  "annotation": "Tiny_FTR_S_EL-XX_GR-K_51_2K_DI_20261007_EF_SMPTE_VF",
+  "issuer": "EcoFrames",
+  "creator": "Inclusia test lab (mastered)",
+  "issue_date": "2026-10-07T12:00:00+03:00",
+  "isdcf": {
+   "name": "Tiny",
+   "content_type": "FTR",
+   "aspect": "scope",
+   "audio_language": "EL",
+   "subtitle_language": "XX",
+   "ccap": false,
+   "audio_type": "51",
+   "hi": false,
+   "vi": false,
+   "resolution": "2K",
+   "date": "20261007",
+   "standard": "SMPTE",
+   "package": "VF"
+  },
+  "full_title": "Tiny (Greek version)"
+ },
+ "edit_rate": "25",
+ "fps": 25.0,
+ "frames": 50,
+ "seconds": 2.0,
+ "picture": {
+  "stored": [
+   512,
+   214
+  ],
+  "active": [
+   512,
+   214
+  ],
+  "aspect": "2048 858",
+  "container": "scope",
+  "stereoscopic": false
+ },
+ "sound": {
+  "file": "D:\\dcp\\lone\\smpte_vf\\sound_el.mxf",
+  "entry": 0,
+  "duration": 50,
+  "edit_rate": "25",
+  "channels": 6,
+  "sample_rate": 48000,
+  "codec": "pcm_s24le",
+  "bits": "24",
+  "labels": [
+   "L",
+   "R",
+   "C",
+   "LFE",
+   "Ls",
+   "Rs"
+  ],
+  "labels_how": "mca",
+  "groups": [
+   {
+    "symbol": "sg51",
+    "name": "5.1",
+    "language": "el"
+   }
+  ]
+ },
+ "audio_language": {
+  "language": "ell",
+  "variant": null,
+  "how": "the sound's MCA label (el)"
+ },
+ "subtitles": [],
+ "reels": [
+  {
+   "n": 1,
+   "id": "ac5d64cf-58d3-5f33-bd73-1e37a9b58597",
+   "frames": 50,
+   "picture": {
+    "file": null,
+    "entry": 0,
+    "duration": 50,
+    "intrinsic": 50,
+    "edit_rate": "25"
+   },
+   "sound": {
+    "file": "D:\\dcp\\lone\\smpte_vf\\sound_el.mxf",
+    "entry": 0,
+    "duration": 50,
+    "edit_rate": "25",
+    "channels": 6,
+    "sample_rate": 48000,
+    "codec": "pcm_s24le",
+    "bits": "24",
+    "labels": [
+     "L",
+     "R",
+     "C",
+     "LFE",
+     "Ls",
+     "Rs"
+    ],
+    "labels_how": "mca",
+    "groups": [
+     {
+      "symbol": "sg51",
+      "name": "5.1",
+      "language": "el"
+     }
+    ]
+   },
+   "subtitle": null,
+   "captions": []
+  }
+ ],
+ "encrypted": false,
+ "version_file": true,
+ "ov_folders": [],
+ "missing": [
+  {
+   "kind": "picture",
+   "id": "c3b5d9e4-940d-53a5-bee4-f5bb320591e9"
+  }
+ ],
+ "missing_message": "This DCP is a version file (VF): 1 of its assets (picture) are in its original version (OV), which is not here. Copy the OV folder (probably named like Tiny_FTR_S_EL-XX_GR-K_51_2K_DI_20261007_EF_SMPTE_OV) next to this folder (the tool looks there), or give it with --ov <folder>.",
+ "white": "dci",
+ "white_why": "a mastered DCP (creator Inclusia test lab (mastered), Inclusia dcp_fixtures.py, EcoFrames): its white is taken as the DCI white and adapted to D65 (--white d65 for a DCP made from a Rec.709 master)",
+ "problems": []
+}
