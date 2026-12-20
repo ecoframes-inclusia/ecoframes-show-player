@@ -9,7 +9,7 @@ By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. It belongs
 - its boards and case: [inclusia-hub-hardware](https://github.com/ecoframes-inclusia/inclusia-hub-hardware);
 - the audience's smartphone app: [ecoframes-listen](https://github.com/ecoframes-inclusia/ecoframes-listen).
 
-> ## WARNING: project under development, version 0.57.8
+> ## WARNING: alpha version, under development (version 0.57.8)
 > - So far we have used the Show Player at festival screenings in Greece, on Windows laptops, with the Inclusia Hub
 >   prototype (ESP32 development boards). The Inclusia Hub boards are **release candidates (v1.0.0-rc.1), not yet
 >   delivered**. Their support is under development.

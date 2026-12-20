@@ -5,7 +5,7 @@ Write to **info@ecoframes.gr**, or use "Report a vulnerability" on GitHub. Say w
 repeat it. We aim to answer within 7 days. Please give us time to fix a problem before you publish it.
 
 ## Know this before a show
-The Show Player is under development and was made for a laptop at a venue, on a closed network.
+The Show Player is an alpha version, under development, made for a laptop at a venue on a closed network.
 
 - **Inclusia Hub's PIN:** changes the Show Player sends to the hub over the network need the hub's PIN. Nothing is
   encrypted: on the same network others can read what the laptop and the hub say to each other.
