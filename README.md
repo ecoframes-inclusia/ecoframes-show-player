@@ -1,3 +1,5 @@
+<p align="center"><img src="images/show-player-on-air.png" alt="A screen of the EcoFrames Show Player, the Show layout while a film plays, drawn with an invented show: on the left the day's playlist of five items, with the second, The River Remembers, playing; in the middle a large timecode 01:12:44:17 and the film's progress bar; on the right the Inclusia panel, all good, with 16 versions on air in 14 languages, each with a level meter and the number of smartphones listening; along the bottom the BLACKOUT, LIGHTS UP, Pause, Next, Holding picture and Stop the film buttons and the clock."></p>
+
 # EcoFrames Show Player
 
 **The Show Player Windows software plays the film at an accessible screening with the Inclusia Hub. The picture goes to the
@@ -28,6 +30,15 @@ By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. It belongs
 - **Runs on:** 64-bit Windows. Films play in [mpv](https://mpv.io), which the Show Player starts as a separate program.
 - **Languages:** the operator's screens in English and Greek.
 - **Open source:** MIT (see [Licences](#licences)).
+
+## Screens
+
+![Four more screens of the EcoFrames Show Player, each with a title and a short caption, drawn with an invented show. 1. Before the main film: a countdown of 0:12:57; the film starts by itself at 22:00 and the projector keeps the holding picture until then. 2. Sound and languages: a window that lists eight of the nine versions found in the film, from English original to German, each with its track, Auto, Mono or Stereo, and switches for headphones, smartphones and the speaker. 3. Setup: the playlist with a film in two parts and a 15-minute intermission, the source and programme previews, and the Inspector editing how part 2 starts. 4. High contrast: the Show layout in yellow and white on black while a film plays, with the controls for two subtitle files.](images/show-player-screens.png)
+
+*EcoFrames Show Player 0.57.8 (alpha). The picture at the top of this page shows the Show layout while a film plays: the
+day's playlist, the timecode and the Inclusia panel with 16 versions on air. All pictures on this page are drawn by the
+app's own test program with an invented show and films and example numbers, with film icons or colour bars in place of
+film pictures; they are not photographs. The operator's screens are also in Greek.*
 
 ## What the Show Player Does
 
