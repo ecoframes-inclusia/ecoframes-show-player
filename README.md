@@ -1,18 +1,19 @@
 # EcoFrames Show Player
 
-**The laptop app that plays the film at an accessible screening with the Inclusia Hub. The picture goes to the
+**The Show Player Windows software plays the film at an accessible screening with the Inclusia Hub. The picture goes to the
 projector, and up to 16 sound versions of the film go over USB to the hub. The hub sends them to Auracast™-ready earbuds
 and hearing aids and to the audience's smartphones. The film plays once, and every person hears the version they need.**
 
 By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. It belongs to the Inclusia Hub project:
 - the hub's firmware: [inclusia-hub-firmware](https://github.com/ecoframes-inclusia/inclusia-hub-firmware);
 - its boards and case: [inclusia-hub-hardware](https://github.com/ecoframes-inclusia/inclusia-hub-hardware);
-- the audience's smartphone app: [ecoframes-listen](https://github.com/ecoframes-inclusia/ecoframes-listen).
+- the audience's smartphone app: the EcoFrames Listen Android app.
 
 > ## WARNING: alpha version, under development (version 0.57.8)
 > - So far we have used the Show Player at festival screenings in Greece, on Windows laptops, with the Inclusia Hub
->   prototype (ESP32 development boards). The Inclusia Hub boards are **release candidates (v1.0.0-rc.1), not yet
->   delivered**. Their support is under development.
+>   development prototype (Waveshare ESP32-P4-Module-DEV-KIT and Espressif ESP32-S31 boards). The Inclusia Hub boards
+>   are **release candidates** (v1.0.0-rc.1; the HALL Board and the P4 Card v1.0.0-rc.2, the Motherboard v1.0.0-rc.3),
+>   and their support is under development.
 > - The show file format, the settings and the interfaces can still change.
 > - It comes **without any warranty** (see the [licence](LICENSE)). Read [SECURITY.md](SECURITY.md) before a show.
 
@@ -22,7 +23,7 @@ By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. It belongs
   Inclusia Hub as a USB sound card: up to 16 channels at 24-bit, 48 kHz. The hub passes each version to a named
   broadcast for Auracast™-ready receivers and to a smartphone stream.
 - **For whom:** the festival's operator, at one laptop. The audience uses the hub's broadcasts and the
-  [EcoFrames Listen](https://github.com/ecoframes-inclusia/ecoframes-listen) app.
+  EcoFrames Listen Android app.
 - **Runs on:** 64-bit Windows. Films play in [mpv](https://mpv.io), which the Show Player starts as a separate program.
 - **Languages:** the operator's screens in English and Greek.
 - **Open source:** MIT (see [Licences](#licences)).
@@ -86,6 +87,17 @@ flutter build windows --release
 - **Announcements:** the recorded voice lines of our festival package are not in this repository. Record your own,
   then `app-player\tools\voice_assets.ps1` levels them and writes `app-player\assets\voice\voice.json`. Without them
   the Show Player works, and only the recorded announcements are missing.
+
+## Authors
+
+| Role | Who |
+|---|---|
+| Authors (creator) | Inclusia Hub design team (AI-assisted, see the statement below) |
+| Reviewers | Sophia Papachristou, independent review (AI-assisted, see the statement below) |
+| Approved by | Kyriakos Liarakos (project owner) |
+| Legal owner | EcoFrames non-profit organisation (Greece) |
+
+**Statement on AI assistance.** The design, testing, analysis and documentation of the Inclusia Hub were carried out with the help of generative AI models (Anthropic Claude; Google Gemini for some reviews), working as design, test, review and documentation assistants under the direction of Kyriakos Liarakos, who decided every design choice and takes responsibility for the content. This document was compiled with AI assistance from the project's own records. Bench measurements were made on the Inclusia Hub development prototype; each record says how.
 
 ## Licences
 

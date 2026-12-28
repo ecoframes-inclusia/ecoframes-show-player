@@ -3,11 +3,11 @@ message: "If you use this software, please cite it as below."
 title: "EcoFrames Show Player: the film player of the Inclusia Hub for accessible film screenings"
 type: software
 authors:
-  - name: "EcoFrames non-profit organisation"
+  - name: "Inclusia Hub design team"
 version: "0.57.8"
 license: MIT
-repository-code: "https://github.com/ecoframes-inclusia/inclusia-show-player"
-abstract: "A Windows laptop app that plays a film for an accessible screening and sends up to 16 sound versions of it over USB to the Inclusia Hub, which passes them on to Auracast-ready earbuds and hearing aids and to the audience's smartphones. Alpha version, under development."
+repository-code: "https://github.com/ecoframes-inclusia/ecoframes-show-player"
+abstract: "Windows software that plays a film for an accessible screening and sends up to 16 sound versions of it over USB to the Inclusia Hub, which passes them on to Auracast-ready earbuds and hearing aids and to the audience's smartphones. Alpha version, under development. Authors (creator): Inclusia Hub design team (AI-assisted). Reviewers: Sophia Papachristou, independent review (AI-assisted). Approved by Kyriakos Liarakos (project owner). Legal owner: EcoFrames non-profit organisation (Greece)."
 keywords:
   - accessibility
   - audio description

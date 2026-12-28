@@ -46,7 +46,7 @@ update its entry.
 | `mcast` | Restarts the smartphone streams (Wi-Fi multicast); smartphones re-join. Today the hub applies `[multicast]` only when it starts (`hub_ctl.h`, `hub_ctl_reload_profile`), until p4-mcast's live reload lands. |
 | `build` | Says which USB card (firmware build) the file was written for. A hub refuses a profile for the other card, so the value never changes on a running hub (`input_channels`, see [The USB card](#the-usb-card)). |
 | `card` | Routes for the other USB card (`[routes.<n>ch]`). A running hub never plays them: its card is fixed for the boot, and it uses them only when it starts with that card. Listeners hear nothing of a change (added 2026-09-29, see [One microSD card for both ports](#one-microsd-card-for-both-ports)). |
-| `phone` | Only that smartphone-only stream (`[phone.N]`, added 2026-10-05, ADR-0019); no Auracast broadcast and no other stream is touched. A `name`, `lang` or `program_info` change re-announces it (a new SDP version over SAP, p4-mcast's live names): smartphones playing it play on and show the new text, and the smartphones' stream lists update (U16). `enabled` starts or stops that stream: smartphones playing a stopped stream lose it. See [Smartphone-only streams](#phone-only-streams-adr-0019). |
+| `phone` | Only that smartphone-only stream (`[phone.N]`, added 2026-10-05, ADR-0019); no Auracast broadcast and no other stream is touched. A `name`, `lang` or `program_info` change re-announces it (a new SDP version over SAP, p4-mcast's live names): smartphones playing it play on and show the new text, and the smartphones' stream lists update (U16). `enabled` starts or stops that stream: smartphones playing a stopped stream lose it. See [Smartphone-only streams](#smartphone-only-streams-adr-0019). |
 | `encode` | Which smartphone streams the hub encodes itself and at what Opus bitrate (`[multicast] hub_encode_max` and `quality`, added 2026-10-06, ADR-0025). Set **between films**, under the film audio plan's show-mode rule (no film playing or armed within 10 s, USB quiet; ADR-0025 point 1). No Auracast broadcast is touched and no smartphone re-joins: a bitrate change takes effect at the next 20 ms frame without a click; a stream that moves between the hub's and the laptop's encoder (ADR-0023) keeps its group and announcement but may lose sound for a moment during the hand-over. See [The film audio plan](#the-film-audio-plan-adr-0025). |
 | `announce` | **Nothing anyone hears** (added 2026-10-30, ADR-0036 S2: `role`, `original_lang`). The smartphone streams concerned are announced again (a new SDP version over SAP, as a `name` change under `phone`): smartphones playing them play on and show the new value, the smartphones' lists update. No Auracast broadcast is touched (Auracast does not carry these values), and no stream starts, stops or re-joins. In show mode the film plan sets them between films, as the names (U16). See [Roles and the original language](#roles-and-the-original-language-adr-0036-s2-2026-10-30). |
 | `sync` | Moves the moment everything the audience hears is played (`presentation_ms`, ADR-0015). At once in the P4's audio path (the Auracast feed and the local output jump by the difference, as `audio`) and in the smartphones' announcement (every smartphone re-times: a jump, or a short gap); from 0 or to 0 it switches every path between the presentation time and today's behaviour. The laptop's audio lead follows only when the show runner starts again, so until then the sound is off the picture by the difference: set it between screenings (added 2026-09-30, see [Presentation time](#presentation-time-adr-0015)). |
@@ -98,7 +98,7 @@ four broadcasts (slots 0..3); whether the hub's build sends slots 2-3 is `show_p
 Up to twelve **smartphone-only streams** (four until 2026-10-06): versions sent to smartphones (Wi-Fi multicast
 and direct copies) but not on Auracast. A section that is **present is enabled** unless it contains
 `enabled = false`, as for broadcasts. A file without these sections has no smartphone-only streams, and a
-hub then behaves exactly as before. See [Smartphone-only streams](#phone-only-streams-adr-0019) and
+hub then behaves exactly as before. See [Smartphone-only streams](#smartphone-only-streams-adr-0019) and
 [Sixteen versions](#sixteen-versions-adr-0020).
 
 | Key | Default (blank) | Rule | Applies | Meaning |
@@ -445,7 +445,7 @@ the profile gets up to four smartphone-only streams next to them, `[phone.1]` â€
   for a smartphone stream **in use** (`show_profile_phone_in_use()`: enabled, or with a name, lang or
   program info), with its `group.pN` line after `group.4` in `[multicast]` and its `usb_channel.pN`
   (`mix_with.pN`) lines after the broadcasts' in `[routes.<n>ch]`. A profile without smartphone streams is
-  exactly what it was before (the [smartphone streams example](#phone-streams-example) below). A
+  exactly what it was before (the [smartphone streams example](#smartphone-streams-example) below). A
   disabled smartphone stream with neither name, lang nor program info is not written, and reads back
   blank.
 - **Compatibility:** firmware and tools older than this addition ignore the `[phone.N]` sections
