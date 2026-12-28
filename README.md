@@ -7,7 +7,7 @@ and hearing aids and to the audience's smartphones. The film plays once, and eve
 By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. It belongs to the Inclusia Hub project:
 - the hub's firmware: [inclusia-hub-firmware](https://github.com/ecoframes-inclusia/inclusia-hub-firmware);
 - its boards and case: [inclusia-hub-hardware](https://github.com/ecoframes-inclusia/inclusia-hub-hardware);
-- the audience's smartphone app: the EcoFrames Listen Android app.
+- the audience's smartphone app: the EcoFrames Listen Android app, [ecoframes-listen](https://github.com/ecoframes-inclusia/ecoframes-listen).
 
 > ## WARNING: alpha version, under development (version 0.57.8)
 > - So far we have used the Show Player at festival screenings in Greece, on Windows laptops, with the Inclusia Hub
