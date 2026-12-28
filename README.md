@@ -15,6 +15,7 @@ By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. It belongs
 >   are **release candidates** (v1.0.0-rc.1; the HALL Board and the P4 Card v1.0.0-rc.2, the Motherboard v1.0.0-rc.3),
 >   and their support is under development.
 > - The show file format, the settings and the interfaces can still change.
+> - Before every public screening, run a full rehearsal with the Hub, the projector and the sound of that venue.
 > - It comes **without any warranty** (see the [licence](LICENSE)). Read [SECURITY.md](SECURITY.md) before a show.
 
 ## At a Glance
